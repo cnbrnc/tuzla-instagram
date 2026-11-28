@@ -544,7 +544,7 @@ Kullanıcı Aralık 2026'da askerde. Bu yüzden 5 haftanın 20 gönderisi önced
 
 | Pazar çalışması | HAFTA | Not |
 |---|---|---|
-| 29 Kasım | 2026-11-30 | |
+| 29 Kasım | 2026-11-30 | 29 Kasım 10:00'daki sınama deneme Reels'i yayınlandı mı bak (aşağıda "Deneme Reels'leri") |
 | 6 Aralık | 2026-12-07 | |
 | 13 Aralık | 2026-12-14 | |
 | 20 Aralık | 2026-12-21 | 24 Aralık kampanya kartı: eşikler de denetlenir |
@@ -567,6 +567,22 @@ Kullanıcı 23 Kasım 2026'da Aralık'ın 10 ürün Reels'inin yeni türlere çe
 - **1 Aralık Salı 10:00, ek gönderi:** Paslanmaz DIN 933 A2 cıvata fragmanı (`weeks/2026-11-30.json` içinde `"ek": true`). Bu yüzden 30 Kasım haftasında 5 gönderi var ve Aralık'ın toplamı 19. Stok denetimi ve yedekle değiştirme kuralı bu gönderi için de geçerli.
 - **24 Kasım Salı 10:00:** Oyun temalı "Usta Modu" site tanıtımı. **28 Kasım Cumartesi 10:00:** Rayno 200A kaynak makinesi, fragman sürümü. İkisi de `weeks/2026-11-23.json` içinde `"ek": true`; Kasım'ın toplamı 19.
 - **Aralık'ta başka gönderi ekleme.** İki ay da sınırda.
+
+### 28 Kasım 2026: Deneme Reels'leri (kullanıcı: "Yayılamıyoruz; yapabileceğin her şeyi yap, önümüzdeki ay yokum")
+
+- **Neden:** Üç haftanın karnesi: takipçi yerinde (1.498 → 1.500), 13 gönderide 2 kaydetme ve 0 paylaşım, Reels'te ilk 3 saniyede geçme %72–92, ürün kaydırmalısı en zayıf (32–48 kişi). Gönderiler takipçinin küçük bir kısmına gidiyor, dışarı çıkmıyor.
+- **Ne yapıldı:** Aralık'ın beş Çarşamba ürün kaydırmalısı plandan çıkarıldı. Yerlerine **deneme Reels'i** kondu (Instagram "Trial Reel": önce yalnız takip etmeyenlere gösterilir; Metricool'da `instagramData.type = "TRIAL_REEL"`). Aynı gönderiler güncellendi, `uuid` aynı kaldı, ay sayısı değişmedi (Aralık 19).
+  - İçerik: ürüne bağlı olmayan "Bil bakalım" cıvata ve paslanmaz soruları (stok denetimi gerekmez; `url` alanı yok). 2 Ara "Mıknatıs tutan cıvata paslanmaz mı?", 9 Ara "Deniz kenarına A2 mi A4 mü?", 16 Ara "M8 mi 5/16″ mi?", 23 Ara "M8 imbusa kaç alyan?", 30 Ara "A2-70'teki 70 ne demek?".
+  - Sınama: 29 Kasım Pazar 10:00'a altıncısı eklendi ("8.8 mi 10.9 mu?"; `weeks/2026-11-23.json`, `"ek": true`). Kasım böylece 20 gönderi: sınırda, başka ekleme yok.
+  - Haftanın dosyasında bu öğelerde `"tur": "deneme_reels"` ve `metricool.tur = "TRIAL_REEL"` var. Kaynak: `taslak/deneme-reels/deneme.json`. Çıkarılan kaydırmalılar: `weeks/bekleyen-kaydirmali.json`.
+- **Bilinen sınırlar:**
+  - Deneme Reels'i hesapta açık değilse Instagram yayını reddeder; önceden denetlenemez.
+  - "Herkesle otomatik paylaş" ayarı API'den açılamıyor (`shareTrialAutomatically` hep `false` döner). Kullanıcı Metricool'da elle açmadıysa video takipçilere gitmez; Instagram'da taslaklarda durur.
+  - Deneme Reels'ine ortak (collab) eklenemez. Ayrıntılı ölçümü Metricool'un ücretli planı ister; hesabın toplam erişimi ve yeni takipçi sayısı (karne) yine görünür.
+- **Pazar çalışmasında (her önceden planlı haftada) şunu da yap:** Geçen haftanın deneme Reels'i yayınlandı mı bak (2. adımdaki gibi: tarihi geçmiş ama hâlâ planlı ya da hatalı görünüyorsa yayınlanmamıştır).
+  - Yayınlandıysa bir şey yapma; karneye o haftanın yeni takipçi sayısını ve erişimini her zamanki gibi yaz, `notes` listesine "deneme Reels'i yayınlandı" diye ekle.
+  - **Yayınlanmadıysa** (hata): Kalan Çarşamba deneme Reels'lerini normal Reels'e çevir. Her biri için `getScheduledPosts` ile o günü bul, `updateScheduledPost` ile aynı içeriği yalnız `instagramData` değişmiş olarak gönder: `{"type": "REEL", "showReelOnFeed": true}`. Haftanın dosyasında `metricool.tur` değerini `"REEL"` yap, `notes` listesine yaz. Böylece video en azından takipçilere gider.
+- **3 Ocak 2027 onay mesajında:** Deneme Reels'lerinin sonucunu yaz (Aralık'ta yeni takipçi ve haftalık erişim, Kasım'la kıyas) ve kullanıcıya sor: Çarşamba deneme Reels'i sürsün mü? `reels_bil` kuyruğundaki üç öğe bu iş için kullanıldı; Pazartesi için dağarcıktan yenisini yaz (`python3 fikir.py sec 2027-01-04`).
 
 ### Adımlar
 1. **Karne:** 3. adımdaki karneyi çıkar ve `state.json` dosyasına ekle.

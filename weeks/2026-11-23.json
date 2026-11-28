@@ -447,7 +447,15 @@
    "muzik": "b",
    "deneme_reels": true,
    "ek": true,
-   "tur": "deneme_reels"
+   "tur": "deneme_reels",
+   "metricool": {
+    "son_id": 445573265,
+    "guncellendi": "2026-11-28",
+    "tur": "TRIAL_REEL",
+    "uuid": "-1218067988823913096",
+    "planlandi": "2026-11-28",
+    "url": "https://app.metricool.com/planner/calendar?blogId=7877690&openWithPostUuid=-1218067988823913096"
+   }
   }
  ]
 }

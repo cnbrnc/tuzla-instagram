@@ -1,696 +1,602 @@
 {
-  "note": "Haftalık içerik kuyruğu (yeni düzen, 16 Kasım 2026 haftasından itibaren). Robot her slot için ilgili listedeki ilk öğeyi alır ve kullanınca listeden çıkarır. Liste biterse ROBOT.md'deki kurallarla yenisini üretir. 'ipucu_konulari' yalnız konu ve özet listesidir; içerik yazılırken her teknik bilgi doğrulanır. 4 Ocak 2027 haftasından itibaren Reels'ler 'reels_slotlari' ayarındaki listelerden alınır: Pazartesi 'reels_bil' (Bil bakalım), Cuma 'reels_yd' (Yanlış / doğru). 'reels' listesi (ürün Reels'i) yedek tür olarak durur. Yeni türler sinematik stilde üretilir (reels_slotlari.stil). 'Yanlış / doğru' öğelerinde bg_video ile gerçek stok görüntü kullanılır; 'Bil bakalım' kodla üretilmiş sahneyle çıkar. 'ek_fragman': kullanıcının 23 Kasım 2026'da gördüğü, bitmiş fragman videoları (posts/ek/). 4 Ocak 2027 haftasından itibaren ek.py ile, ayın toplamı 19'u geçmeden, Salı 10:00'a birer birer eklenir.",
-  "reels": [],
-  "urun_carousel": [
+ "note": "Haftalık içerik kuyruğu (yeni düzen, 16 Kasım 2026 haftasından itibaren). Robot her slot için ilgili listedeki ilk öğeyi alır ve kullanınca listeden çıkarır. Liste biterse ROBOT.md'deki kurallarla yenisini üretir. 'ipucu_konulari' yalnız konu ve özet listesidir; içerik yazılırken her teknik bilgi doğrulanır. 4 Ocak 2027 haftasından itibaren Reels'ler 'reels_slotlari' ayarındaki listelerden alınır: Pazartesi 'reels_bil' (Bil bakalım), Cuma 'reels_yd' (Yanlış / doğru). 'reels' listesi (ürün Reels'i) yedek tür olarak durur. Yeni türler sinematik stilde üretilir (reels_slotlari.stil). 'Yanlış / doğru' öğelerinde bg_video ile gerçek stok görüntü kullanılır; 'Bil bakalım' kodla üretilmiş sahneyle çıkar. 'ek_fragman': kullanıcının 23 Kasım 2026'da gördüğü, bitmiş fragman videoları (posts/ek/). 4 Ocak 2027 haftasından itibaren ek.py ile, ayın toplamı 19'u geçmeden, Salı 10:00'a birer birer eklenir.",
+ "reels": [],
+ "urun_carousel": [
+  {
+   "key": "yg1-kilavuz-seti",
+   "group": "kilavuz/matkap",
+   "theme": "dark",
+   "url": "https://tuzlahirdavat.com.tr/tin-kapli-helis-kilavuz-matkap-seti-m3-m12-yg1-td804set7-glp195",
+   "slides": [
     {
-      "key": "yg1-kilavuz-seti",
-      "group": "kilavuz/matkap",
-      "theme": "dark",
-      "url": "https://tuzlahirdavat.com.tr/tin-kapli-helis-kilavuz-matkap-seti-m3-m12-yg1-td804set7-glp195",
-      "slides": [
-        {
-          "template": "urun",
-          "tag": "DİŞ AÇMA",
-          "brand": "YG-1",
-          "sku": "TD804SET7",
-          "headline": [
-            "M3'ten M12'ye",
-            "tek kutuda."
-          ],
-          "product_line": "YG-1 TiN Kaplı Helis Kılavuz ve Matkap Seti",
-          "chips": [
-            "M3–M12",
-            "TiN kaplı",
-            "Kılavuz + matkap ucu"
-          ]
-        },
-        {
-          "template": "slide_liste",
-          "kicker": "DİŞ AÇARKEN",
-          "headline": [
-            "Kılavuz kırmamak",
-            "için 4 kural"
-          ],
-          "items": [
-            {
-              "title": "Doğru ön delik",
-              "text": "Anma çapı eksi adım: M8×1,25 için 6,8 mm matkap."
-            },
-            {
-              "title": "Kesme yağı kullan",
-              "text": "Sürtünmeyi azaltır, dişi temiz çıkarır, kılavuzu korur."
-            },
-            {
-              "title": "Kör delikte helis kılavuz",
-              "text": "Helis oluk talaşı yukarı atar, delik dibinde sıkışmaz."
-            },
-            {
-              "title": "Dik başla",
-              "text": "Eğik giren kılavuz zorlanır ve kırılabilir."
-            }
-          ]
-        },
-        {
-          "template": "slide_cta",
-          "theme": "yellow",
-          "kicker": "SİPARİŞ",
-          "headline": [
-            "Sitede arat:",
-            "TD804SET7"
-          ],
-          "lead": "Stok ve teslimat bilgisi ürün sayfasında.",
-          "actions": [
-            "Kaydet",
-            "Ustana gönder"
-          ],
-          "card": {
-            "label": "SİPARİŞ VE TEKLİF",
-            "l1": "tuzlahirdavat.com.tr",
-            "l2": "Sipariş: satis5@tuzlacivata.com.tr",
-            "l3": "Telefon: 0542 189 02 69"
-          }
-        }
-      ],
-      "alt": [
-        "YG-1 M3–M12 TiN kaplı helis kılavuz ve matkap seti",
-        "Kılavuz kırmamak için 4 kural",
-        "Sipariş bilgileri"
-      ],
-      "caption": "Kılavuz ve matkap seti: YG-1 TD804SET7 ile M3'ten M12'ye diş açma tek kutuda. 🔩\n\nHelis makine kılavuzları ve matkap uçları bir arada; TiN kaplama sürtünmeyi azaltır.\n\n👉 Kaydır: kılavuz kırmamak için 4 kural.\n💾 Kaydet, 📤 tornacı arkadaşına gönder.\n🔎 Sitede “TD804SET7” arat\n🛒 tuzlahirdavat.com.tr\n✉️ Sipariş: satis5@tuzlacivata.com.tr\n📞 0542 189 02 69\n\n#kılavuz #yg1 #talaşlıimalat #metalişleme #tuzlahırdavat"
-    }
-  ],
-  "ipucu_carousel": [],
-  "tekli": [
+     "template": "urun",
+     "tag": "DİŞ AÇMA",
+     "brand": "YG-1",
+     "sku": "TD804SET7",
+     "headline": [
+      "M3'ten M12'ye",
+      "tek kutuda."
+     ],
+     "product_line": "YG-1 TiN Kaplı Helis Kılavuz ve Matkap Seti",
+     "chips": [
+      "M3–M12",
+      "TiN kaplı",
+      "Kılavuz + matkap ucu"
+     ]
+    },
     {
-      "key": "toplu-alim-paslanmaz",
-      "template": "toplu",
-      "theme": "night",
-      "tag": "TOPLU ALIM",
-      "kicker": "PASLANMAZ BAĞLANTI ELEMANLARI",
-      "big": "M1.6 → M48",
-      "headline": [
-        "İthalatçıdan direkt,",
-        "firmanıza özel teklif."
-      ],
-      "chips": [
-        "Cıvata",
-        "Somun",
-        "Pul"
-      ],
-      "cta": {
-        "label": "SİPARİŞ VE TEKLİF",
-        "l1": "satis5@tuzlacivata.com.tr",
-        "l2": "Telefon: 0542 189 02 69",
-        "l3": "veya ürün sayfasında “Özel Teklif İste” butonu"
+     "template": "slide_liste",
+     "kicker": "DİŞ AÇARKEN",
+     "headline": [
+      "Kılavuz kırmamak",
+      "için 4 kural"
+     ],
+     "items": [
+      {
+       "title": "Doğru ön delik",
+       "text": "Anma çapı eksi adım: M8×1,25 için 6,8 mm matkap."
       },
-      "caption": "Paslanmaz cıvata, somun ve pulda ithalatçıdan direkt tedarik: M1.6'dan M48'e. 🔩\n\nFirmanızın ihtiyaç listesini gönderin, toplu alıma özel teklifimizi hazırlayalım.\n\n👉 Ürün sayfasındaki “Özel Teklif İste” butonu\n🛒 tuzlahirdavat.com.tr\n✉️ Sipariş: satis5@tuzlacivata.com.tr\n📞 0542 189 02 69\n\n#paslanmazcıvata #inox #bağlantıelemanları #toptan #tuzlahırdavat"
+      {
+       "title": "Kesme yağı kullan",
+       "text": "Sürtünmeyi azaltır, dişi temiz çıkarır, kılavuzu korur."
+      },
+      {
+       "title": "Kör delikte helis kılavuz",
+       "text": "Helis oluk talaşı yukarı atar, delik dibinde sıkışmaz."
+      },
+      {
+       "title": "Dik başla",
+       "text": "Eğik giren kılavuz zorlanır ve kırılabilir."
+      }
+     ]
+    },
+    {
+     "template": "slide_cta",
+     "theme": "yellow",
+     "kicker": "SİPARİŞ",
+     "headline": [
+      "Sitede arat:",
+      "TD804SET7"
+     ],
+     "lead": "Stok ve teslimat bilgisi ürün sayfasında.",
+     "actions": [
+      "Kaydet",
+      "Ustana gönder"
+     ],
+     "card": {
+      "label": "SİPARİŞ VE TEKLİF",
+      "l1": "tuzlahirdavat.com.tr",
+      "l2": "Sipariş: satis5@tuzlacivata.com.tr",
+      "l3": "Telefon: 0542 189 02 69"
+     }
     }
-  ],
-  "ipucu_konulari": [
-    {
-      "konu": "Cıvata kaplamaları",
-      "ozet": "Elektrogalvaniz, sıcak daldırma galvaniz, siyah (kaplamasız), paslanmaz: dış ortam, nem ve maliyete göre seçim.",
-      "urun_ara": "elektrogalvanizli, sıcak daldırma, inox"
-    },
-    {
-      "konu": "Metrik mi inç mi?",
-      "ozet": "M8 ile 5/16\" UNC aynı değil; metrikte adım mm, inçte TPI (inçteki diş sayısı). Karıştırınca diş bozulur.",
-      "urun_ara": "unc, unf",
-      "not": "Aralık 2026 yedeği olarak hazırlandı (weeks/yedek.json: yedek-metrik-inc). state.json içindeki kullanilan_yedekler listesinde varsa bu konuyu atla; yoksa hazır yedeği kullanabilirsin."
-    },
-    {
-      "konu": "Elektrod seçimi",
-      "ozet": "Rutil: kolay tutuşur, temiz dikiş. Bazik: yüksek dayanım, kullanmadan önce kurutma ister.",
-      "urun_ara": "rutil elektrod, bazik elektrod"
-    },
-    {
-      "konu": "İş ayakkabısı sınıfları",
-      "ozet": "EN ISO 20345: SB, S1, S1P, S2, S3; 2022 sürümünde değişiklikler var. Yazmadan önce güncel tanımları resmî kaynaktan doğrula.",
-      "urun_ara": "iş ayakkabısı s1p, s3"
-    },
-    {
-      "konu": "Matkap ucu seçimi",
-      "ozet": "HSS, kobaltlı HSS, karbür ve beton uçları: çelik, paslanmaz, beton için hangisi.",
-      "urun_ara": "hss matkap, kobalt matkap, beton matkap",
-      "not": "Aralık 2026 yedeği olarak hazırlandı (weeks/yedek.json: yedek-matkap-ucu). state.json içindeki kullanilan_yedekler listesinde varsa bu konuyu atla; yoksa hazır yedeği kullanabilirsin."
-    },
-    {
-      "konu": "Paslanmaz ve galvanik korozyon",
-      "ozet": "Paslanmaz cıvata alüminyum ya da galvanizli parçaya doğrudan temas edince nemde korozyon hızlanabilir; yalıtım pulu, uygun malzeme seçimi.",
-      "urun_ara": "naylon pul, inox"
-    },
-    {
-      "konu": "Polyester sapan renkleri",
-      "ozet": "EN 1492: mor 1 t, yeşil 2 t, sarı 3 t, gri 4 t, kırmızı 5 t, kahverengi 6 t, mavi 8 t, turuncu 10 t ve üstü. Esas olan mavi etiketteki değerdir; bağlama biçimi kapasiteyi değiştirir.",
-      "urun_ara": "polyester sapan",
-      "kaynak": "Certex, Mennens, LiftKing (2026-11-23'de doğrulandı)"
-    },
-    {
-      "konu": "İmbus cıvata ve alyan ölçüleri",
-      "ozet": "DIN 912: M3 2,5 · M4 3 · M5 4 · M6 5 · M8 6 · M10 8 · M12 10 mm alyan.",
-      "urun_ara": "alyan anahtar takımı, imbus cıvata",
-      "kaynak": "Brighton-Best DIN 912 / ISO 4762 föyü (2026-11-23'de doğrulandı)"
-    },
-    {
-      "konu": "Paslanmazla çalışmanın 5 kuralı",
-      "ozet": "Dişi yağla ve yavaş sık (sarma). Fırça ve taş paslanmaza ayrı olsun (demir bulaşması). Düşük devir, sabit baskı, kesme yağıyla del. 135° kobaltlı uç kullan. Mıknatıs testi yanıltır.",
-      "urun_ara": "inox fırça, inox kesme taşı, kobalt matkap ucu",
-      "kaynak": "BSSA, TWI (2026-11-23'de doğrulandı)"
-    },
-    {
-      "konu": "Kesme taşının etiketi nasıl okunur",
-      "ozet": "En yüksek devir ve çevre hızı (80 m/sn), son kullanma tarihi (metal halkada, üretimden en çok 3 yıl), ölçüler, kullanım kısıtı, EN 12413 işareti.",
-      "urun_ara": "kesme taşı",
-      "kaynak": "FEPA güvenlik föyü, oSa (2026-11-23'de doğrulandı)"
-    },
-    {
-      "konu": "Eldiven etiketi: EN 388",
-      "ozet": "Dört rakam ve bir harf: aşınma, kesilme (eski test), yırtılma, delinme, kesilme A–F (ISO 13997). F en yüksek.",
-      "urun_ara": "iş eldiveni",
-      "kaynak": "EN 388:2016 açıklamaları (2026-11-23'de doğrulandı)"
-    },
-    {
-      "konu": "Tork anahtarı bakımı",
-      "ozet": "İş bitince en düşük ayara al. Sökmede kullanma. Düşürme. Yılda bir ayar kontrolü. Klik sesinden sonra çekmeyi bırak.",
-      "urun_ara": "tork anahtarı",
-      "kaynak": "Snap-on ve Park Tool kılavuzları (2026-11-23'de doğrulandı)"
-    },
-    {
-      "konu": "Elle kılavuz çekmenin 5 adımı",
-      "ozet": "Doğru ön delik, dik başlangıç, kesme yağı, yarım tur ileri çeyrek tur geri, talaşı temizle. (Ön delik çapları 3 Aralık 2026'da işlendi; tekrar etme, yalnız anımsat.)",
-      "urun_ara": "kılavuz pafta seti",
-      "kaynak": "Sheldon Brown, ToolGuyd (2026-11-23'de doğrulandı)"
-    },
-    {
-      "konu": "Fayans nasıl delinir",
-      "ozet": "Darbe kapalı, fayans ya da elmas uç, düşük devir (1.000 dev/dk altı), hafif baskı; fayansı geçince beton ucuna geç.",
-      "urun_ara": "seramik matkap ucu",
-      "kaynak": "Bosch (2026-11-23'de doğrulandı)"
-    }
-  ],
-  "reels_slotlari": {
-    "baslangic": "2027-01-04",
-    "pazartesi": "reels_bil",
-    "cuma": "reels_yd",
-    "stil": "sinematik"
+   ],
+   "alt": [
+    "YG-1 M3–M12 TiN kaplı helis kılavuz ve matkap seti",
+    "Kılavuz kırmamak için 4 kural",
+    "Sipariş bilgileri"
+   ],
+   "caption": "Kılavuz ve matkap seti: YG-1 TD804SET7 ile M3'ten M12'ye diş açma tek kutuda. 🔩\n\nHelis makine kılavuzları ve matkap uçları bir arada; TiN kaplama sürtünmeyi azaltır.\n\n👉 Kaydır: kılavuz kırmamak için 4 kural.\n💾 Kaydet, 📤 tornacı arkadaşına gönder.\n🔎 Sitede “TD804SET7” arat\n🛒 tuzlahirdavat.com.tr\n✉️ Sipariş: satis5@tuzlacivata.com.tr\n📞 0542 189 02 69\n\n#kılavuz #yg1 #talaşlıimalat #metalişleme #tuzlahırdavat"
+  }
+ ],
+ "ipucu_carousel": [],
+ "tekli": [
+  {
+   "key": "toplu-alim-paslanmaz",
+   "template": "toplu",
+   "theme": "night",
+   "tag": "TOPLU ALIM",
+   "kicker": "PASLANMAZ BAĞLANTI ELEMANLARI",
+   "big": "M1.6 → M48",
+   "headline": [
+    "İthalatçıdan direkt,",
+    "firmanıza özel teklif."
+   ],
+   "chips": [
+    "Cıvata",
+    "Somun",
+    "Pul"
+   ],
+   "cta": {
+    "label": "SİPARİŞ VE TEKLİF",
+    "l1": "satis5@tuzlacivata.com.tr",
+    "l2": "Telefon: 0542 189 02 69",
+    "l3": "veya ürün sayfasında “Özel Teklif İste” butonu"
+   },
+   "caption": "Paslanmaz cıvata, somun ve pulda ithalatçıdan direkt tedarik: M1.6'dan M48'e. 🔩\n\nFirmanızın ihtiyaç listesini gönderin, toplu alıma özel teklifimizi hazırlayalım.\n\n👉 Ürün sayfasındaki “Özel Teklif İste” butonu\n🛒 tuzlahirdavat.com.tr\n✉️ Sipariş: satis5@tuzlacivata.com.tr\n📞 0542 189 02 69\n\n#paslanmazcıvata #inox #bağlantıelemanları #toptan #tuzlahırdavat"
+  }
+ ],
+ "ipucu_konulari": [
+  {
+   "konu": "Cıvata kaplamaları",
+   "ozet": "Elektrogalvaniz, sıcak daldırma galvaniz, siyah (kaplamasız), paslanmaz: dış ortam, nem ve maliyete göre seçim.",
+   "urun_ara": "elektrogalvanizli, sıcak daldırma, inox"
   },
-  "reels_bil": [
+  {
+   "konu": "Metrik mi inç mi?",
+   "ozet": "M8 ile 5/16\" UNC aynı değil; metrikte adım mm, inçte TPI (inçteki diş sayısı). Karıştırınca diş bozulur.",
+   "urun_ara": "unc, unf",
+   "not": "Aralık 2026 yedeği olarak hazırlandı (weeks/yedek.json: yedek-metrik-inc). state.json içindeki kullanilan_yedekler listesinde varsa bu konuyu atla; yoksa hazır yedeği kullanabilirsin."
+  },
+  {
+   "konu": "Elektrod seçimi",
+   "ozet": "Rutil: kolay tutuşur, temiz dikiş. Bazik: yüksek dayanım, kullanmadan önce kurutma ister.",
+   "urun_ara": "rutil elektrod, bazik elektrod"
+  },
+  {
+   "konu": "İş ayakkabısı sınıfları",
+   "ozet": "EN ISO 20345: SB, S1, S1P, S2, S3; 2022 sürümünde değişiklikler var. Yazmadan önce güncel tanımları resmî kaynaktan doğrula.",
+   "urun_ara": "iş ayakkabısı s1p, s3"
+  },
+  {
+   "konu": "Matkap ucu seçimi",
+   "ozet": "HSS, kobaltlı HSS, karbür ve beton uçları: çelik, paslanmaz, beton için hangisi.",
+   "urun_ara": "hss matkap, kobalt matkap, beton matkap",
+   "not": "Aralık 2026 yedeği olarak hazırlandı (weeks/yedek.json: yedek-matkap-ucu). state.json içindeki kullanilan_yedekler listesinde varsa bu konuyu atla; yoksa hazır yedeği kullanabilirsin."
+  },
+  {
+   "konu": "Paslanmaz ve galvanik korozyon",
+   "ozet": "Paslanmaz cıvata alüminyum ya da galvanizli parçaya doğrudan temas edince nemde korozyon hızlanabilir; yalıtım pulu, uygun malzeme seçimi.",
+   "urun_ara": "naylon pul, inox"
+  },
+  {
+   "konu": "Polyester sapan renkleri",
+   "ozet": "EN 1492: mor 1 t, yeşil 2 t, sarı 3 t, gri 4 t, kırmızı 5 t, kahverengi 6 t, mavi 8 t, turuncu 10 t ve üstü. Esas olan mavi etiketteki değerdir; bağlama biçimi kapasiteyi değiştirir.",
+   "urun_ara": "polyester sapan",
+   "kaynak": "Certex, Mennens, LiftKing (2026-11-23'de doğrulandı)"
+  },
+  {
+   "konu": "İmbus cıvata ve alyan ölçüleri",
+   "ozet": "DIN 912: M3 2,5 · M4 3 · M5 4 · M6 5 · M8 6 · M10 8 · M12 10 mm alyan.",
+   "urun_ara": "alyan anahtar takımı, imbus cıvata",
+   "kaynak": "Brighton-Best DIN 912 / ISO 4762 föyü (2026-11-23'de doğrulandı)"
+  },
+  {
+   "konu": "Paslanmazla çalışmanın 5 kuralı",
+   "ozet": "Dişi yağla ve yavaş sık (sarma). Fırça ve taş paslanmaza ayrı olsun (demir bulaşması). Düşük devir, sabit baskı, kesme yağıyla del. 135° kobaltlı uç kullan. Mıknatıs testi yanıltır.",
+   "urun_ara": "inox fırça, inox kesme taşı, kobalt matkap ucu",
+   "kaynak": "BSSA, TWI (2026-11-23'de doğrulandı)"
+  },
+  {
+   "konu": "Kesme taşının etiketi nasıl okunur",
+   "ozet": "En yüksek devir ve çevre hızı (80 m/sn), son kullanma tarihi (metal halkada, üretimden en çok 3 yıl), ölçüler, kullanım kısıtı, EN 12413 işareti.",
+   "urun_ara": "kesme taşı",
+   "kaynak": "FEPA güvenlik föyü, oSa (2026-11-23'de doğrulandı)"
+  },
+  {
+   "konu": "Eldiven etiketi: EN 388",
+   "ozet": "Dört rakam ve bir harf: aşınma, kesilme (eski test), yırtılma, delinme, kesilme A–F (ISO 13997). F en yüksek.",
+   "urun_ara": "iş eldiveni",
+   "kaynak": "EN 388:2016 açıklamaları (2026-11-23'de doğrulandı)"
+  },
+  {
+   "konu": "Tork anahtarı bakımı",
+   "ozet": "İş bitince en düşük ayara al. Sökmede kullanma. Düşürme. Yılda bir ayar kontrolü. Klik sesinden sonra çekmeyi bırak.",
+   "urun_ara": "tork anahtarı",
+   "kaynak": "Snap-on ve Park Tool kılavuzları (2026-11-23'de doğrulandı)"
+  },
+  {
+   "konu": "Elle kılavuz çekmenin 5 adımı",
+   "ozet": "Doğru ön delik, dik başlangıç, kesme yağı, yarım tur ileri çeyrek tur geri, talaşı temizle. (Ön delik çapları 3 Aralık 2026'da işlendi; tekrar etme, yalnız anımsat.)",
+   "urun_ara": "kılavuz pafta seti",
+   "kaynak": "Sheldon Brown, ToolGuyd (2026-11-23'de doğrulandı)"
+  },
+  {
+   "konu": "Fayans nasıl delinir",
+   "ozet": "Darbe kapalı, fayans ya da elmas uç, düşük devir (1.000 dev/dk altı), hafif baskı; fayansı geçince beton ucuna geç.",
+   "urun_ara": "seramik matkap ucu",
+   "kaynak": "Bosch (2026-11-23'de doğrulandı)"
+  }
+ ],
+ "reels_slotlari": {
+  "baslangic": "2027-01-04",
+  "pazartesi": "reels_bil",
+  "cuma": "reels_yd",
+  "stil": "sinematik"
+ },
+ "reels_bil": [],
+ "reels_yd": [
+  {
+   "key": "yd-kesme-taslama",
+   "template": "reel_yd",
+   "group": "asindirici",
+   "tag": "USTA HATASI",
+   "hook_kicker": "SIK YAPILAN HATA",
+   "url": "https://tuzlahirdavat.com.tr/115x6-4x22-nk-taslama-tasi-karbosan",
+   "hook": [
+    "Kesme taşıyla",
+    "taşlama mı",
+    "yapıyorsun?"
+   ],
+   "yanlis": {
+    "ne": "Kesme taşının yan yüzüyle taşlamak",
+    "alt": "Karbosan kesme taşı, 2,5 mm",
+    "image_shape": "daire",
+    "product_url": "https://tuzlahirdavat.com.tr/115x2-5x22-nk-duz-kesme-tasi-karbosan"
+   },
+   "dogru": {
+    "ne": "Taşlamayı taşlama taşıyla yapmak",
+    "alt": "Karbosan taşlama taşı, 6,4 mm",
+    "image_shape": "daire",
+    "product_url": "https://tuzlahirdavat.com.tr/115x6-4x22-nk-taslama-tasi-karbosan"
+   },
+   "why_kicker": "Neden?",
+   "why": "Kesme taşı yan yük için yapılmaz; kırılıp parçalanabilir. Etiketinde de yazar: “Taşlama yapmayınız.”",
+   "search_code": "taşlama taşı",
+   "kaynak": "Norton güvenlik önerileri: kesme taşının yan yüzüyle taşlama yapılmaz. Karbosan kesme taşının etiketinde “Taşlama yapmayınız / No side grinding” yazar (23 Kasım 2026'da doğrulandı).",
+   "caption": "Kesme taşıyla taşlama yapılmaz: ince disk yan yük için üretilmez, kırılıp parçalanabilir. ⚠️\n\nTaşlama için taşlama taşı kullan. Karbosan 115 × 6,4 mm taşlama taşı sitemizde.\n\n📤 Spiral kullanan arkadaşına gönder.\n💾 Kaydet, lazım olur.\n🔎 Sitede “taşlama taşı” arat\n🛒 tuzlahirdavat.com.tr\n✉️ Sipariş: satis5@tuzlacivata.com.tr\n📞 0542 189 02 69\n\n#taşlamataşı #karbosan #kaynakçı #aşındırıcı #tuzlahırdavat",
+   "bg_video": {
+    "url": "https://cdn.pixabay.com/video/2021/10/31/94063-641767740_large.mp4",
+    "start": 1.0,
+    "x": 0.6,
+    "pan": 0.04
+   },
+   "kaynak_video": "Pixabay, “Sparks, Grind, Grinder” (Fronbondi_Skegs): https://pixabay.com/videos/sparks-grind-grinder-grinding-94063/ · Pixabay İçerik Lisansı (ticari kullanım serbest, kaynak göstermek gerekmez).",
+   "sfx_kanca": "taslama",
+   "kanca_kalibi": "ima",
+   "cift": "yanlis-dogru"
+  }
+ ],
+ "ek_fragman": [
+  {
+   "key": "rayno-reklam-2",
+   "taslak": "taslak/rayno-kaynak-200/rayno-reklam-2.json",
+   "url": "https://tuzlahirdavat.com.tr/rayno-200a-invertor-kaynak-makinasi",
+   "not": "Rayno 200A ikinci reklam filmi. Kullanıcı 25 Kasım 2026'da 'Ocak'a sakla' dedi; Pazar onay mesajında gösterilecek."
+  },
+  {
+   "key": "izeltas-lokma-35",
+   "group": "el-aleti",
+   "tag": "LOKMA TAKIMI",
+   "replikler": [
+    [
+     "SOMUN",
+     "SIKIŞMIŞ."
+    ],
+    [
+     "YER",
+     "DAR."
+    ],
+    [
+     "ANAHTAR",
+     "UYMUYOR."
+    ],
+    [
+     "TAKIMIN",
+     "TAM OLSUN."
+    ]
+   ],
+   "sahneler": [
     {
-      "key": "bil-88-109",
-      "template": "reel_bil",
-      "group": "baglanti",
-      "tag": "BİL BAKALIM",
-      "question_kicker": "CIVATA BİLGİSİ",
-      "question": [
-        "Hangisi daha",
-        "sağlam?"
-      ],
-      "options": [
-        {
-          "head": "8.8",
-          "label": "8.8 kalite"
-        },
-        {
-          "head": "10.9",
-          "label": "10.9 kalite"
-        }
-      ],
-      "answer": 1,
-      "answer_text": "Cevap: 10.9",
-      "why": [
-        "İlk sayı × 100 = çekme dayanımı (MPa)",
-        "10.9 → 1000 MPa · 8.8 → 800 MPa"
-      ],
-      "search_code": "10.9 cıvata",
-      "kaynak": "ISO 898-1: 8.8 anma çekme dayanımı 800 MPa, 10.9 için 1000 MPa (23 Kasım 2026'da doğrulandı).",
-      "caption": "Cıvata kalite sınıfı: 8.8 mi, 10.9 mu? Hangisi daha sağlam? 🔩\n\nTahminini yorumlara yaz. Cevap videonun sonunda.\n\n📤 Ustana gönder, o da bilsin.\n💾 Kaydet, lazım olur.\n🔎 Sitede “10.9 cıvata” arat\n🛒 tuzlahirdavat.com.tr\n✉️ Sipariş: satis5@tuzlacivata.com.tr\n📞 0542 189 02 69\n\n#cıvata #bağlantıelemanları #makinemühendisi #imalat #tuzlahırdavat",
-      "kanca_kalibi": "hangisi"
+     "file": "work/stok/pexels-9373200.mp4",
+     "url": null,
+     "start": 14,
+     "x": 0.62,
+     "pan": 0.02,
+     "hiz": 1.0,
+     "gamma": 1.25
     },
     {
-      "key": "bil-a2-a4",
-      "template": "reel_bil",
-      "group": "baglanti",
-      "tag": "BİL BAKALIM",
-      "question_kicker": "PASLANMAZ BİLGİSİ",
-      "question": [
-        "Deniz kenarına",
-        "hangisi?"
-      ],
-      "options": [
-        {
-          "head": "A2",
-          "label": "A2 paslanmaz"
-        },
-        {
-          "head": "A4",
-          "label": "A4 paslanmaz"
-        }
-      ],
-      "answer": 1,
-      "answer_text": "Cevap: A4",
-      "why": [
-        "A4'te molibden var.",
-        "Tuzlu suya ve klora daha dayanıklı."
-      ],
-      "search_code": "A4 cıvata",
-      "kaynak": "ISO 3506: A2 = 304 sınıfı, A4 = 316 sınıfı (molibdenli); klorürlü ortamda A4 önerilir. İlk hafta gönderisinde (A2 mi A4 mü?) doğrulandı.",
-      "caption": "Paslanmaz cıvata: A2 mi, A4 mü? Deniz kenarında hangisi kullanılır? ⚓\n\nTahminini yorumlara yaz. Cevap videonun sonunda.\n\n📤 Tekne ya da sahil işi yapan arkadaşına gönder.\n💾 Kaydet, lazım olur.\n🔎 Sitede “A4 cıvata” arat\n🛒 tuzlahirdavat.com.tr\n✉️ Sipariş: satis5@tuzlacivata.com.tr\n📞 0542 189 02 69\n\n#paslanmazcıvata #bağlantıelemanları #denizcilik #inox #tuzlahırdavat",
-      "kanca_kalibi": "hangisi"
+     "file": "work/stok/pexels-6685025.mp4",
+     "url": "https://videos.pexels.com/video-files/6685025/6685025-hd_1920_1080_30fps.mp4",
+     "start": 3,
+     "x": 0.66,
+     "pan": 0.02,
+     "hiz": 1.0,
+     "gamma": 1.0
     },
     {
-      "key": "bil-m8-516",
-      "template": "reel_bil",
-      "group": "baglanti",
-      "tag": "BİL BAKALIM",
-      "question_kicker": "ÖLÇÜ BİLGİSİ",
-      "question": [
-        "Hangisi daha",
-        "kalın?"
-      ],
-      "options": [
-        {
-          "big": "M8",
-          "label": "metrik"
-        },
-        {
-          "big": "5/16″",
-          "label": "inç"
-        }
-      ],
-      "answer": 0,
-      "answer_text": "Cevap: M8",
-      "why": [
-        "M8 = 8,00 mm · 5/16″ = 7,94 mm",
-        "Çok yakınlar ama dişleri birbirine uymaz."
-      ],
-      "search_code": "M8 cıvata",
-      "kaynak": "5/16 inç × 25,4 = 7,94 mm. M8 kaba diş adımı 1,25 mm; 5/16″ UNC inçte 18 diş (yaklaşık 1,41 mm).",
-      "caption": "Metrik mi, inç mi: M8 ile 5/16″ cıvatadan hangisi daha kalın? 🔩\n\nTahminini yorumlara yaz. Cevap videonun sonunda.\n\n📤 Ustana gönder, o da bilsin.\n💾 Kaydet, lazım olur.\n🔎 Sitede “M8 cıvata” arat\n🛒 tuzlahirdavat.com.tr\n✉️ Sipariş: satis5@tuzlacivata.com.tr\n📞 0542 189 02 69\n\n#cıvata #bağlantıelemanları #otoservis #imalat #tuzlahırdavat",
-      "kanca_kalibi": "hangisi"
+     "file": "work/stok/pexels-4941356.mp4",
+     "url": "https://videos.pexels.com/video-files/4941356/4941356-hd_1920_1080_25fps.mp4",
+     "start": 0.5,
+     "x": 0.56,
+     "pan": 0.02,
+     "hiz": 1.0,
+     "gamma": 1.0
+    },
+    {
+     "file": "work/stok/pexels-9373200.mp4",
+     "url": null,
+     "start": 18,
+     "x": 0.62,
+     "pan": 0.02,
+     "hiz": 1.0,
+     "gamma": 1.25
     }
-  ],
-  "reels_yd": [
+   ],
+   "baslik": "İZELTAŞ",
+   "tur_yazi": "35 PARÇA LOKMA TAKIMI",
+   "ozellikler": [
+    "1/4\" ve 1/2\"",
+    "35 parça",
+    "Çantalı set"
+   ],
+   "slogan": "Lokmalar ve cırcır kol tek çantada.",
+   "search_code": "1113001038",
+   "urun": {
+    "marka": "İZELTAŞ",
+    "ad": "Lokma anahtar takımı",
+    "ozellik": "35 parça · 1/4\" ve 1/2\""
+   },
+   "kaynak": "Ürün adı: İzeltaş 1/4\"-1/2\" Lokma Anahtar Takımı 35 Parça 1113001038. Çanta, lokmalar ve cırcır kol ürün fotoğrafında görünüyor.",
+   "format": "reel",
+   "template": "reel_fragman",
+   "stil": "sinematik",
+   "muzik": "h",
+   "kanca_kalibi": "fragman",
+   "kapak_ms": 4900,
+   "url": "https://tuzlahirdavat.com.tr/1-4-1-2-lokma-anahtar-takimi-35parca-izeltas",
+   "product_dir": "work/f-izeltas-lokma-35",
+   "caption": "İzeltaş 35 parça lokma anahtar takımı: 1/4\" ve 1/2\" lokmalar ve cırcır kol tek çantada. 🧰\n\nSanayi, atölye ve servis işleri için.\n\n📤 Tamirci arkadaşına gönder.\n🔎 Sitede “1113001038” arat\n🛒 tuzlahirdavat.com.tr\n✉️ Sipariş: satis5@tuzlacivata.com.tr\n📞 0542 189 02 69\n\n#lokmatakımı #izeltaş #otoservis #elaletleri #tuzlahırdavat",
+   "kaynak_video": "Pexels ve Pixabay lisansı; dosya adlarındaki numaralar video kimliğidir",
+   "medya": "posts/ek/fragman-izeltas-lokma-35",
+   "onay": "2026-11-23"
+  },
+  {
+   "key": "karbosan-thinline",
+   "group": "asindirici",
+   "tag": "KESME TAŞI",
+   "replikler": [
+    [
+     "DEMİRİ",
+     "KES."
+    ],
+    [
+     "PROFİLİ",
+     "KES."
+    ],
+    [
+     "İNCE",
+     "KES."
+    ],
+    [
+     "KARBOSAN'LA",
+     "KES."
+    ]
+   ],
+   "sahneler": [
     {
-      "key": "yd-kesme-taslama",
-      "template": "reel_yd",
-      "group": "asindirici",
-      "tag": "USTA HATASI",
-      "hook_kicker": "SIK YAPILAN HATA",
-      "url": "https://tuzlahirdavat.com.tr/115x6-4x22-nk-taslama-tasi-karbosan",
-      "hook": [
-        "Kesme taşıyla",
-        "taşlama mı",
-        "yapıyorsun?"
-      ],
-      "yanlis": {
-        "ne": "Kesme taşının yan yüzüyle taşlamak",
-        "alt": "Karbosan kesme taşı, 2,5 mm",
-        "image_shape": "daire",
-        "product_url": "https://tuzlahirdavat.com.tr/115x2-5x22-nk-duz-kesme-tasi-karbosan"
-      },
-      "dogru": {
-        "ne": "Taşlamayı taşlama taşıyla yapmak",
-        "alt": "Karbosan taşlama taşı, 6,4 mm",
-        "image_shape": "daire",
-        "product_url": "https://tuzlahirdavat.com.tr/115x6-4x22-nk-taslama-tasi-karbosan"
-      },
-      "why_kicker": "Neden?",
-      "why": "Kesme taşı yan yük için yapılmaz; kırılıp parçalanabilir. Etiketinde de yazar: “Taşlama yapmayınız.”",
-      "search_code": "taşlama taşı",
-      "kaynak": "Norton güvenlik önerileri: kesme taşının yan yüzüyle taşlama yapılmaz. Karbosan kesme taşının etiketinde “Taşlama yapmayınız / No side grinding” yazar (23 Kasım 2026'da doğrulandı).",
-      "caption": "Kesme taşıyla taşlama yapılmaz: ince disk yan yük için üretilmez, kırılıp parçalanabilir. ⚠️\n\nTaşlama için taşlama taşı kullan. Karbosan 115 × 6,4 mm taşlama taşı sitemizde.\n\n📤 Spiral kullanan arkadaşına gönder.\n💾 Kaydet, lazım olur.\n🔎 Sitede “taşlama taşı” arat\n🛒 tuzlahirdavat.com.tr\n✉️ Sipariş: satis5@tuzlacivata.com.tr\n📞 0542 189 02 69\n\n#taşlamataşı #karbosan #kaynakçı #aşındırıcı #tuzlahırdavat",
-      "bg_video": {
-        "url": "https://cdn.pixabay.com/video/2021/10/31/94063-641767740_large.mp4",
-        "start": 1.0,
-        "x": 0.6,
-        "pan": 0.04
-      },
-      "kaynak_video": "Pixabay, “Sparks, Grind, Grinder” (Fronbondi_Skegs): https://pixabay.com/videos/sparks-grind-grinder-grinding-94063/ · Pixabay İçerik Lisansı (ticari kullanım serbest, kaynak göstermek gerekmez).",
-      "sfx_kanca": "taslama",
-      "kanca_kalibi": "ima",
-      "cift": "yanlis-dogru"
+     "file": "work/stok/pexels-5846450.mp4",
+     "url": "https://videos.pexels.com/video-files/5846450/5846450-hd_1080_1920_25fps.mp4",
+     "start": 3,
+     "x": 0.5,
+     "pan": 0.02,
+     "hiz": 1.0,
+     "gamma": 1.7
+    },
+    {
+     "file": "work/stok/pixabay-94063.mp4",
+     "url": "https://cdn.pixabay.com/video/2021/10/31/94063-641767740_large.mp4",
+     "start": 1,
+     "x": 0.6,
+     "pan": 0.02,
+     "hiz": 1.0,
+     "gamma": 1.0
+    },
+    {
+     "file": "work/stok/pexels-6046362.mp4",
+     "url": null,
+     "start": 5,
+     "x": 0.55,
+     "pan": 0.02,
+     "hiz": 1.0,
+     "gamma": 1.0
+    },
+    {
+     "file": "work/stok/pexels-5846450.mp4",
+     "url": "https://videos.pexels.com/video-files/5846450/5846450-hd_1080_1920_25fps.mp4",
+     "start": 14,
+     "x": 0.5,
+     "pan": 0.02,
+     "hiz": 1.0,
+     "gamma": 1.7
     }
-  ],
-  "ek_fragman": [
+   ],
+   "baslik": "KARBOSAN",
+   "tur_yazi": "THINLINE KESME TAŞI",
+   "ozellikler": [
+    "115 × 1,6 mm",
+    "Çelik ve demir",
+    "13.300 dev/dk"
+   ],
+   "slogan": "Kesmeye özel taş: taşlama yapma.",
+   "search_code": "910450",
+   "urun": {
+    "kicker": "SİTEMİZDE",
+    "marka": "KARBOSAN",
+    "ad": "NK Thinline kesme taşı",
+    "ozellik": "115 × 1,6 × 22,23 mm · çelik"
+   },
+   "kaynak": "Ürün adı ve ürün fotoğrafındaki etiket: 115 x 1,6 x 22,23 mm, STEEL, max 13.300 RPM, 80 m/s, 'Taşlama yapmayınız'.",
+   "format": "reel",
+   "template": "reel_fragman",
+   "stil": "sinematik",
+   "muzik": "f",
+   "kanca_kalibi": "fragman",
+   "kapak_ms": 4900,
+   "url": "https://tuzlahirdavat.com.tr/115x1-6x22-nk-thinline-kesme-tasi-karbosan",
+   "product_dir": "work/f-karbosan-thinline",
+   "caption": "Karbosan NK Thinline kesme taşı: 115 × 1,6 mm, çelik ve demir kesimi için. ⚙️\n\nEn yüksek devir 13.300 dev/dk (80 m/sn). Yalnız kesme içindir; etiketinde de yazar: taşlama yapmayınız.\n\n📤 Demirci arkadaşına gönder.\n🔎 Sitede “910450” arat\n🛒 tuzlahirdavat.com.tr\n✉️ Sipariş: satis5@tuzlacivata.com.tr\n📞 0542 189 02 69\n\n#kesmetaşı #karbosan #demirci #aşındırıcı #tuzlahırdavat",
+   "kaynak_video": "Pexels ve Pixabay lisansı; dosya adlarındaki numaralar video kimliğidir",
+   "medya": "posts/ek/fragman-karbosan-thinline",
+   "onay": "2026-11-23"
+  },
+  {
+   "key": "tyrolit-flap",
+   "group": "asindirici",
+   "tag": "FLAP DİSK",
+   "replikler": [
+    [
+     "KAYNAK",
+     "DİKİŞİ."
+    ],
+    [
+     "PAS."
+    ],
+    [
+     "YÜZEY",
+     "TEMİZLİĞİ."
+    ],
+    [
+     "TEK DİSK",
+     "YETER."
+    ]
+   ],
+   "sahneler": [
     {
-      "key": "rayno-reklam-2",
-      "taslak": "taslak/rayno-kaynak-200/rayno-reklam-2.json",
-      "url": "https://tuzlahirdavat.com.tr/rayno-200a-invertor-kaynak-makinasi",
-      "not": "Rayno 200A ikinci reklam filmi. Kullanıcı 25 Kasım 2026'da 'Ocak'a sakla' dedi; Pazar onay mesajında gösterilecek."
+     "file": "work/stok/pexels-6046352.mp4",
+     "url": "https://videos.pexels.com/video-files/6046352/6046352-hd_1920_1080_24fps.mp4",
+     "start": 4,
+     "x": 0.45,
+     "pan": 0.02,
+     "hiz": 1.0,
+     "gamma": 1.5
     },
     {
-      "key": "izeltas-lokma-35",
-      "group": "el-aleti",
-      "tag": "LOKMA TAKIMI",
-      "replikler": [
-        [
-          "SOMUN",
-          "SIKIŞMIŞ."
-        ],
-        [
-          "YER",
-          "DAR."
-        ],
-        [
-          "ANAHTAR",
-          "UYMUYOR."
-        ],
-        [
-          "TAKIMIN",
-          "TAM OLSUN."
-        ]
-      ],
-      "sahneler": [
-        {
-          "file": "work/stok/pexels-9373200.mp4",
-          "url": null,
-          "start": 14,
-          "x": 0.62,
-          "pan": 0.02,
-          "hiz": 1.0,
-          "gamma": 1.25
-        },
-        {
-          "file": "work/stok/pexels-6685025.mp4",
-          "url": "https://videos.pexels.com/video-files/6685025/6685025-hd_1920_1080_30fps.mp4",
-          "start": 3,
-          "x": 0.66,
-          "pan": 0.02,
-          "hiz": 1.0,
-          "gamma": 1.0
-        },
-        {
-          "file": "work/stok/pexels-4941356.mp4",
-          "url": "https://videos.pexels.com/video-files/4941356/4941356-hd_1920_1080_25fps.mp4",
-          "start": 0.5,
-          "x": 0.56,
-          "pan": 0.02,
-          "hiz": 1.0,
-          "gamma": 1.0
-        },
-        {
-          "file": "work/stok/pexels-9373200.mp4",
-          "url": null,
-          "start": 18,
-          "x": 0.62,
-          "pan": 0.02,
-          "hiz": 1.0,
-          "gamma": 1.25
-        }
-      ],
-      "baslik": "İZELTAŞ",
-      "tur_yazi": "35 PARÇA LOKMA TAKIMI",
-      "ozellikler": [
-        "1/4\" ve 1/2\"",
-        "35 parça",
-        "Çantalı set"
-      ],
-      "slogan": "Lokmalar ve cırcır kol tek çantada.",
-      "search_code": "1113001038",
-      "urun": {
-        "marka": "İZELTAŞ",
-        "ad": "Lokma anahtar takımı",
-        "ozellik": "35 parça · 1/4\" ve 1/2\""
-      },
-      "kaynak": "Ürün adı: İzeltaş 1/4\"-1/2\" Lokma Anahtar Takımı 35 Parça 1113001038. Çanta, lokmalar ve cırcır kol ürün fotoğrafında görünüyor.",
-      "format": "reel",
-      "template": "reel_fragman",
-      "stil": "sinematik",
-      "muzik": "h",
-      "kanca_kalibi": "fragman",
-      "kapak_ms": 4900,
-      "url": "https://tuzlahirdavat.com.tr/1-4-1-2-lokma-anahtar-takimi-35parca-izeltas",
-      "product_dir": "work/f-izeltas-lokma-35",
-      "caption": "İzeltaş 35 parça lokma anahtar takımı: 1/4\" ve 1/2\" lokmalar ve cırcır kol tek çantada. 🧰\n\nSanayi, atölye ve servis işleri için.\n\n📤 Tamirci arkadaşına gönder.\n🔎 Sitede “1113001038” arat\n🛒 tuzlahirdavat.com.tr\n✉️ Sipariş: satis5@tuzlacivata.com.tr\n📞 0542 189 02 69\n\n#lokmatakımı #izeltaş #otoservis #elaletleri #tuzlahırdavat",
-      "kaynak_video": "Pexels ve Pixabay lisansı; dosya adlarındaki numaralar video kimliğidir",
-      "medya": "posts/ek/fragman-izeltas-lokma-35",
-      "onay": "2026-11-23"
+     "file": "work/stok/pexels-5846450.mp4",
+     "url": "https://videos.pexels.com/video-files/5846450/5846450-hd_1080_1920_25fps.mp4",
+     "start": 8,
+     "x": 0.5,
+     "pan": 0.02,
+     "hiz": 1.0,
+     "gamma": 1.7
     },
     {
-      "key": "karbosan-thinline",
-      "group": "asindirici",
-      "tag": "KESME TAŞI",
-      "replikler": [
-        [
-          "DEMİRİ",
-          "KES."
-        ],
-        [
-          "PROFİLİ",
-          "KES."
-        ],
-        [
-          "İNCE",
-          "KES."
-        ],
-        [
-          "KARBOSAN'LA",
-          "KES."
-        ]
-      ],
-      "sahneler": [
-        {
-          "file": "work/stok/pexels-5846450.mp4",
-          "url": "https://videos.pexels.com/video-files/5846450/5846450-hd_1080_1920_25fps.mp4",
-          "start": 3,
-          "x": 0.5,
-          "pan": 0.02,
-          "hiz": 1.0,
-          "gamma": 1.7
-        },
-        {
-          "file": "work/stok/pixabay-94063.mp4",
-          "url": "https://cdn.pixabay.com/video/2021/10/31/94063-641767740_large.mp4",
-          "start": 1,
-          "x": 0.6,
-          "pan": 0.02,
-          "hiz": 1.0,
-          "gamma": 1.0
-        },
-        {
-          "file": "work/stok/pexels-6046362.mp4",
-          "url": null,
-          "start": 5,
-          "x": 0.55,
-          "pan": 0.02,
-          "hiz": 1.0,
-          "gamma": 1.0
-        },
-        {
-          "file": "work/stok/pexels-5846450.mp4",
-          "url": "https://videos.pexels.com/video-files/5846450/5846450-hd_1080_1920_25fps.mp4",
-          "start": 14,
-          "x": 0.5,
-          "pan": 0.02,
-          "hiz": 1.0,
-          "gamma": 1.7
-        }
-      ],
-      "baslik": "KARBOSAN",
-      "tur_yazi": "THINLINE KESME TAŞI",
-      "ozellikler": [
-        "115 × 1,6 mm",
-        "Çelik ve demir",
-        "13.300 dev/dk"
-      ],
-      "slogan": "Kesmeye özel taş: taşlama yapma.",
-      "search_code": "910450",
-      "urun": {
-        "kicker": "SİTEMİZDE",
-        "marka": "KARBOSAN",
-        "ad": "NK Thinline kesme taşı",
-        "ozellik": "115 × 1,6 × 22,23 mm · çelik"
-      },
-      "kaynak": "Ürün adı ve ürün fotoğrafındaki etiket: 115 x 1,6 x 22,23 mm, STEEL, max 13.300 RPM, 80 m/s, 'Taşlama yapmayınız'.",
-      "format": "reel",
-      "template": "reel_fragman",
-      "stil": "sinematik",
-      "muzik": "f",
-      "kanca_kalibi": "fragman",
-      "kapak_ms": 4900,
-      "url": "https://tuzlahirdavat.com.tr/115x1-6x22-nk-thinline-kesme-tasi-karbosan",
-      "product_dir": "work/f-karbosan-thinline",
-      "caption": "Karbosan NK Thinline kesme taşı: 115 × 1,6 mm, çelik ve demir kesimi için. ⚙️\n\nEn yüksek devir 13.300 dev/dk (80 m/sn). Yalnız kesme içindir; etiketinde de yazar: taşlama yapmayınız.\n\n📤 Demirci arkadaşına gönder.\n🔎 Sitede “910450” arat\n🛒 tuzlahirdavat.com.tr\n✉️ Sipariş: satis5@tuzlacivata.com.tr\n📞 0542 189 02 69\n\n#kesmetaşı #karbosan #demirci #aşındırıcı #tuzlahırdavat",
-      "kaynak_video": "Pexels ve Pixabay lisansı; dosya adlarındaki numaralar video kimliğidir",
-      "medya": "posts/ek/fragman-karbosan-thinline",
-      "onay": "2026-11-23"
+     "file": "work/stok/pexels-6046352.mp4",
+     "url": "https://videos.pexels.com/video-files/6046352/6046352-hd_1920_1080_24fps.mp4",
+     "start": 11,
+     "x": 0.45,
+     "pan": 0.02,
+     "hiz": 1.0,
+     "gamma": 1.5
     },
     {
-      "key": "tyrolit-flap",
-      "group": "asindirici",
-      "tag": "FLAP DİSK",
-      "replikler": [
-        [
-          "KAYNAK",
-          "DİKİŞİ."
-        ],
-        [
-          "PAS."
-        ],
-        [
-          "YÜZEY",
-          "TEMİZLİĞİ."
-        ],
-        [
-          "TEK DİSK",
-          "YETER."
-        ]
-      ],
-      "sahneler": [
-        {
-          "file": "work/stok/pexels-6046352.mp4",
-          "url": "https://videos.pexels.com/video-files/6046352/6046352-hd_1920_1080_24fps.mp4",
-          "start": 4,
-          "x": 0.45,
-          "pan": 0.02,
-          "hiz": 1.0,
-          "gamma": 1.5
-        },
-        {
-          "file": "work/stok/pexels-5846450.mp4",
-          "url": "https://videos.pexels.com/video-files/5846450/5846450-hd_1080_1920_25fps.mp4",
-          "start": 8,
-          "x": 0.5,
-          "pan": 0.02,
-          "hiz": 1.0,
-          "gamma": 1.7
-        },
-        {
-          "file": "work/stok/pexels-6046352.mp4",
-          "url": "https://videos.pexels.com/video-files/6046352/6046352-hd_1920_1080_24fps.mp4",
-          "start": 11,
-          "x": 0.45,
-          "pan": 0.02,
-          "hiz": 1.0,
-          "gamma": 1.5
-        },
-        {
-          "file": "work/stok/pexels-5846450.mp4",
-          "url": "https://videos.pexels.com/video-files/5846450/5846450-hd_1080_1920_25fps.mp4",
-          "start": 20,
-          "x": 0.5,
-          "pan": 0.02,
-          "hiz": 1.0,
-          "gamma": 1.7
-        }
-      ],
-      "baslik": "TYROLIT ONE",
-      "tur_yazi": "2'Sİ 1 ARADA FLAP DİSK",
-      "ozellikler": [
-        "115 mm · 60 kum",
-        "Çelik ve paslanmaz",
-        "Zirkonyum"
-      ],
-      "slogan": "Disk değiştirmeden çelik ve paslanmaz.",
-      "search_code": "34689695",
-      "urun": {
-        "kicker": "SİTEMİZDE",
-        "marka": "TYROLIT",
-        "ad": "ONE 2in1 flap disk",
-        "ozellik": "115 mm · 60 kum · zirkonyum"
-      },
-      "kaynak": "Ürün sayfası: 2in1 (çelik ve paslanmaz), 60 kum zirkonyum alüminyum, 115 mm, 22,23 mm göbek; taşlama, pas alma, kaynak dikişi düzeltme, yüzey temizleme.",
-      "format": "reel",
-      "template": "reel_fragman",
-      "stil": "sinematik",
-      "muzik": "g",
-      "kanca_kalibi": "fragman",
-      "kapak_ms": 4900,
-      "url": "https://tuzlahirdavat.com.tr/115x60-inoxst-flap-disk-one-serisi-tyrolit-34689695",
-      "product_dir": "work/f-tyrolit-flap",
-      "caption": "Tyrolit ONE 2in1 flap disk: 115 mm, 60 kum; çelikte de paslanmazda da aynı diskle çalış. 🔧\n\nZirkonyum aşındırıcı ile kaynak dikişi düzeltme, pas alma ve yüzey temizleme. Fiberglas altlık, 22,23 mm göbek; 115'lik avuç taşlamaya uyar.\n\n📤 Kaynakçı arkadaşına gönder.\n🔎 Sitede “34689695” arat\n🛒 tuzlahirdavat.com.tr\n✉️ Sipariş: satis5@tuzlacivata.com.tr\n📞 0542 189 02 69\n\n#flapdisk #tyrolit #kaynakçı #aşındırıcı #tuzlahırdavat",
-      "kaynak_video": "Pexels ve Pixabay lisansı; dosya adlarındaki numaralar video kimliğidir",
-      "medya": "posts/ek/fragman-tyrolit-flap",
-      "onay": "2026-11-23"
-    },
-    {
-      "key": "egesan-inox",
-      "group": "asindirici",
-      "tag": "İNOX KESME",
-      "replikler": [
-        [
-          "PASLANMAZ",
-          "KESİLECEK."
-        ],
-        [
-          "ISI",
-          "AZ OLSUN."
-        ],
-        [
-          "KESİM",
-          "İNCE OLSUN."
-        ],
-        [
-          "TAŞ",
-          "İNOX OLSUN."
-        ]
-      ],
-      "sahneler": [
-        {
-          "file": "work/stok/pexels-2386581.mp4",
-          "url": "https://videos.pexels.com/video-files/2386581/2386581-uhd_4096_2160_24fps.mp4",
-          "start": 3,
-          "x": 0.6,
-          "pan": 0.02,
-          "hiz": 1.0,
-          "gamma": 1.35
-        },
-        {
-          "file": "work/stok/pixabay-94063.mp4",
-          "url": "https://cdn.pixabay.com/video/2021/10/31/94063-641767740_large.mp4",
-          "start": 5,
-          "x": 0.6,
-          "pan": 0.02,
-          "hiz": 1.0,
-          "gamma": 1.0
-        },
-        {
-          "file": "work/stok/pexels-6046362.mp4",
-          "url": null,
-          "start": 12,
-          "x": 0.55,
-          "pan": 0.02,
-          "hiz": 1.0,
-          "gamma": 1.0
-        },
-        {
-          "file": "work/stok/pexels-2386581.mp4",
-          "url": "https://videos.pexels.com/video-files/2386581/2386581-uhd_4096_2160_24fps.mp4",
-          "start": 14,
-          "x": 0.6,
-          "pan": 0.02,
-          "hiz": 1.0,
-          "gamma": 1.35
-        }
-      ],
-      "baslik": "EGESAN PRO",
-      "tur_yazi": "İNOX İNCE KESME TAŞI",
-      "ozellikler": [
-        "115 × 1 mm",
-        "Paslanmaz ve çelik",
-        "13.300 dev/dk"
-      ],
-      "slogan": "Soğuk kesim: malzemede en az ısı.",
-      "search_code": "Egesan inox",
-      "urun": {
-        "kicker": "SİTEMİZDE",
-        "marka": "EGESAN",
-        "ad": "Pro serisi inox kesme taşı",
-        "ozellik": "115 × 1 × 22 mm"
-      },
-      "kaynak": "Ürün sayfası: 115 mm çap, 1 mm kalınlık, paslanmaz ve çelikte ince kesim, soğuk kesim (minimum ısı), 13.300 rpm, 80 m/s, Türkiye'de üretim.",
-      "format": "reel",
-      "template": "reel_fragman",
-      "stil": "sinematik",
-      "muzik": "d",
-      "kanca_kalibi": "fragman",
-      "kapak_ms": 4900,
-      "url": "https://tuzlahirdavat.com.tr/115x1x22-inox-kesme-tasi-pro-serisi-egesan--8697442725817",
-      "product_dir": "work/f-egesan-inox",
-      "caption": "Egesan Pro inox ince kesme taşı: 115 × 1 mm, paslanmaz ve çelikte ince kesim. ✨\n\nSoğuk kesim sayesinde malzemede ısı az oluşur. En yüksek devir 13.300 dev/dk (80 m/sn). Türkiye'de üretilir.\n\n📤 Paslanmazcı arkadaşına gönder.\n🔎 Sitede “Egesan inox” arat\n🛒 tuzlahirdavat.com.tr\n✉️ Sipariş: satis5@tuzlacivata.com.tr\n📞 0542 189 02 69\n\n#inoxkesme #egesan #paslanmaz #aşındırıcı #tuzlahırdavat",
-      "kaynak_video": "Pexels ve Pixabay lisansı; dosya adlarındaki numaralar video kimliğidir",
-      "medya": "posts/ek/fragman-egesan-inox",
-      "onay": "2026-11-23"
+     "file": "work/stok/pexels-5846450.mp4",
+     "url": "https://videos.pexels.com/video-files/5846450/5846450-hd_1080_1920_25fps.mp4",
+     "start": 20,
+     "x": 0.5,
+     "pan": 0.02,
+     "hiz": 1.0,
+     "gamma": 1.7
     }
-  ]
+   ],
+   "baslik": "TYROLIT ONE",
+   "tur_yazi": "2'Sİ 1 ARADA FLAP DİSK",
+   "ozellikler": [
+    "115 mm · 60 kum",
+    "Çelik ve paslanmaz",
+    "Zirkonyum"
+   ],
+   "slogan": "Disk değiştirmeden çelik ve paslanmaz.",
+   "search_code": "34689695",
+   "urun": {
+    "kicker": "SİTEMİZDE",
+    "marka": "TYROLIT",
+    "ad": "ONE 2in1 flap disk",
+    "ozellik": "115 mm · 60 kum · zirkonyum"
+   },
+   "kaynak": "Ürün sayfası: 2in1 (çelik ve paslanmaz), 60 kum zirkonyum alüminyum, 115 mm, 22,23 mm göbek; taşlama, pas alma, kaynak dikişi düzeltme, yüzey temizleme.",
+   "format": "reel",
+   "template": "reel_fragman",
+   "stil": "sinematik",
+   "muzik": "g",
+   "kanca_kalibi": "fragman",
+   "kapak_ms": 4900,
+   "url": "https://tuzlahirdavat.com.tr/115x60-inoxst-flap-disk-one-serisi-tyrolit-34689695",
+   "product_dir": "work/f-tyrolit-flap",
+   "caption": "Tyrolit ONE 2in1 flap disk: 115 mm, 60 kum; çelikte de paslanmazda da aynı diskle çalış. 🔧\n\nZirkonyum aşındırıcı ile kaynak dikişi düzeltme, pas alma ve yüzey temizleme. Fiberglas altlık, 22,23 mm göbek; 115'lik avuç taşlamaya uyar.\n\n📤 Kaynakçı arkadaşına gönder.\n🔎 Sitede “34689695” arat\n🛒 tuzlahirdavat.com.tr\n✉️ Sipariş: satis5@tuzlacivata.com.tr\n📞 0542 189 02 69\n\n#flapdisk #tyrolit #kaynakçı #aşındırıcı #tuzlahırdavat",
+   "kaynak_video": "Pexels ve Pixabay lisansı; dosya adlarındaki numaralar video kimliğidir",
+   "medya": "posts/ek/fragman-tyrolit-flap",
+   "onay": "2026-11-23"
+  },
+  {
+   "key": "egesan-inox",
+   "group": "asindirici",
+   "tag": "İNOX KESME",
+   "replikler": [
+    [
+     "PASLANMAZ",
+     "KESİLECEK."
+    ],
+    [
+     "ISI",
+     "AZ OLSUN."
+    ],
+    [
+     "KESİM",
+     "İNCE OLSUN."
+    ],
+    [
+     "TAŞ",
+     "İNOX OLSUN."
+    ]
+   ],
+   "sahneler": [
+    {
+     "file": "work/stok/pexels-2386581.mp4",
+     "url": "https://videos.pexels.com/video-files/2386581/2386581-uhd_4096_2160_24fps.mp4",
+     "start": 3,
+     "x": 0.6,
+     "pan": 0.02,
+     "hiz": 1.0,
+     "gamma": 1.35
+    },
+    {
+     "file": "work/stok/pixabay-94063.mp4",
+     "url": "https://cdn.pixabay.com/video/2021/10/31/94063-641767740_large.mp4",
+     "start": 5,
+     "x": 0.6,
+     "pan": 0.02,
+     "hiz": 1.0,
+     "gamma": 1.0
+    },
+    {
+     "file": "work/stok/pexels-6046362.mp4",
+     "url": null,
+     "start": 12,
+     "x": 0.55,
+     "pan": 0.02,
+     "hiz": 1.0,
+     "gamma": 1.0
+    },
+    {
+     "file": "work/stok/pexels-2386581.mp4",
+     "url": "https://videos.pexels.com/video-files/2386581/2386581-uhd_4096_2160_24fps.mp4",
+     "start": 14,
+     "x": 0.6,
+     "pan": 0.02,
+     "hiz": 1.0,
+     "gamma": 1.35
+    }
+   ],
+   "baslik": "EGESAN PRO",
+   "tur_yazi": "İNOX İNCE KESME TAŞI",
+   "ozellikler": [
+    "115 × 1 mm",
+    "Paslanmaz ve çelik",
+    "13.300 dev/dk"
+   ],
+   "slogan": "Soğuk kesim: malzemede en az ısı.",
+   "search_code": "Egesan inox",
+   "urun": {
+    "kicker": "SİTEMİZDE",
+    "marka": "EGESAN",
+    "ad": "Pro serisi inox kesme taşı",
+    "ozellik": "115 × 1 × 22 mm"
+   },
+   "kaynak": "Ürün sayfası: 115 mm çap, 1 mm kalınlık, paslanmaz ve çelikte ince kesim, soğuk kesim (minimum ısı), 13.300 rpm, 80 m/s, Türkiye'de üretim.",
+   "format": "reel",
+   "template": "reel_fragman",
+   "stil": "sinematik",
+   "muzik": "d",
+   "kanca_kalibi": "fragman",
+   "kapak_ms": 4900,
+   "url": "https://tuzlahirdavat.com.tr/115x1x22-inox-kesme-tasi-pro-serisi-egesan--8697442725817",
+   "product_dir": "work/f-egesan-inox",
+   "caption": "Egesan Pro inox ince kesme taşı: 115 × 1 mm, paslanmaz ve çelikte ince kesim. ✨\n\nSoğuk kesim sayesinde malzemede ısı az oluşur. En yüksek devir 13.300 dev/dk (80 m/sn). Türkiye'de üretilir.\n\n📤 Paslanmazcı arkadaşına gönder.\n🔎 Sitede “Egesan inox” arat\n🛒 tuzlahirdavat.com.tr\n✉️ Sipariş: satis5@tuzlacivata.com.tr\n📞 0542 189 02 69\n\n#inoxkesme #egesan #paslanmaz #aşındırıcı #tuzlahırdavat",
+   "kaynak_video": "Pexels ve Pixabay lisansı; dosya adlarındaki numaralar video kimliğidir",
+   "medya": "posts/ek/fragman-egesan-inox",
+   "onay": "2026-11-23"
+  }
+ ]
 }

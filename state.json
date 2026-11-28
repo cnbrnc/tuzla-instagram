@@ -141,6 +141,16 @@
    "ek": true
   },
   {
+   "date": "2026-11-29T10:00:00",
+   "id": "2026-11-29-bil-88-109",
+   "type": "reel",
+   "key": "bil-88-109",
+   "group": "baglanti",
+   "metricool": "https://app.metricool.com/planner/calendar?blogId=7877690&openWithPostUuid=-1218067988823913096",
+   "ek": true,
+   "tur": "deneme_reels"
+  },
+  {
    "date": "2027-01-05T10:00:00",
    "id": "2027-01-05-site-tanitim-uzun",
    "type": "reel",
@@ -305,7 +315,8 @@
   "2026-11-25: Kullanıcı GFB filmini \"daha GFB özel\" istedi (\"matkap ucu videosunda GFB vurgusu olsun ya da diğer ürünlerde\"). İkinci sürüm gönderildi: her cümlede marka adı geçiyor ve üstte o cümlenin gerçek GFB ürünü kartta duruyor (fotoğraf + GFB + kod + ad; yeni alan `replik_urun`). Cümleler: GFB matkap ucu metali deler / GFB murç betonu kırar / GFB XPRO bits vidayı sıkar / 1.000+ GFB ürünü sitemizde / Hepsi GFB. Torna-freze sahneleri çıkarıldı (GFB freze, torna kalemi, torna aynası stokta yok). Stok görüntüdeki uçlar temsilî; kullanıcıya söylendi, gerçek GFB ucuyla kısa çekim gönderirse değiştirilir. ONAY BEKLİYOR; planlanmadı.",
   "2026-11-25: Kullanıcı GFB vurgulu ikinci sürümü beğendi (\"bunu kaydettim\"); bizim hesap için yayın günü henüz söylenmedi, planlanmadı. İSTİSNA: GFB kendi hesabında paylaşmak için, Tuzla Hırdavat tanıtımı olmayan bir video rica etmiş; kullanıcı istedi, ürün çeşidi artırıldı. Marka filmi gönderildi: taslak/gfb-tanitim/gfb-marka.json (15 sn, müzik h; `marka_filmi` alanı: Tuzla logosu, sitesi, e-postası, telefonu ve depo çekimi yok; kapanışta GFB ve www.gfb.com.tr; cümle başına iki ürün kartı; 3×3 ürün karosu, toplam 15 ayrı ürün). Bu film BİZİM HESAPTA YAYINLANMAZ, Metricool'a planlanmaz, depoya medya konmaz; kullanıcı dosyayı GFB'ye kendisi iletir.",
   "2026-11-25: Kullanıcı GFB'nin tesis fotoğrafını gönderdi (havadan çekim, GFB tabelalı; \"yerleri de bu, bir yere sıkıştır\"). GFB marka filminin son sahnesi bu fotoğraf oldu (8. saniyeden itibaren; son cümle \"Tek çatı altında, hepsi GFB.\"). Fotoğraf küçük (971×498), görüntü biraz yumuşak; kaynağı bilinmiyor, kullanıcıya GFB'den büyük boyunu istemesi söylendi. Fotoğraf depoya konmadı (work/gfb/yer/).",
-  "2026-11-25: Kullanıcı GFB'nin iki depo fotoğrafını gönderdi ve GFB marka filminde \"daha çok çeşit ve güçlü stok vurgusu\" istedi (\"çeşitten vuracağız\"). Üçüncü sürüm gönderildi: taslak/gfb-tanitim/gfb-marka-cesit.json (17 sn, uzat 8, 6 cümle; her cümlede 4 ürün kartı döner, sonda 12 karo: toplam 36 ayrı GFB ürünü; son cümleler \"2.800+ çeşit, tek çatı altında\" (tesis fotoğrafı) ve \"Depo dolu, stok hazır\" (depo fotoğrafları)). \"2.800+\" GFB Haziran 2026 fiyat listesindeki fiyatlı satırlar sayılarak bulundu (2.831); GFB doğrulamalı. Bizim hesapta yayınlanmaz; fotoğraflar depoya konmadı (work/gfb/yer/)."
+  "2026-11-25: Kullanıcı GFB'nin iki depo fotoğrafını gönderdi ve GFB marka filminde \"daha çok çeşit ve güçlü stok vurgusu\" istedi (\"çeşitten vuracağız\"). Üçüncü sürüm gönderildi: taslak/gfb-tanitim/gfb-marka-cesit.json (17 sn, uzat 8, 6 cümle; her cümlede 4 ürün kartı döner, sonda 12 karo: toplam 36 ayrı GFB ürünü; son cümleler \"2.800+ çeşit, tek çatı altında\" (tesis fotoğrafı) ve \"Depo dolu, stok hazır\" (depo fotoğrafları)). \"2.800+\" GFB Haziran 2026 fiyat listesindeki fiyatlı satırlar sayılarak bulundu (2.831); GFB doğrulamalı. Bizim hesapta yayınlanmaz; fotoğraflar depoya konmadı (work/gfb/yer/).",
+  "2026-11-28: Karne (3 hafta): takipçi 1.498 → 1.500; haftalık erişim toplamı 458 / 490 / 438 (Cuma'ya kadar); 13 gönderide 2 kaydetme, 0 paylaşım; Reels'te ilk 3 sn'de geçme %72–92, erişim 185 → 115; ürün kaydırmalısı 32–48, İpucu 50–99. Kullanıcı: \"Canlandırdık ama yayılamıyoruz. Yapabileceğin her şeyi yap; değişmesi gereken varsa değiştir, yeni film ya da gönderi gerekiyorsa yap. Önümüzdeki ay yokum, planını ona göre yap.\" YAPILAN: (1) Aralık'ın beş Çarşamba ürün kaydırmalısı (Scheppach, Gedore Red, ATG, Werka, Bosch GSB) plandan çıkarıldı; yerlerine DENEME REELS (Instagram Trial Reel: önce yalnız takip etmeyenlere gösterilir) olarak beş yeni 'Bil bakalım' cıvata-paslanmaz videosu kondu: 2 Ara mıknatıs, 9 Ara A2/A4, 16 Ara M8 mi 5/16, 23 Ara M8 imbusa kaç alyan, 30 Ara A2-70. Aynı gönderiler güncellendi (uuid aynı); ay sayısı değişmedi (Aralık 19). (2) Sınama için 29 Kasım Pazar 10:00'a altıncı deneme Reels'i eklendi (8.8 mi 10.9 mu; Metricool id 445573265, uuid -1218067988823913096); Kasım 20 gönderiyle sınırda. (3) Yayın saati değişmedi: Metricool'un en iyi saat verisi hafta içi 10:00'ı zirve gösteriyor. Çıkarılan kaydırmalılar weeks/bekleyen-kaydirmali.json içinde. Ocak kuyruğundaki üç 'Bil bakalım' öğesi kullanıldı; 3 Ocak'ta robot dağarcıktan yenisini yazar."
  ],
  "ses_sirasi": 4,
  "kullanilan_yedekler": [],
@@ -318,5 +329,26 @@
   "kapsam": "Haftanın iki Reels'i, aynı gün hikaye olarak (aynı video, metinsiz, bağlantısız)",
   "onay": "2026-11-09",
   "sonuc_sunulacak": "2027-01-03"
+ },
+ "kullanilan_fikirler": [
+  "bil-88-109",
+  "bil-a2-a4",
+  "bil-m8-516",
+  "bil-miknatis",
+  "bil-imbus-alyan",
+  "bil-a2-70"
+ ],
+ "deneme_reels": {
+  "baslangic": "2026-11-29",
+  "gunler": [
+   "2026-11-29",
+   "2026-12-02",
+   "2026-12-09",
+   "2026-12-16",
+   "2026-12-23",
+   "2026-12-30"
+  ],
+  "otomatik_paylas": false,
+  "not": "Metricool API'si 'herkesle otomatik paylaş' ayarını kabul etmiyor (shareTrialAutomatically hep false döner); kullanıcı Metricool'da elle açabilir."
  }
 }
