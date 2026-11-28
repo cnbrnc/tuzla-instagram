@@ -1,0 +1,57 @@
+{% extends "reel_taban.html" %}
+{# "Müşteri ne istiyor?": seslendirmeli, esprili Reels (tarif.py hazırlar). Zemin: gerçek görüntü (sahneler).
+   Her espri: müşteri balonu (ses + kelime kelime yazı, c0–c1) → "ne istiyor?" (c1–r) → hırdavatçının cevabı ve ürün (r–son).
+   Zamanlar seslerin süresinden gelir; elle değiştirme. Yazı sessiz izleyen için altyazı görevi de görür. #}
+{% block style %}
+@keyframes balon{0%{opacity:0;transform:translateY(46px) scale(.9)}60%{opacity:1;transform:translateY(-6px) scale(1.02)}100%{opacity:1;transform:none}}
+@keyframes sil{to{opacity:0;transform:translateY(-26px)}}
+@keyframes gor{from{opacity:0}to{opacity:1}}
+@keyframes yok{to{opacity:0}}
+@keyframes nokta{0%,100%{opacity:.2}50%{opacity:1}}
+@keyframes cevap{0%{opacity:0;transform:scale(1.25)}60%{opacity:1;transform:scale(.97)}100%{opacity:1;transform:none}}
+@keyframes damga{0%{opacity:0;transform:rotate(-8deg) scale(2.2)}70%{opacity:1;transform:rotate(-8deg) scale(.94)}100%{opacity:1;transform:rotate(-8deg) scale(1)}}
+.sin .kamera{animation:none}
+.sin .perde{background:linear-gradient(180deg,rgba(3,6,13,.86) 0%,rgba(3,6,13,.6) 28%,rgba(3,6,13,.52) 66%,rgba(3,6,13,.88) 100%)}
+.bas{position:absolute;left:60px;right:150px;top:280px;font-size:124px;line-height:.94;color:var(--accent);text-shadow:0 6px 40px rgba(0,0,0,.85);animation:yok .2s ease-in {{ kart - 0.1 }}s forwards}
+.gag{position:absolute;left:60px;right:150px;top:580px;display:flex;flex-direction:column;gap:34px}
+.mus{align-self:flex-start;max-width:830px;background:#fff;color:#14171C;border-radius:44px 44px 44px 10px;padding:30px 42px 40px;box-shadow:0 30px 80px rgba(0,0,0,.55);opacity:0}
+.et{display:block;font-weight:700;font-size:28px;letter-spacing:.16em;margin-bottom:12px}
+.mus .et{color:#5B6472}
+.mus p{margin:0;font-weight:700;font-size:74px;line-height:1.14}
+.mus p span{opacity:0}
+.alt{position:relative;height:430px}
+.dus{position:absolute;left:10px;top:20px;font-weight:700;font-size:64px;color:#fff;text-shadow:0 2px 20px rgba(0,0,0,.9);opacity:0}
+.dus i{font-style:normal;display:inline-block;animation:nokta .6s linear infinite}
+.dus i:nth-child(2){animation-delay:.2s}.dus i:nth-child(3){animation-delay:.4s}
+.cev{position:absolute;right:0;top:0;display:flex;align-items:center;gap:28px;background:var(--accent);color:#0E1B33;border-radius:44px 44px 10px 44px;padding:26px 44px 30px 30px;box-shadow:0 30px 80px rgba(0,0,0,.6);opacity:0}
+.cev.urunsuz{padding-left:44px}
+.cev .f{flex:none;width:300px;height:300px;border-radius:30px;background:#fff;display:flex;align-items:center;justify-content:center;overflow:hidden}
+.cev .f img{display:block;max-width:264px;max-height:264px;width:auto;height:auto}
+.cev .y{display:flex;flex-direction:column}
+.cev .et{color:#193D73}
+.cev b{font-size:150px;line-height:.92;white-space:nowrap}
+.cev .urunsuz b,.cev.urunsuz b{font-size:112px}
+.cev small{margin-top:10px;font-weight:700;font-size:38px;line-height:1.15;color:#193D73}
+.damga{position:absolute;right:20px;top:250px;border:8px solid #16A34A;color:#16A34A;background:rgba(255,255,255,.96);border-radius:22px;padding:8px 30px;font-size:92px;line-height:1;letter-spacing:.04em;opacity:0;box-shadow:0 20px 60px rgba(0,0,0,.5)}
+{% for g in gaglar %}{% set i = loop.index0 %}
+.g{{ i }}{animation:sil .16s ease-in {{ g.son }}s forwards}
+.g{{ i }} .mus{animation:balon .3s cubic-bezier(.2,.8,.2,1) {{ g.c0 - 0.28 }}s both}
+{% for w in g.kelimeler %}.g{{ i }} .mus p span:nth-child({{ loop.index }}){animation:gor .1s linear {{ w.t if not (i == 0 and loop.index0 < 2) else -0.1 }}s both}
+{% endfor %}
+.g{{ i }} .dus{animation:gor .15s linear {{ g.c1 }}s both,yok .1s linear {{ g.r - 0.08 }}s forwards}
+.g{{ i }} .cev{animation:cevap .3s cubic-bezier(.2,.8,.3,1) {{ g.r }}s both}
+.g{{ i }} .damga{animation:damga .3s cubic-bezier(.2,.9,.3,1) {{ g.r + 0.75 }}s both}
+{% endfor %}
+{% endblock %}
+{% block sahne %}
+<div class="bas disp">{% for l in baslik %}{{ l }}{% if not loop.last %}<br>{% endif %}{% endfor %}</div>
+{% for g in gaglar %}<div class="gag g{{ loop.index0 }}">
+<div class="mus"><span class="et">MÜŞTERİ</span><p>{% for w in g.kelimeler %}<span>{{ w.k }} </span>{% endfor %}</p></div>
+<div class="alt">
+<div class="dus">Ne istiyor<i>.</i><i>.</i><i>.</i></div>
+<div class="cev{% if not g.urun %} urunsuz{% endif %}">{% if g.urun %}<div class="f"><img src="{{ g.urun.image }}" alt=""></div>{% endif %}<div class="y"><span class="et">HIRDAVATÇI</span><b class="disp">{{ g.cevap }}</b>{% if g.alt %}<small>{{ g.alt }}</small>{% endif %}</div></div>
+{% if g.damga %}<div class="damga disp">{{ g.damga }}</div>{% endif %}
+</div>
+</div>
+{% endfor %}
+{% endblock %}

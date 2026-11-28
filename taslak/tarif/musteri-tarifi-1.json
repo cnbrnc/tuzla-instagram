@@ -1,0 +1,211 @@
+{
+ "hafta": "taslak",
+ "taslak": "28 Kasım 2026: seslendirmeli, esprili deneme videosu (Müşteri ne istiyor?); onay bekliyor",
+ "posts": [
+  {
+   "id": "musteri-tarifi-1",
+   "key": "musteri-tarifi-1",
+   "format": "reel",
+   "template": "reel_tarif",
+   "stil": "sinematik",
+   "group": "mizah",
+   "kanca_kalibi": "musteri-tarifi",
+   "tag": "POV: HIRDAVATÇISIN",
+   "baslik": [
+    "MÜŞTERİ",
+    "NE İSTİYOR?"
+   ],
+   "gaglar": [
+    {
+     "musteri": "Abi, şu matkabın ucundaki dönen zımbırtıdan var mı?",
+     "cevap": "MANDREN",
+     "cevap_ses": "Mandren.",
+     "alt": "Matkap ucunu tutan parça",
+     "urun": {
+      "product_dir": "work/gfb/e35"
+     },
+     "bekle": 0.6,
+     "kal": 0.5,
+     "c0": 0.15,
+     "c1": 2.751,
+     "r": 3.351,
+     "son": 4.551,
+     "kelimeler": [
+      {
+       "k": "Abi,",
+       "t": 0.2
+      },
+      {
+       "k": "şu",
+       "t": 0.494
+      },
+      {
+       "k": "matkabın",
+       "t": 0.788
+      },
+      {
+       "k": "ucundaki",
+       "t": 1.081
+      },
+      {
+       "k": "dönen",
+       "t": 1.375
+      },
+      {
+       "k": "zımbırtıdan",
+       "t": 1.669
+      },
+      {
+       "k": "var",
+       "t": 1.963
+      },
+      {
+       "k": "mı?",
+       "t": 2.257
+      }
+     ]
+    },
+    {
+     "musteri": "Usta, vidanın altına konan yuvarlak teneke lazım.",
+     "cevap": "PUL",
+     "cevap_ses": "Pul, abi.",
+     "alt": "DIN 125 düz pul",
+     "urun": {
+      "product_dir": "work/a4/m10-inox-pul-din125-a4-316"
+     },
+     "bekle": 0.6,
+     "kal": 0.5,
+     "c0": 4.671,
+     "c1": 7.48,
+     "r": 8.08,
+     "son": 9.269,
+     "kelimeler": [
+      {
+       "k": "Usta,",
+       "t": 4.721
+      },
+      {
+       "k": "vidanın",
+       "t": 5.086
+      },
+      {
+       "k": "altına",
+       "t": 5.452
+      },
+      {
+       "k": "konan",
+       "t": 5.818
+      },
+      {
+       "k": "yuvarlak",
+       "t": 6.183
+      },
+      {
+       "k": "teneke",
+       "t": 6.549
+      },
+      {
+       "k": "lazım.",
+       "t": 6.915
+      }
+     ]
+    },
+    {
+     "musteri": "Abi, şeyin şeyi var mı? Hani şey yapınca şey oluyor ya.",
+     "cevap": "ANLADIM ABİ.",
+     "cevap_ses": "Anladım abi.",
+     "damga": "BULDUK",
+     "urun": null,
+     "bekle": 0.9,
+     "kal": 1.0,
+     "c0": 9.389,
+     "c1": 12.326,
+     "r": 13.226,
+     "son": 15.217,
+     "kelimeler": [
+      {
+       "k": "Abi,",
+       "t": 9.439
+      },
+      {
+       "k": "şeyin",
+       "t": 9.683
+      },
+      {
+       "k": "şeyi",
+       "t": 9.928
+      },
+      {
+       "k": "var",
+       "t": 10.172
+      },
+      {
+       "k": "mı?",
+       "t": 10.416
+      },
+      {
+       "k": "Hani",
+       "t": 10.66
+      },
+      {
+       "k": "şey",
+       "t": 10.905
+      },
+      {
+       "k": "yapınca",
+       "t": 11.149
+      },
+      {
+       "k": "şey",
+       "t": 11.393
+      },
+      {
+       "k": "oluyor",
+       "t": 11.638
+      },
+      {
+       "k": "ya.",
+       "t": 11.882
+      }
+     ]
+    }
+   ],
+   "uzat": 9.27,
+   "kart": 16.02,
+   "bg_gecis": 999,
+   "sahneler": [
+    {
+     "file": "work/dukkan/d-3601.mp4",
+     "start": 0.3,
+     "hiz": 0.7,
+     "sure": 4.671
+    },
+    {
+     "file": "work/dukkan/d-3602.mp4",
+     "start": 0.2,
+     "hiz": 0.7,
+     "sure": 4.718
+    },
+    {
+     "file": "work/dukkan/d-3596.mp4",
+     "start": 0.2,
+     "hiz": 0.5,
+     "sure": 5.948
+    },
+    {
+     "file": "work/dukkan/d-3602.mp4",
+     "start": 3.5,
+     "hiz": 0.7
+    }
+   ],
+   "ses_dosya": "work/ses/tts/musteri-tarifi-1/karisim.wav",
+   "seslendirme": true,
+   "kapanis_k": "SEN TARİF ET",
+   "search_code": "BİZ BULURUZ",
+   "kapak_ms": 1500,
+   "caption": "Müşteri ne istiyor? 🤔 Sen kaçını bildin?\n\nSana en garip nasıl tarif ettiler? Yoruma yaz, en iyisini videoya koyalım.\n\n➕ Takip et: her hafta yeni hırdavat hâlleri.\n📤 Hırdavatçı arkadaşına gönder.\n🛒 tuzlahirdavat.com.tr\n✉️ Sipariş: satis5@tuzlacivata.com.tr\n📞 0542 189 02 69\n\n#hırdavat #usta #sanayi #komik #tuzlahırdavat",
+   "kaynak": "Espri: müşterilerin ürünleri tarif etme biçimi (hırdavatçı esprisi). Ürünler: GFB 2725 mandren, DIN 125 pul (fotoğraflar sitenin kendi ürün sayfalarından). Sesler yapay: Piper 'fahrettin' (müşteri) ve 'fettah' (hırdavatçı), ikisi de CC0 veriyle eğitilmiş.",
+   "kaynak_video": "Zemin: kullanıcının kendi dükkân ve depo çekimleri (3601, 3602, 3596)."
+  }
+ ]
+}

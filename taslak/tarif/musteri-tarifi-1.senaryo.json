@@ -1,0 +1,71 @@
+{
+ "id": "musteri-tarifi-1",
+ "taslak": "28 Kasım 2026: seslendirmeli, esprili deneme videosu (Müşteri ne istiyor?); onay bekliyor",
+ "baslik": [
+  "MÜŞTERİ",
+  "NE İSTİYOR?"
+ ],
+ "tag": "POV: HIRDAVATÇISIN",
+ "gaglar": [
+  {
+   "musteri": "Abi, şu matkabın ucundaki dönen zımbırtıdan var mı?",
+   "cevap": "MANDREN",
+   "cevap_ses": "Mandren.",
+   "alt": "Matkap ucunu tutan parça",
+   "urun": {
+    "product_dir": "work/gfb/e35"
+   },
+   "bekle": 0.6,
+   "kal": 0.5
+  },
+  {
+   "musteri": "Usta, vidanın altına konan yuvarlak teneke lazım.",
+   "cevap": "PUL",
+   "cevap_ses": "Pul, abi.",
+   "alt": "DIN 125 düz pul",
+   "urun": {
+    "product_dir": "work/a4/m10-inox-pul-din125-a4-316"
+   },
+   "bekle": 0.6,
+   "kal": 0.5
+  },
+  {
+   "musteri": "Abi, şeyin şeyi var mı? Hani şey yapınca şey oluyor ya.",
+   "cevap": "ANLADIM ABİ.",
+   "cevap_ses": "Anladım abi.",
+   "damga": "BULDUK",
+   "urun": null,
+   "bekle": 0.9,
+   "kal": 1.0
+  }
+ ],
+ "kapanis_k": "SEN TARİF ET",
+ "kapanis": "BİZ BULURUZ",
+ "kapanis_ses": "Sen tarif et, biz buluruz.",
+ "sahneler": [
+  {
+   "file": "work/dukkan/d-3601.mp4",
+   "start": 0.3,
+   "hiz": 0.7
+  },
+  {
+   "file": "work/dukkan/d-3602.mp4",
+   "start": 0.2,
+   "hiz": 0.7
+  },
+  {
+   "file": "work/dukkan/d-3596.mp4",
+   "start": 0.2,
+   "hiz": 0.5
+  },
+  {
+   "file": "work/dukkan/d-3602.mp4",
+   "start": 3.5,
+   "hiz": 0.7
+  }
+ ],
+ "kaynak": "Espri: müşterilerin ürünleri tarif etme biçimi (hırdavatçı esprisi). Ürünler: GFB 2725 mandren, DIN 125 pul (fotoğraflar sitenin kendi ürün sayfalarından). Sesler yapay: Piper 'fahrettin' (müşteri) ve 'fettah' (hırdavatçı), ikisi de CC0 veriyle eğitilmiş.",
+ "kaynak_video": "Zemin: kullanıcının kendi dükkân ve depo çekimleri (3601, 3602, 3596).",
+ "caption": "Müşteri ne istiyor? 🤔 Sen kaçını bildin?\n\nSana en garip nasıl tarif ettiler? Yoruma yaz, en iyisini videoya koyalım.\n\n➕ Takip et: her hafta yeni hırdavat hâlleri.\n📤 Hırdavatçı arkadaşına gönder.\n🛒 tuzlahirdavat.com.tr\n✉️ Sipariş: satis5@tuzlacivata.com.tr\n📞 0542 189 02 69\n\n#hırdavat #usta #sanayi #komik #tuzlahırdavat",
+ "hiz": 1.1
+}

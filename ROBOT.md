@@ -584,6 +584,17 @@ Kullanıcı 23 Kasım 2026'da Aralık'ın 10 ürün Reels'inin yeni türlere çe
   - **Yayınlanmadıysa** (hata): Kalan Çarşamba deneme Reels'lerini normal Reels'e çevir. Her biri için `getScheduledPosts` ile o günü bul, `updateScheduledPost` ile aynı içeriği yalnız `instagramData` değişmiş olarak gönder: `{"type": "REEL", "showReelOnFeed": true}`. Haftanın dosyasında `metricool.tur` değerini `"REEL"` yap, `notes` listesine yaz. Böylece video en azından takipçilere gider.
 - **3 Ocak 2027 onay mesajında:** Deneme Reels'lerinin sonucunu yaz (Aralık'ta yeni takipçi ve haftalık erişim, Kasım'la kıyas) ve kullanıcıya sor: Çarşamba deneme Reels'i sürsün mü? `reels_bil` kuyruğundaki üç öğe bu iş için kullanıldı; Pazartesi için dağarcıktan yenisini yaz (`python3 fikir.py sec 2027-01-04`).
 
+### 28 Kasım 2026 akşamı: seslendirme ve mizah (kullanıcının yeni yönü)
+
+Kullanıcının sözleri: "Ekranda kalma süresi uzun olmalı, gören hemen geçmemeli." · "Seslendirmeli videon hiç yok; hep müzik gittik, bu hata. Müzik, seslendirme ya da karma olsun." · "Çok ciddi gidiyoruz; ürün tanıtımı ve bilgi ciddi olabilir ama komik kurgular da lazım." · "TikTok trendlerindeki temaları kullanalım."
+
+- **Seslendirme:** `seslendir.py` (Piper). Sesler `fahrettin` ve `fettah` (CC0; ticari kullanım serbest). `dfki` sesi kullanılmaz (ticari kullanım yasak). Kurulum: `pip install --break-system-packages piper-tts`; modeller ilk kullanımda GitHub'dan `work/tts/` altına iner. Ses yapaydır; robot dinleyemez, telaffuzu kullanıcı onaylar. Yabancı kelime ve kısaltmaları okunduğu gibi yaz (örn. "DIN" yerine "din", "M8" yerine "em sekiz").
+- **Yeni tür, "Müşteri ne istiyor?" (`reel_tarif`):** Müşteri ürünü kendi diliyle tarif eder (ses + kelime kelime yazı), izleyen tahmin eder, hırdavatçı cevaplar ve ürün görünür; son espride ürün yoktur. Hazırlama: senaryoyu yaz (`taslak/tarif/<ad>.senaryo.json`), `python3 tarif.py <senaryo> <hafta.json>`, sonra `python3 reel.py <hafta.json> <klasör>`. Zamanlar seslerin süresinden çıkar; sesi `ses_dosya` taşır. Zemin: kullanıcının kendi dükkân çekimleri.
+- **Mizah kuralları:** Müşteriyle alay etme; espri tarifin kendisinde ve hırdavatçının anlamasında. Kalıp yargı, argo, küfür yok. Ürün tanıtımı ve güvenlik bilgisi ciddi kalır.
+- **Trend biçimleri:** Biçim ve tema alınır; başkasının videosu, sesi ya da görüntüsü alınmaz. Instagram müziği Facebook bağlantısı gelene kadar eklenemez.
+- **Yapılmayacak:** Sahte hesapla yorum, beğeni ya da takipçi (kullanıcı sordu, reddedildi). "Yoruma FİYAT yaz" satırı, DM'e bakacak biri olunca eklenir (Aralık'ta yok).
+- İlk deneme `taslak/tarif/musteri-tarifi-1.json`: onay bekliyor; onaysız planlama.
+
 ### Adımlar
 1. **Karne:** 3. adımdaki karneyi çıkar ve `state.json` dosyasına ekle.
 2. **Geçen hafta:** Geçen haftayı 2. adımdaki gibi kontrol et.

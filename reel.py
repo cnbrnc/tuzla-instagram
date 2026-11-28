@@ -54,7 +54,7 @@ REEL_STYLE_DEFAULT = "max-width:860px;max-height:640px;width:auto;height:auto"
 # Yeni türlerin sesi ses_tur.py ile üretilir; zamanlaması reel_bil.html ve reel_yd.html ile aynıdır.
 SOUNDS = {k: os.path.join(ROOT, "assets", "reel-ses-%s.wav" % k)
           for k in ("enerjik", "atolye", "derin", "efekt", "bil", "yd", "bil-sin", "yd-sin")}
-DEFAULT_SOUND = {"reel": "enerjik", "reel_bil": "bil", "reel_yd": "yd", "reel_tanitim": "yd", "reel_fragman": "yd", "reel_oyun": "yd"}
+DEFAULT_SOUND = {"reel": "enerjik", "reel_bil": "bil", "reel_yd": "yd", "reel_tanitim": "yd", "reel_fragman": "yd", "reel_oyun": "yd", "reel_tarif": "yd"}
 PRO_TUR = {"reel_bil": "bil", "reel_yd": "yd", "reel_tanitim": "urun", "reel_fragman": "fragman", "reel_oyun": "urun"}      # ses_pro.py'deki zaman çizelgesi
 
 
@@ -136,7 +136,13 @@ def main():
             ctx.update(post)
             bg = post.get("bg_video") if post.get("stil") == "sinematik" and tpl != "reel" else None
             # Fragman: birden çok sahne art arda kesilir; her biri {"file", "start", "x", "pan", "hiz", "sure"}
-            sahneler = post.get("sahneler") if tpl == "reel_fragman" else None
+            sahneler = post.get("sahneler") if tpl in ("reel_fragman", "reel_tarif") else None
+            if tpl == "reel_tarif":
+                if not sahneler:
+                    raise SystemExit("HATA: reel_tarif için sahneler (zemin görüntüsü) gerekir: %s" % post["id"])
+                bg = sahneler[0]
+                # Seslendirmeli espri videosu (tarif.py hazırlar): her espride ürün fotoğrafı olabilir
+                ctx["gaglar"] = [dict(g, urun=with_image(g["urun"]) if g.get("urun") else None) for g in post["gaglar"]]
             if tpl == "reel_fragman":
                 if not sahneler or post.get("stil") != "sinematik":
                     raise SystemExit("HATA: reel_fragman için stil=sinematik ve sahneler (gerçek görüntü) gerekir: %s" % post["id"])
@@ -211,6 +217,8 @@ def main():
                     audio = yol
                 else:
                     print("UYARI: profesyonel ses üretilemedi, kodla üretilmiş ses kullanılıyor:", post["id"])
+            if post.get("ses_dosya"):          # hazır karışım (seslendirme + efekt): tarif.py yazar
+                audio = mutlak(post["ses_dosya"])
             if audio and os.path.exists(audio):
                 audio_in = ["-i", audio]
                 audio_fx = ["-af", "loudnorm=I=-14:TP=-1.5:LRA=11", "-ar", "44100"]
