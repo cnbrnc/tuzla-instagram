@@ -1,238 +1,196 @@
 {
-  "hafta": "2026-12-21",
-  "on_planli": true,
-  "posts": [
+ "hafta": "2026-12-21",
+ "on_planli": true,
+ "posts": [
+  {
+   "key": "bosch-panc-67",
+   "group": "panc",
+   "url": "https://tuzlahirdavat.com.tr/67mm-sheet-metal-panc-pro-sm-pc-plus-hc-bosch-2608594461",
+   "search_code": "panç 67 mm",
+   "caption": "Bil bakalım: panç metalde yüksek devirde mi, düşük devirde mi kullanılır? 🤔 Tahminini yoruma yaz: A mı, B mi? Cevap videoda.\n\nBosch PRO Sheet Metal 67 mm panç: kobalt alaşımlı bimetal, Power Change Plus bağlantı. Panoya, saca, paslanmaz panele buat deliğini temiz aç. ⚡\n\n📤 Elektrikçi arkadaşına gönder.\n🔎 Sitede “panç 67 mm” arat\n🛒 tuzlahirdavat.com.tr\n✉️ Sipariş: satis5@tuzlacivata.com.tr\n📞 0542 189 02 69\n\n#panç #bosch #elektrikçi #elektrikpanosu #tuzlahırdavat",
+   "id": "2026-12-21-bosch-panc-67",
+   "date": "2026-12-21",
+   "format": "reel",
+   "product_dir": "work/bosch-panc-67",
+   "metricool": {
+    "uuid": "9081701053126887280",
+    "ilk_id": 419254039,
+    "url": "https://app.metricool.com/planner/calendar?blogId=7877690&openWithPostUuid=9081701053126887280",
+    "planlandi": "2026-11-06",
+    "guncellendi": "2026-11-23",
+    "son_id": 438948392,
+    "ses_guncellendi": "2026-11-23"
+   },
+   "template": "reel_bil",
+   "tag": "BİL BAKALIM",
+   "question_kicker": "ELEKTRİK PANOSU",
+   "question": [
+    "Panç metalde",
+    "hangi devirde?"
+   ],
+   "options": [
     {
-      "key": "bosch-panc-67",
-      "group": "panc",
-      "url": "https://tuzlahirdavat.com.tr/67mm-sheet-metal-panc-pro-sm-pc-plus-hc-bosch-2608594461",
-      "search_code": "panç 67 mm",
-      "caption": "Bil bakalım: panç metalde yüksek devirde mi, düşük devirde mi kullanılır? 🤔 Tahminini yoruma yaz: A mı, B mi? Cevap videoda.\n\nBosch PRO Sheet Metal 67 mm panç: kobalt alaşımlı bimetal, Power Change Plus bağlantı. Panoya, saca, paslanmaz panele buat deliğini temiz aç. ⚡\n\n📤 Elektrikçi arkadaşına gönder.\n🔎 Sitede “panç 67 mm” arat\n🛒 tuzlahirdavat.com.tr\n✉️ Sipariş: satis5@tuzlacivata.com.tr\n📞 0542 189 02 69\n\n#panç #bosch #elektrikçi #elektrikpanosu #tuzlahırdavat",
-      "id": "2026-12-21-bosch-panc-67",
-      "date": "2026-12-21",
-      "format": "reel",
-      "product_dir": "work/bosch-panc-67",
-      "metricool": {
-        "uuid": "9081701053126887280",
-        "ilk_id": 419254039,
-        "url": "https://app.metricool.com/planner/calendar?blogId=7877690&openWithPostUuid=9081701053126887280",
-        "planlandi": "2026-11-06",
-        "guncellendi": "2026-11-23",
-        "son_id": 438948392,
-        "ses_guncellendi": "2026-11-23"
-      },
-      "template": "reel_bil",
-      "tag": "BİL BAKALIM",
-      "question_kicker": "ELEKTRİK PANOSU",
-      "question": [
-        "Panç metalde",
-        "hangi devirde?"
-      ],
-      "options": [
-        {
-          "big": "YÜKSEK",
-          "label": "devir"
-        },
-        {
-          "big": "DÜŞÜK",
-          "label": "devir"
-        }
-      ],
-      "answer": 1,
-      "answer_text": "Cevap: Düşük devir",
-      "why": [
-        "Yüksek devir dişi yakar, panç çabuk körelir",
-        "Paslanmazda düşük devir ve kesme yağı kullan"
-      ],
-      "urun": {
-        "marka": "BOSCH",
-        "ad": "Panç delik testeresi 67 mm",
-        "ozellik": "Bimetal kobalt · sac ve paslanmaz"
-      },
-      "kaynak": "Pro Tool Reviews delik testeresi devir tablosu: 67 mm bimetal, paslanmazda yaklaşık 65 dev/dk",
-      "stil": "sinematik",
-      "muzik": "b",
-      "eski_tur": "reel (ürün Reels'i); 23 Kasım 2026'da yeni türe çevrildi",
-      "kanca_kalibi": "hangisi"
+     "big": "YÜKSEK",
+     "label": "devir"
     },
     {
-      "key": "werka-dijital-kumpas",
-      "group": "olcu",
-      "url": "https://tuzlahirdavat.com.tr/3-tuslu-dijital-kumpas-200x001mm-werka-werka210-9071",
-      "theme": "dark",
-      "slides": [
-        {
-          "tag": "ÖLÇÜ ALETİ",
-          "brand": "WERKA",
-          "sku": "210-9071",
-          "headline": [
-            "Milimetrenin",
-            "yüzde biri."
-          ],
-          "product_line": "Werka 3 Tuşlu Dijital Kumpas, 200 × 0,01 mm",
-          "chips": [
-            "0–200 mm",
-            "0,01 mm çözünürlük",
-            "mm / inç"
-          ],
-          "template": "urun"
-        },
-        {
-          "kicker": "TEK ALET, 4 ÖLÇÜ",
-          "headline": [
-            "Kumpasla neler",
-            "ölçülür?"
-          ],
-          "items": [
-            {
-              "title": "Dış ölçü",
-              "text": "Büyük çenelerle mil, cıvata ve boru dış çapı."
-            },
-            {
-              "title": "İç ölçü",
-              "text": "Üstteki küçük çenelerle delik ve boru iç çapı."
-            },
-            {
-              "title": "Derinlik",
-              "text": "Arkadan çıkan çubukla delik ve kanal derinliği."
-            },
-            {
-              "title": "Kademe",
-              "text": "Çenelerin arka yüzleriyle basamak yüksekliği."
-            }
-          ],
-          "template": "slide_liste"
-        },
-        {
-          "template": "slide_cta",
-          "theme": "yellow",
-          "kicker": "SİPARİŞ",
-          "headline": [
-            "Sitede arat:",
-            "210-9071"
-          ],
-          "lead": "Stok ve teslimat bilgisi ürün sayfasında.",
-          "actions": [
-            "Kaydet",
-            "Ustana gönder"
-          ],
-          "card": {
-            "label": "SİPARİŞ VE TEKLİF",
-            "l1": "tuzlahirdavat.com.tr",
-            "l2": "Sipariş: satis5@tuzlacivata.com.tr",
-            "l3": "Telefon: 0542 189 02 69"
-          }
-        }
-      ],
-      "alt": [
-        "Werka 200 mm dijital kumpas",
-        "Kumpasla ölçülen dört şey",
-        "Sipariş bilgileri"
-      ],
-      "caption": "Dijital kumpas: Werka 200 mm, 0,01 mm çözünürlükle dış, iç, derinlik ve kademe ölçer. 📏\n\nSıfırlama (ZERO), mm/inç dönüşümü ve otomatik kapanma; atölye, kalite kontrol ve imalat için.\n\n👉 Kaydır: kumpasla neler ölçülür?\n💾 Kaydet, 📤 tornacı arkadaşına gönder.\n🔎 Sitede “210-9071” arat\n🛒 tuzlahirdavat.com.tr\n✉️ Sipariş: satis5@tuzlacivata.com.tr\n📞 0542 189 02 69\n\n#kumpas #werka #talaşlıimalat #ölçüaletleri #tuzlahırdavat",
-      "id": "2026-12-23-werka-dijital-kumpas",
-      "date": "2026-12-23",
-      "format": "carousel",
-      "product_dir": "work/werka-dijital-kumpas",
-      "metricool": {
-        "uuid": "7895416078786249961",
-        "ilk_id": 419254107,
-        "url": "https://app.metricool.com/planner/calendar?blogId=7877690&openWithPostUuid=7895416078786249961",
-        "planlandi": "2026-11-06"
-      }
-    },
-    {
-      "key": "kampanya-kargo",
-      "template": "kampanya",
-      "theme": "yellow",
-      "tag": "KAMPANYA",
-      "icon_file": "assets/kamyon.svg",
-      "headline": [
-        "Kargo",
-        "bizden."
-      ],
-      "lead": "3.000 TL ve üzeri siparişte ücretsiz kargo",
-      "cards": [
-        {
-          "label": "ÜYELERE ÖZEL",
-          "title": "Vade farksız 3 taksit",
-          "sub": "5.000 TL ve üzeri siparişte"
-        },
-        {
-          "label": "ÜYELERE ÖZEL",
-          "title": "Vade farksız 6 taksit",
-          "sub": "20.000 TL ve üzeri siparişte"
-        }
-      ],
-      "caption": "Ücretsiz kargo: 3.000 TL ve üzeri siparişte kargo bizden. 🚚\n\n💳 Üyelere özel: 5.000 TL ve üzeri siparişte vade farksız 3 taksit, 20.000 TL ve üzeri siparişte vade farksız 6 taksit.\n\nÜye olun, avantajlardan yararlanın.\n🛒 tuzlahirdavat.com.tr\n✉️ Sipariş: satis5@tuzlacivata.com.tr\n📞 0542 189 02 69\n\n#ücretsizkargo #kampanya #hırdavat #usta #tuzlahırdavat",
-      "alt": "Kampanya kartı: 3.000 TL ve üzeri siparişte ücretsiz kargo, üyelere özel vade farksız taksit",
-      "id": "2026-12-24-kampanya-kargo",
-      "date": "2026-12-24",
-      "format": "tekli",
-      "metricool": {
-        "uuid": "5560228647497973925",
-        "ilk_id": 419254177,
-        "url": "https://app.metricool.com/planner/calendar?blogId=7877690&openWithPostUuid=5560228647497973925",
-        "planlandi": "2026-11-06"
-      }
-    },
-    {
-      "key": "grangos-caraskal",
-      "group": "kaldirma",
-      "url": "https://tuzlahirdavat.com.tr/1ton-5mt-caraskal-koseli-grangos",
-      "search_code": "GRCK15",
-      "caption": "Caraskalla yükü yandan mı çekiyorsun? ❌ Sık yapılan hata.\n\nCaraskal dik kaldırmak için yapılır. Yandan çekiş zinciri ve gövdeyi zorlar, yük savrulabilir. Kancayı yükün tam üstüne al, dik kaldır.\n\nGrangos GRCK15 zincirli caraskal: 1 ton kapasite, 5 m kaldırma; elektrik gerekmez. ⛓️\n\n📤 Atölyesi olan arkadaşına gönder.\n🔎 Sitede “GRCK15” arat\n🛒 tuzlahirdavat.com.tr\n✉️ Sipariş: satis5@tuzlacivata.com.tr\n📞 0542 189 02 69\n\n#caraskal #grangos #atölye #yükkaldırma #tuzlahırdavat",
-      "id": "2026-12-25-grangos-caraskal",
-      "date": "2026-12-25",
-      "format": "reel",
-      "product_dir": "work/grangos-caraskal",
-      "metricool": {
-        "uuid": "3298595060733857328",
-        "ilk_id": 419254249,
-        "url": "https://app.metricool.com/planner/calendar?blogId=7877690&openWithPostUuid=3298595060733857328",
-        "planlandi": "2026-11-06",
-        "guncellendi": "2026-11-23",
-        "son_id": 438949169,
-        "ses_guncellendi": "2026-11-23"
-      },
-      "template": "reel_yd",
-      "tag": "USTA HATASI",
-      "hook_kicker": "SIK YAPILAN HATA",
-      "hook": [
-        "Caraskalla",
-        "yandan mı",
-        "çekiyorsun?"
-      ],
-      "yanlis": {
-        "ne": "Yükü yandan, çapraz çekmek",
-        "alt": "Zincir ve gövde zorlanır, yük savrulur"
-      },
-      "dogru": {
-        "ne": "Kancayı yükün tam üstüne alıp dik kaldırmak",
-        "alt": "Grangos GRCK15, 1 ton",
-        "product_dir": "work/grangos-caraskal"
-      },
-      "why_kicker": "Neden?",
-      "why": "Caraskal dik kaldırmak için yapılır. Yandan çekiş zinciri ve gövdeyi zorlar; yük savrulabilir.",
-      "urun": {
-        "marka": "GRANGOS",
-        "ad": "Zincirli caraskal GRCK15",
-        "ozellik": "1 ton · 5 m kaldırma"
-      },
-      "bg_video": {
-        "file": "work/stok/pexels-6160043.mp4",
-        "url": "https://videos.pexels.com/video-files/6160043/6160043-uhd_2560_1440_24fps.mp4",
-        "start": 10.0,
-        "x": 0.52,
-        "pan": 0.02
-      },
-      "kaynak_video": "https://www.pexels.com/video/6160043/ (Pexels lisansı)",
-      "kaynak": "ASME B30.16, Harrington ve Kito kullanım kılavuzları: caraskalla yandan çekiş yapılmaz, yük dik kaldırılır",
-      "stil": "sinematik",
-      "muzik": "i",
-      "eski_tur": "reel (ürün Reels'i); 23 Kasım 2026'da yeni türe çevrildi",
-      "kanca_kalibi": "ima",
-      "cift": "yanlis-dogru"
+     "big": "DÜŞÜK",
+     "label": "devir"
     }
-  ]
+   ],
+   "answer": 1,
+   "answer_text": "Cevap: Düşük devir",
+   "why": [
+    "Yüksek devir dişi yakar, panç çabuk körelir",
+    "Paslanmazda düşük devir ve kesme yağı kullan"
+   ],
+   "urun": {
+    "marka": "BOSCH",
+    "ad": "Panç delik testeresi 67 mm",
+    "ozellik": "Bimetal kobalt · sac ve paslanmaz"
+   },
+   "kaynak": "Pro Tool Reviews delik testeresi devir tablosu: 67 mm bimetal, paslanmazda yaklaşık 65 dev/dk",
+   "stil": "sinematik",
+   "muzik": "b",
+   "eski_tur": "reel (ürün Reels'i); 23 Kasım 2026'da yeni türe çevrildi",
+   "kanca_kalibi": "hangisi"
+  },
+  {
+   "key": "bil-imbus-alyan",
+   "fikir": "bil-imbus-alyan",
+   "group": "baglanti",
+   "kanca_kalibi": "kac",
+   "template": "reel_bil",
+   "tag": "BİL BAKALIM",
+   "question_kicker": "CIVATA BİLGİSİ",
+   "question": [
+    "M8 imbusa",
+    "kaç alyan?"
+   ],
+   "options": [
+    {
+     "big": "5 mm"
+    },
+    {
+     "big": "6 mm"
+    }
+   ],
+   "answer": 1,
+   "answer_text": "Cevap: 6 mm",
+   "why": [
+    "DIN 912: M6'ya 5, M8'e 6, M10'a 8 mm",
+    "Yanlış ölçü, anahtar yuvasını bozar"
+   ],
+   "search_code": "DIN 912",
+   "kaynak": "DIN 912 / ISO 4762 ölçü tablosu (Brighton-Best ürün föyü) (23 Kasım 2026'da doğrulandı)",
+   "caption": "M8 imbus cıvataya kaç numara alyan girer: 5 mi, 6 mı? 🔩\n\nTahminini yoruma yaz. Cevap videonun sonunda.\n\n➕ Takip et: her hafta yeni usta bilgisi.\n📤 Ustana gönder, o da bilsin.\n💾 Kaydet, lazım olur.\n🔎 Sitede “DIN 912” arat\n🛒 tuzlahirdavat.com.tr\n✉️ Sipariş: satis5@tuzlacivata.com.tr\n📞 0542 189 02 69\n\n#imbus #cıvata #alyan #bağlantıelemanları #tuzlahırdavat",
+   "id": "2026-12-23-bil-imbus-alyan",
+   "date": "2026-12-23",
+   "format": "reel",
+   "stil": "sinematik",
+   "muzik": "f",
+   "deneme_reels": true,
+   "tur": "deneme_reels",
+   "metricool": {
+    "uuid": "7895416078786249961",
+    "ilk_id": 419254107,
+    "url": "https://app.metricool.com/planner/calendar?blogId=7877690&openWithPostUuid=7895416078786249961",
+    "planlandi": "2026-11-06"
+   },
+   "yerine": "2026-12-23-werka-dijital-kumpas"
+  },
+  {
+   "key": "kampanya-kargo",
+   "template": "kampanya",
+   "theme": "yellow",
+   "tag": "KAMPANYA",
+   "icon_file": "assets/kamyon.svg",
+   "headline": [
+    "Kargo",
+    "bizden."
+   ],
+   "lead": "3.000 TL ve üzeri siparişte ücretsiz kargo",
+   "cards": [
+    {
+     "label": "ÜYELERE ÖZEL",
+     "title": "Vade farksız 3 taksit",
+     "sub": "5.000 TL ve üzeri siparişte"
+    },
+    {
+     "label": "ÜYELERE ÖZEL",
+     "title": "Vade farksız 6 taksit",
+     "sub": "20.000 TL ve üzeri siparişte"
+    }
+   ],
+   "caption": "Ücretsiz kargo: 3.000 TL ve üzeri siparişte kargo bizden. 🚚\n\n💳 Üyelere özel: 5.000 TL ve üzeri siparişte vade farksız 3 taksit, 20.000 TL ve üzeri siparişte vade farksız 6 taksit.\n\nÜye olun, avantajlardan yararlanın.\n🛒 tuzlahirdavat.com.tr\n✉️ Sipariş: satis5@tuzlacivata.com.tr\n📞 0542 189 02 69\n\n#ücretsizkargo #kampanya #hırdavat #usta #tuzlahırdavat",
+   "alt": "Kampanya kartı: 3.000 TL ve üzeri siparişte ücretsiz kargo, üyelere özel vade farksız taksit",
+   "id": "2026-12-24-kampanya-kargo",
+   "date": "2026-12-24",
+   "format": "tekli",
+   "metricool": {
+    "uuid": "5560228647497973925",
+    "ilk_id": 419254177,
+    "url": "https://app.metricool.com/planner/calendar?blogId=7877690&openWithPostUuid=5560228647497973925",
+    "planlandi": "2026-11-06"
+   }
+  },
+  {
+   "key": "grangos-caraskal",
+   "group": "kaldirma",
+   "url": "https://tuzlahirdavat.com.tr/1ton-5mt-caraskal-koseli-grangos",
+   "search_code": "GRCK15",
+   "caption": "Caraskalla yükü yandan mı çekiyorsun? ❌ Sık yapılan hata.\n\nCaraskal dik kaldırmak için yapılır. Yandan çekiş zinciri ve gövdeyi zorlar, yük savrulabilir. Kancayı yükün tam üstüne al, dik kaldır.\n\nGrangos GRCK15 zincirli caraskal: 1 ton kapasite, 5 m kaldırma; elektrik gerekmez. ⛓️\n\n📤 Atölyesi olan arkadaşına gönder.\n🔎 Sitede “GRCK15” arat\n🛒 tuzlahirdavat.com.tr\n✉️ Sipariş: satis5@tuzlacivata.com.tr\n📞 0542 189 02 69\n\n#caraskal #grangos #atölye #yükkaldırma #tuzlahırdavat",
+   "id": "2026-12-25-grangos-caraskal",
+   "date": "2026-12-25",
+   "format": "reel",
+   "product_dir": "work/grangos-caraskal",
+   "metricool": {
+    "uuid": "3298595060733857328",
+    "ilk_id": 419254249,
+    "url": "https://app.metricool.com/planner/calendar?blogId=7877690&openWithPostUuid=3298595060733857328",
+    "planlandi": "2026-11-06",
+    "guncellendi": "2026-11-23",
+    "son_id": 438949169,
+    "ses_guncellendi": "2026-11-23"
+   },
+   "template": "reel_yd",
+   "tag": "USTA HATASI",
+   "hook_kicker": "SIK YAPILAN HATA",
+   "hook": [
+    "Caraskalla",
+    "yandan mı",
+    "çekiyorsun?"
+   ],
+   "yanlis": {
+    "ne": "Yükü yandan, çapraz çekmek",
+    "alt": "Zincir ve gövde zorlanır, yük savrulur"
+   },
+   "dogru": {
+    "ne": "Kancayı yükün tam üstüne alıp dik kaldırmak",
+    "alt": "Grangos GRCK15, 1 ton",
+    "product_dir": "work/grangos-caraskal"
+   },
+   "why_kicker": "Neden?",
+   "why": "Caraskal dik kaldırmak için yapılır. Yandan çekiş zinciri ve gövdeyi zorlar; yük savrulabilir.",
+   "urun": {
+    "marka": "GRANGOS",
+    "ad": "Zincirli caraskal GRCK15",
+    "ozellik": "1 ton · 5 m kaldırma"
+   },
+   "bg_video": {
+    "file": "work/stok/pexels-6160043.mp4",
+    "url": "https://videos.pexels.com/video-files/6160043/6160043-uhd_2560_1440_24fps.mp4",
+    "start": 10.0,
+    "x": 0.52,
+    "pan": 0.02
+   },
+   "kaynak_video": "https://www.pexels.com/video/6160043/ (Pexels lisansı)",
+   "kaynak": "ASME B30.16, Harrington ve Kito kullanım kılavuzları: caraskalla yandan çekiş yapılmaz, yük dik kaldırılır",
+   "stil": "sinematik",
+   "muzik": "i",
+   "eski_tur": "reel (ürün Reels'i); 23 Kasım 2026'da yeni türe çevrildi",
+   "kanca_kalibi": "ima",
+   "cift": "yanlis-dogru"
+  }
+ ]
 }

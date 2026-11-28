@@ -1,423 +1,381 @@
 {
-  "hafta": "2026-11-30",
-  "on_planli": true,
-  "posts": [
+ "hafta": "2026-11-30",
+ "on_planli": true,
+ "posts": [
+  {
+   "key": "volkel-helikoil",
+   "group": "helikoil",
+   "url": "https://tuzlahirdavat.com.tr/m8x125-helikoil-tamir-seti-volkel-v-04012",
+   "search_code": "V-04012",
+   "caption": "Bil bakalım: alüminyumda hangisi daha sağlam, parçaya açılan orijinal diş mi, helikoil diş mi? 🤔 Tahminini yoruma yaz: A mı, B mi? Cevap videoda.\n\nDiş sıyırdıysa parçayı atma: Völkel V-04012 helikoil seti M8×1,25 dişi orijinal ölçüsüne geri getirir. Alüminyum blokta, motor gövdesinde, makine parçasında işe yarar. 🛠️\n\n💾 Kaydet, lazım olur.\n🔎 Sitede “V-04012” arat\n🛒 tuzlahirdavat.com.tr\n✉️ Sipariş: satis5@tuzlacivata.com.tr\n📞 0542 189 02 69\n\n#helikoil #völkel #otoservis #diştamiri #tuzlahırdavat",
+   "id": "2026-11-30-volkel-helikoil",
+   "date": "2026-11-30",
+   "format": "reel",
+   "product_dir": "work/volkel-helikoil",
+   "metricool": {
+    "uuid": "3999527185590994202",
+    "ilk_id": 419250578,
+    "url": "https://app.metricool.com/planner/calendar?blogId=7877690&openWithPostUuid=3999527185590994202",
+    "planlandi": "2026-11-06",
+    "guncellendi": "2026-11-23",
+    "son_id": 438947515,
+    "ses_guncellendi": "2026-11-23"
+   },
+   "template": "reel_bil",
+   "tag": "BİL BAKALIM",
+   "question_kicker": "DİŞ TAMİRİ",
+   "question": [
+    "Alüminyumda",
+    "hangisi sağlam?"
+   ],
+   "options": [
     {
-      "key": "volkel-helikoil",
-      "group": "helikoil",
-      "url": "https://tuzlahirdavat.com.tr/m8x125-helikoil-tamir-seti-volkel-v-04012",
-      "search_code": "V-04012",
-      "caption": "Bil bakalım: alüminyumda hangisi daha sağlam, parçaya açılan orijinal diş mi, helikoil diş mi? 🤔 Tahminini yoruma yaz: A mı, B mi? Cevap videoda.\n\nDiş sıyırdıysa parçayı atma: Völkel V-04012 helikoil seti M8×1,25 dişi orijinal ölçüsüne geri getirir. Alüminyum blokta, motor gövdesinde, makine parçasında işe yarar. 🛠️\n\n💾 Kaydet, lazım olur.\n🔎 Sitede “V-04012” arat\n🛒 tuzlahirdavat.com.tr\n✉️ Sipariş: satis5@tuzlacivata.com.tr\n📞 0542 189 02 69\n\n#helikoil #völkel #otoservis #diştamiri #tuzlahırdavat",
-      "id": "2026-11-30-volkel-helikoil",
-      "date": "2026-11-30",
-      "format": "reel",
-      "product_dir": "work/volkel-helikoil",
-      "metricool": {
-        "uuid": "3999527185590994202",
-        "ilk_id": 419250578,
-        "url": "https://app.metricool.com/planner/calendar?blogId=7877690&openWithPostUuid=3999527185590994202",
-        "planlandi": "2026-11-06",
-        "guncellendi": "2026-11-23",
-        "son_id": 438947515,
-        "ses_guncellendi": "2026-11-23"
-      },
-      "template": "reel_bil",
-      "tag": "BİL BAKALIM",
-      "question_kicker": "DİŞ TAMİRİ",
-      "question": [
-        "Alüminyumda",
-        "hangisi sağlam?"
-      ],
-      "options": [
-        {
-          "lines": [
-            "ORİJİNAL",
-            "DİŞ"
-          ],
-          "label": "Parçaya açılan diş"
-        },
-        {
-          "lines": [
-            "HELİKOİL",
-            "DİŞ"
-          ],
-          "label": "Çelik helisli diş"
-        }
-      ],
-      "answer": 1,
-      "answer_text": "Cevap: Helikoil",
-      "why": [
-        "Çelik helis yükü daha geniş alana yayar",
-        "Yumuşak alüminyumda diş daha zor sıyrılır"
-      ],
-      "urun": {
-        "marka": "VÖLKEL",
-        "ad": "Helikoil diş tamir seti",
-        "ozellik": "M8 × 1,25 · set halinde"
-      },
-      "bg_video": {
-        "file": "work/stok/pexels-4941356.mp4",
-        "url": "https://videos.pexels.com/video-files/4941356/4941356-hd_1920_1080_25fps.mp4",
-        "start": 0.0,
-        "x": 0.56,
-        "pan": 0.03
-      },
-      "kaynak_video": "https://www.pexels.com/video/4941356/ (Pexels lisansı)",
-      "kaynak": "Böllhoff HELICOIL: düşük dayanımlı malzemede (alüminyum) yüksek dayanımlı diş",
-      "stil": "sinematik",
-      "muzik": "a",
-      "eski_tur": "reel (ürün Reels'i); 23 Kasım 2026'da yeni türe çevrildi",
-      "kanca_kalibi": "hangisi"
+     "lines": [
+      "ORİJİNAL",
+      "DİŞ"
+     ],
+     "label": "Parçaya açılan diş"
     },
     {
-      "key": "paslanmaz-din933",
-      "group": "baglanti",
-      "tag": "PASLANMAZ",
-      "replikler": [
-        [
-          "YAĞMUR."
-        ],
-        [
-          "NEM."
-        ],
-        [
-          "GÜNEŞ."
-        ],
-        [
-          "BAĞLANTI",
-          "DAYANSIN."
-        ]
-      ],
-      "sahneler": [
-        {
-          "file": "work/stok/pexels-13159531.mp4",
-          "url": "https://videos.pexels.com/video-files/13159531/13159531-hd_1920_1080_60fps.mp4",
-          "start": 2,
-          "x": 0.35,
-          "pan": 0.02,
-          "hiz": 0.5,
-          "gamma": 1.0
-        },
-        {
-          "file": "work/stok/pexels-5038492.mp4",
-          "url": "https://videos.pexels.com/video-files/5038492/5038492-hd_1920_1080_24fps.mp4",
-          "start": 1,
-          "x": 0.3,
-          "pan": 0.02,
-          "hiz": 1.0,
-          "gamma": 1.0
-        },
-        {
-          "file": "work/stok/pexels-8851164.mp4",
-          "url": "https://videos.pexels.com/video-files/8851164/8851164-hd_1920_1080_30fps.mp4",
-          "start": 3,
-          "x": 0.5,
-          "pan": 0.02,
-          "hiz": 1.0,
-          "gamma": 1.0
-        },
-        {
-          "file": "work/stok/pexels-13159531.mp4",
-          "url": "https://videos.pexels.com/video-files/13159531/13159531-hd_1920_1080_60fps.mp4",
-          "start": 6,
-          "x": 0.35,
-          "pan": 0.02,
-          "hiz": 0.5,
-          "gamma": 1.0
-        }
-      ],
-      "baslik": "A2 PASLANMAZ",
-      "tur_yazi": "ALTI KÖŞE BAŞLI CIVATA · DIN 933",
-      "ozellikler": [
-        "A2 (304)",
-        "DIN 933",
-        "Stoktan gönderim"
-      ],
-      "slogan": "Deniz kenarı için A4 de var.",
-      "search_code": "DIN 933 A2",
-      "urun": {
-        "kicker": "SİTEMİZDE",
-        "marka": "PASLANMAZ",
-        "ad": "Altı köşe başlı cıvata DIN 933",
-        "ozellik": "A2 (304) kalite"
-      },
-      "kaynak": "Ürün sayfası: DIN 933, A2-304; tersane, yat, güneş enerjisi, su arıtma, gıda tesisleri. Sitede A4 (316) ürünler de var. A2/A4 farkı: A4 klorlu ve deniz ortamına daha dayanıklı (önceki doğrulama).",
-      "id": "2026-12-01-paslanmaz-din933",
-      "format": "reel",
-      "template": "reel_fragman",
-      "stil": "sinematik",
-      "muzik": "j",
-      "kanca_kalibi": "fragman",
-      "kapak_ms": 4900,
-      "url": "https://tuzlahirdavat.com.tr/m8x100-inox-akb-civata-din933-a2-304",
-      "product_dir": "work/f-paslanmaz-din933",
-      "caption": "A2 paslanmaz altı köşe başlı cıvata, DIN 933: dış ortamda, nemde ve yağmurda uzun ömürlü bağlantı. 🔩\n\nGüneş enerjisi, su arıtma, gıda tesisi ve endüstriyel mutfak imalatında kullanılır. Deniz kenarı ve klorlu ortam için A4 (316) kalite de sitemizde.\n\n💾 Kaydet, lazım olur.\n🔎 Sitede “DIN 933 A2” arat\n🛒 tuzlahirdavat.com.tr\n✉️ Sipariş: satis5@tuzlacivata.com.tr\n📞 0542 189 02 69\n\n#paslanmazcıvata #inox #a2 #bağlantıelemanları #tuzlahırdavat",
-      "kaynak_video": "Pexels ve Pixabay lisansı; dosya adlarındaki numaralar video kimliğidir",
-      "date": "2026-12-01",
-      "ek": true,
-      "hazir": true,
-      "metricool": {
-        "uuid": "-4220170377183672701",
-        "ilk_id": 438947066,
-        "url": "https://app.metricool.com/planner/calendar?blogId=7877690&openWithPostUuid=-4220170377183672701",
-        "planlandi": "2026-11-23"
-      }
-    },
-    {
-      "key": "scheppach-jenerator",
-      "group": "jenerator",
-      "url": "https://tuzlahirdavat.com.tr/scheppach-sg2500i-20kw-benzin-monofaze-jenerator-5906226901",
-      "theme": "light",
-      "slides": [
-        {
-          "tag": "KIŞ HAZIRLIĞI",
-          "brand": "SCHEPPACH",
-          "sku": "SG2500i",
-          "headline": [
-            "Elektrik kesilse",
-            "de iş durmaz."
-          ],
-          "product_line": "Scheppach SG2500i İnverter Benzinli Jeneratör",
-          "chips": [
-            "İnverter",
-            "4 lt depo",
-            "2 USB çıkışı"
-          ],
-          "template": "urun"
-        },
-        {
-          "kicker": "NEDEN İNVERTER?",
-          "headline": [
-            "Hassas cihaza",
-            "temiz elektrik"
-          ],
-          "items": [
-            {
-              "title": "İnverter teknolojisi",
-              "text": "Hassas elektronik aletleri korumaya yardımcı olur."
-            },
-            {
-              "title": "Voltaj regülatörü",
-              "text": "Otomatik regülatör dengeli güç çıkışı sağlar."
-            },
-            {
-              "title": "4 litre depo",
-              "text": "Düşük yakıt tüketimiyle uzun süre çalışır."
-            },
-            {
-              "title": "Taşıması kolay",
-              "text": "Portatif gövde ve 2 USB çıkışı."
-            }
-          ],
-          "template": "slide_liste"
-        },
-        {
-          "template": "slide_cta",
-          "theme": "yellow",
-          "kicker": "SİPARİŞ",
-          "headline": [
-            "Sitede arat:",
-            "SG2500i"
-          ],
-          "lead": "Stok ve teslimat bilgisi ürün sayfasında.",
-          "actions": [
-            "Kaydet",
-            "Ustana gönder"
-          ],
-          "card": {
-            "label": "SİPARİŞ VE TEKLİF",
-            "l1": "tuzlahirdavat.com.tr",
-            "l2": "Sipariş: satis5@tuzlacivata.com.tr",
-            "l3": "Telefon: 0542 189 02 69"
-          }
-        }
-      ],
-      "alt": [
-        "Scheppach SG2500i inverter benzinli jeneratör",
-        "Neden inverter: dört madde",
-        "Sipariş bilgileri"
-      ],
-      "caption": "İnverter jeneratör: Scheppach SG2500i ile elektrik kesintisinde dükkânda, şantiyede ve sahada iş durmasın. ⚡\n\nİnvertörlü güç hassas elektroniği korumaya yardımcı olur; 4 litre depo, otomatik voltaj regülatörü ve 2 USB çıkışı.\n\n👉 Kaydır: neden inverter?\n💾 Kaydet, 📤 şantiyedeki arkadaşına gönder.\n🔎 Sitede “SG2500i” arat\n🛒 tuzlahirdavat.com.tr\n✉️ Sipariş: satis5@tuzlacivata.com.tr\n📞 0542 189 02 69\n\n#jeneratör #scheppach #şantiye #elektrikkesintisi #tuzlahırdavat",
-      "id": "2026-12-02-scheppach-jenerator",
-      "date": "2026-12-02",
-      "format": "carousel",
-      "product_dir": "work/scheppach-jenerator",
-      "metricool": {
-        "uuid": "8344394724353720333",
-        "ilk_id": 419252733,
-        "url": "https://app.metricool.com/planner/calendar?blogId=7877690&openWithPostUuid=8344394724353720333",
-        "planlandi": "2026-11-06"
-      }
-    },
-    {
-      "key": "ipucu-kilavuz-on-delik",
-      "group": "kilavuz/matkap",
-      "theme": "dark",
-      "slides": [
-        {
-          "template": "slide_kapak",
-          "kicker": "USTA İPUCU · DİŞ AÇMA",
-          "headline": [
-            "Kılavuzdan önce",
-            "hangi matkap?"
-          ],
-          "lead": "M5'ten M12'ye ön delik çapları. Kaydet, tezgâhın başında aç.",
-          "illustration_file": "assets/civata-cizim.svg"
-        },
-        {
-          "template": "slide_madde",
-          "code": "M5",
-          "headline": [
-            "Ön delik:",
-            "4,2 mm"
-          ],
-          "text": "M5×0,8 normal diş için 4,2 mm matkapla delin, sonra kılavuz çekin.",
-          "tip": "Kural: anma çapı eksi diş adımı.",
-          "big": "5 − 0,8 = 4,2"
-        },
-        {
-          "template": "slide_madde",
-          "code": "M6",
-          "headline": [
-            "Ön delik:",
-            "5,0 mm"
-          ],
-          "text": "M6×1 normal diş için 5 mm matkapla delin.",
-          "tip": "Küçük ölçülerde: M3 için 2,5 mm, M4 için 3,3 mm.",
-          "big": "6 − 1 = 5,0"
-        },
-        {
-          "template": "slide_madde",
-          "code": "M8",
-          "headline": [
-            "Ön delik:",
-            "6,8 mm"
-          ],
-          "text": "M8×1,25 normal diş için 6,8 mm matkapla delin.",
-          "tip": "8 − 1,25 = 6,75; en yakın standart matkap 6,8 mm.",
-          "big": "8 − 1,25 ≈ 6,8"
-        },
-        {
-          "template": "slide_madde",
-          "code": "M10",
-          "headline": [
-            "Ön delik:",
-            "8,5 mm"
-          ],
-          "text": "M10×1,5 normal diş için 8,5 mm matkapla delin.",
-          "tip": "İnce diş M10×1,25 ise matkap 8,8 mm.",
-          "big": "10 − 1,5 = 8,5"
-        },
-        {
-          "template": "slide_madde",
-          "code": "M12",
-          "headline": [
-            "Ön delik:",
-            "10,2 mm"
-          ],
-          "text": "M12×1,75 normal diş için 10,2 mm matkapla delin.",
-          "tip": "12 − 1,75 = 10,25; standart matkap 10,2 mm.",
-          "big": "12 − 1,75 ≈ 10,2"
-        },
-        {
-          "template": "slide_cta",
-          "theme": "yellow",
-          "kicker": "KAYDET · PAYLAŞ",
-          "headline": [
-            "Kaydet,",
-            "tezgâhta aç."
-          ],
-          "lead": "Kılavuz, matkap ucu ve diş tamir setleri sitemizde.",
-          "actions": [
-            "Kaydet",
-            "Ustana gönder"
-          ],
-          "card": {
-            "label": "KILAVUZ · MATKAP UCU · HELİKOİL",
-            "l1": "tuzlahirdavat.com.tr",
-            "l2": "Sipariş: satis5@tuzlacivata.com.tr",
-            "l3": "Telefon: 0542 189 02 69"
-          }
-        }
-      ],
-      "alt": [
-        "Kılavuzdan önce hangi matkap",
-        "M5 için 4,2 mm",
-        "M6 için 5 mm",
-        "M8 için 6,8 mm",
-        "M10 için 8,5 mm",
-        "M12 için 10,2 mm",
-        "Kaydet, paylaş"
-      ],
-      "caption": "Kılavuz ön delik çapları: M5 4,2 · M6 5,0 · M8 6,8 · M10 8,5 · M12 10,2 mm. 🔩\n\nKural basit: anma çapı eksi diş adımı. Kılavuzdan önce doğru matkapla delmek hem kılavuzu hem dişi kurtarır.\n\n💾 Kaydet, lazım olur.\n📤 Ustana gönder.\n🛒 tuzlahirdavat.com.tr\n✉️ Sipariş: satis5@tuzlacivata.com.tr\n📞 0542 189 02 69\n\n#kılavuz #matkapucu #talaşlıimalat #metalişleme #tuzlahırdavat",
-      "id": "2026-12-03-ipucu-kilavuz-on-delik",
-      "date": "2026-12-03",
-      "format": "carousel",
-      "metricool": {
-        "uuid": "-4980431986250594587",
-        "ilk_id": 419252852,
-        "url": "https://app.metricool.com/planner/calendar?blogId=7877690&openWithPostUuid=-4980431986250594587",
-        "planlandi": "2026-11-06"
-      }
-    },
-    {
-      "key": "crommac-isitici",
-      "group": "isitma",
-      "url": "https://tuzlahirdavat.com.tr/elektrikli-fanli-isitici-crm3kw-small",
-      "search_code": "CRM3KW",
-      "caption": "Isıtıcıyı uzatma kablosuna mı takıyorsun? ❌ Sık yapılan hata.\n\nGüçlü ısıtıcı yüksek akım çeker; ince ya da makaraya sarılı uzatma kablosu ısınır. Doğrusu: fişi doğrudan duvar prizine tak.\n\nCrommac CRM3KW fanlı ısıtıcı: saatte 150 m³ hava akışı, devrilme emniyeti ve 4 kg'lık taşınabilir gövde. 🔥\n\n📤 Üşüyen arkadaşına gönder.\n🔎 Sitede “CRM3KW” arat\n🛒 tuzlahirdavat.com.tr\n✉️ Sipariş: satis5@tuzlacivata.com.tr\n📞 0542 189 02 69\n\n#ısıtıcı #crommac #ofis #hırdavat #tuzlahırdavat",
-      "id": "2026-12-04-crommac-isitici",
-      "date": "2026-12-04",
-      "format": "reel",
-      "product_dir": "work/crommac-isitici",
-      "metricool": {
-        "uuid": "-4972109523897792242",
-        "ilk_id": 419252939,
-        "url": "https://app.metricool.com/planner/calendar?blogId=7877690&openWithPostUuid=-4972109523897792242",
-        "planlandi": "2026-11-06",
-        "guncellendi": "2026-11-23",
-        "son_id": 438947635,
-        "ses_guncellendi": "2026-11-23"
-      },
-      "template": "reel_yd",
-      "tag": "USTA HATASI",
-      "hook_kicker": "SIK YAPILAN HATA",
-      "hook": [
-        "Isıtıcıyı",
-        "uzatmaya mı",
-        "takıyorsun?"
-      ],
-      "yanlis": {
-        "ne": "Isıtıcıyı uzatma kablosuna ya da çoklu prize takmak",
-        "alt": "Kablo ısınır, priz erir",
-        "product_dir": "work/aralik-yeni/destek/uzatma"
-      },
-      "dogru": {
-        "ne": "Fişi doğrudan duvar prizine takmak",
-        "alt": "Crommac CRM3KW fanlı ısıtıcı",
-        "product_dir": "work/crommac-isitici"
-      },
-      "why_kicker": "Neden?",
-      "why": "Güçlü ısıtıcı yüksek akım çeker. İnce ya da makaraya sarılı kablo ısınır, yangına yol açabilir.",
-      "urun": {
-        "marka": "CROMMAC",
-        "ad": "Fanlı ısıtıcı CRM3KW",
-        "ozellik": "150 m³/sa hava · devrilme emniyeti"
-      },
-      "bg_video": {
-        "file": "work/stok/pexels-4873237.mp4",
-        "url": "https://videos.pexels.com/video-files/4873237/4873237-hd_1920_1080_30fps.mp4",
-        "start": 1.5,
-        "x": 0.72,
-        "pan": 0.0
-      },
-      "kaynak_video": "https://www.pexels.com/video/4873237/ (Pexels lisansı)",
-      "kaynak": "CPSC, NFPA, ESFI: ısıtıcı doğrudan duvar prizine takılır; uzatma kablosu ve çoklu priz kullanılmaz",
-      "stil": "sinematik",
-      "muzik": "e",
-      "eski_tur": "reel (ürün Reels'i); 23 Kasım 2026'da yeni türe çevrildi",
-      "kanca_kalibi": "ima",
-      "cift": "yanlis-dogru"
+     "lines": [
+      "HELİKOİL",
+      "DİŞ"
+     ],
+     "label": "Çelik helisli diş"
     }
-  ]
+   ],
+   "answer": 1,
+   "answer_text": "Cevap: Helikoil",
+   "why": [
+    "Çelik helis yükü daha geniş alana yayar",
+    "Yumuşak alüminyumda diş daha zor sıyrılır"
+   ],
+   "urun": {
+    "marka": "VÖLKEL",
+    "ad": "Helikoil diş tamir seti",
+    "ozellik": "M8 × 1,25 · set halinde"
+   },
+   "bg_video": {
+    "file": "work/stok/pexels-4941356.mp4",
+    "url": "https://videos.pexels.com/video-files/4941356/4941356-hd_1920_1080_25fps.mp4",
+    "start": 0.0,
+    "x": 0.56,
+    "pan": 0.03
+   },
+   "kaynak_video": "https://www.pexels.com/video/4941356/ (Pexels lisansı)",
+   "kaynak": "Böllhoff HELICOIL: düşük dayanımlı malzemede (alüminyum) yüksek dayanımlı diş",
+   "stil": "sinematik",
+   "muzik": "a",
+   "eski_tur": "reel (ürün Reels'i); 23 Kasım 2026'da yeni türe çevrildi",
+   "kanca_kalibi": "hangisi"
+  },
+  {
+   "key": "paslanmaz-din933",
+   "group": "baglanti",
+   "tag": "PASLANMAZ",
+   "replikler": [
+    [
+     "YAĞMUR."
+    ],
+    [
+     "NEM."
+    ],
+    [
+     "GÜNEŞ."
+    ],
+    [
+     "BAĞLANTI",
+     "DAYANSIN."
+    ]
+   ],
+   "sahneler": [
+    {
+     "file": "work/stok/pexels-13159531.mp4",
+     "url": "https://videos.pexels.com/video-files/13159531/13159531-hd_1920_1080_60fps.mp4",
+     "start": 2,
+     "x": 0.35,
+     "pan": 0.02,
+     "hiz": 0.5,
+     "gamma": 1.0
+    },
+    {
+     "file": "work/stok/pexels-5038492.mp4",
+     "url": "https://videos.pexels.com/video-files/5038492/5038492-hd_1920_1080_24fps.mp4",
+     "start": 1,
+     "x": 0.3,
+     "pan": 0.02,
+     "hiz": 1.0,
+     "gamma": 1.0
+    },
+    {
+     "file": "work/stok/pexels-8851164.mp4",
+     "url": "https://videos.pexels.com/video-files/8851164/8851164-hd_1920_1080_30fps.mp4",
+     "start": 3,
+     "x": 0.5,
+     "pan": 0.02,
+     "hiz": 1.0,
+     "gamma": 1.0
+    },
+    {
+     "file": "work/stok/pexels-13159531.mp4",
+     "url": "https://videos.pexels.com/video-files/13159531/13159531-hd_1920_1080_60fps.mp4",
+     "start": 6,
+     "x": 0.35,
+     "pan": 0.02,
+     "hiz": 0.5,
+     "gamma": 1.0
+    }
+   ],
+   "baslik": "A2 PASLANMAZ",
+   "tur_yazi": "ALTI KÖŞE BAŞLI CIVATA · DIN 933",
+   "ozellikler": [
+    "A2 (304)",
+    "DIN 933",
+    "Stoktan gönderim"
+   ],
+   "slogan": "Deniz kenarı için A4 de var.",
+   "search_code": "DIN 933 A2",
+   "urun": {
+    "kicker": "SİTEMİZDE",
+    "marka": "PASLANMAZ",
+    "ad": "Altı köşe başlı cıvata DIN 933",
+    "ozellik": "A2 (304) kalite"
+   },
+   "kaynak": "Ürün sayfası: DIN 933, A2-304; tersane, yat, güneş enerjisi, su arıtma, gıda tesisleri. Sitede A4 (316) ürünler de var. A2/A4 farkı: A4 klorlu ve deniz ortamına daha dayanıklı (önceki doğrulama).",
+   "id": "2026-12-01-paslanmaz-din933",
+   "format": "reel",
+   "template": "reel_fragman",
+   "stil": "sinematik",
+   "muzik": "j",
+   "kanca_kalibi": "fragman",
+   "kapak_ms": 4900,
+   "url": "https://tuzlahirdavat.com.tr/m8x100-inox-akb-civata-din933-a2-304",
+   "product_dir": "work/f-paslanmaz-din933",
+   "caption": "A2 paslanmaz altı köşe başlı cıvata, DIN 933: dış ortamda, nemde ve yağmurda uzun ömürlü bağlantı. 🔩\n\nGüneş enerjisi, su arıtma, gıda tesisi ve endüstriyel mutfak imalatında kullanılır. Deniz kenarı ve klorlu ortam için A4 (316) kalite de sitemizde.\n\n💾 Kaydet, lazım olur.\n🔎 Sitede “DIN 933 A2” arat\n🛒 tuzlahirdavat.com.tr\n✉️ Sipariş: satis5@tuzlacivata.com.tr\n📞 0542 189 02 69\n\n#paslanmazcıvata #inox #a2 #bağlantıelemanları #tuzlahırdavat",
+   "kaynak_video": "Pexels ve Pixabay lisansı; dosya adlarındaki numaralar video kimliğidir",
+   "date": "2026-12-01",
+   "ek": true,
+   "hazir": true,
+   "metricool": {
+    "uuid": "-4220170377183672701",
+    "ilk_id": 438947066,
+    "url": "https://app.metricool.com/planner/calendar?blogId=7877690&openWithPostUuid=-4220170377183672701",
+    "planlandi": "2026-11-23"
+   }
+  },
+  {
+   "key": "bil-miknatis",
+   "fikir": "bil-miknatis",
+   "group": "paslanmaz",
+   "kanca_kalibi": "efsane",
+   "template": "reel_bil",
+   "tag": "BİL BAKALIM",
+   "question_kicker": "PASLANMAZ",
+   "question": [
+    "Mıknatıs tutan",
+    "cıvata paslanmaz mı?"
+   ],
+   "options": [
+    {
+     "big": "OLAMAZ"
+    },
+    {
+     "big": "OLABİLİR"
+    }
+   ],
+   "answer": 1,
+   "answer_text": "Cevap: Olabilir",
+   "why": [
+    "A2 (304) soğuk şekillenince hafif mıknatıslanır",
+    "Mıknatıs tek başına kesin sonuç vermez"
+   ],
+   "search_code": "DIN 933 A2",
+   "kaynak": "British Stainless Steel Association (bssa.org.uk): soğuk işlemenin manyetik geçirgenliğe etkisi (23 Kasım 2026'da doğrulandı)",
+   "caption": "Mıknatıs tuttu diye cıvata paslanmaz değil mi? 🧲 Sence olamaz mı, olabilir mi?\n\nTahminini yoruma yaz. Cevap videonun sonunda.\n\n➕ Takip et: her hafta yeni usta bilgisi.\n📤 Paslanmazla çalışan arkadaşına gönder.\n💾 Kaydet, lazım olur.\n🔎 Sitede “DIN 933 A2” arat\n🛒 tuzlahirdavat.com.tr\n✉️ Sipariş: satis5@tuzlacivata.com.tr\n📞 0542 189 02 69\n\n#paslanmazcıvata #inox #paslanmaz #bağlantıelemanları #tuzlahırdavat",
+   "id": "2026-12-02-bil-miknatis",
+   "date": "2026-12-02",
+   "format": "reel",
+   "stil": "sinematik",
+   "muzik": "c",
+   "deneme_reels": true,
+   "tur": "deneme_reels",
+   "metricool": {
+    "uuid": "8344394724353720333",
+    "ilk_id": 419252733,
+    "url": "https://app.metricool.com/planner/calendar?blogId=7877690&openWithPostUuid=8344394724353720333",
+    "planlandi": "2026-11-06"
+   },
+   "yerine": "2026-12-02-scheppach-jenerator"
+  },
+  {
+   "key": "ipucu-kilavuz-on-delik",
+   "group": "kilavuz/matkap",
+   "theme": "dark",
+   "slides": [
+    {
+     "template": "slide_kapak",
+     "kicker": "USTA İPUCU · DİŞ AÇMA",
+     "headline": [
+      "Kılavuzdan önce",
+      "hangi matkap?"
+     ],
+     "lead": "M5'ten M12'ye ön delik çapları. Kaydet, tezgâhın başında aç.",
+     "illustration_file": "assets/civata-cizim.svg"
+    },
+    {
+     "template": "slide_madde",
+     "code": "M5",
+     "headline": [
+      "Ön delik:",
+      "4,2 mm"
+     ],
+     "text": "M5×0,8 normal diş için 4,2 mm matkapla delin, sonra kılavuz çekin.",
+     "tip": "Kural: anma çapı eksi diş adımı.",
+     "big": "5 − 0,8 = 4,2"
+    },
+    {
+     "template": "slide_madde",
+     "code": "M6",
+     "headline": [
+      "Ön delik:",
+      "5,0 mm"
+     ],
+     "text": "M6×1 normal diş için 5 mm matkapla delin.",
+     "tip": "Küçük ölçülerde: M3 için 2,5 mm, M4 için 3,3 mm.",
+     "big": "6 − 1 = 5,0"
+    },
+    {
+     "template": "slide_madde",
+     "code": "M8",
+     "headline": [
+      "Ön delik:",
+      "6,8 mm"
+     ],
+     "text": "M8×1,25 normal diş için 6,8 mm matkapla delin.",
+     "tip": "8 − 1,25 = 6,75; en yakın standart matkap 6,8 mm.",
+     "big": "8 − 1,25 ≈ 6,8"
+    },
+    {
+     "template": "slide_madde",
+     "code": "M10",
+     "headline": [
+      "Ön delik:",
+      "8,5 mm"
+     ],
+     "text": "M10×1,5 normal diş için 8,5 mm matkapla delin.",
+     "tip": "İnce diş M10×1,25 ise matkap 8,8 mm.",
+     "big": "10 − 1,5 = 8,5"
+    },
+    {
+     "template": "slide_madde",
+     "code": "M12",
+     "headline": [
+      "Ön delik:",
+      "10,2 mm"
+     ],
+     "text": "M12×1,75 normal diş için 10,2 mm matkapla delin.",
+     "tip": "12 − 1,75 = 10,25; standart matkap 10,2 mm.",
+     "big": "12 − 1,75 ≈ 10,2"
+    },
+    {
+     "template": "slide_cta",
+     "theme": "yellow",
+     "kicker": "KAYDET · PAYLAŞ",
+     "headline": [
+      "Kaydet,",
+      "tezgâhta aç."
+     ],
+     "lead": "Kılavuz, matkap ucu ve diş tamir setleri sitemizde.",
+     "actions": [
+      "Kaydet",
+      "Ustana gönder"
+     ],
+     "card": {
+      "label": "KILAVUZ · MATKAP UCU · HELİKOİL",
+      "l1": "tuzlahirdavat.com.tr",
+      "l2": "Sipariş: satis5@tuzlacivata.com.tr",
+      "l3": "Telefon: 0542 189 02 69"
+     }
+    }
+   ],
+   "alt": [
+    "Kılavuzdan önce hangi matkap",
+    "M5 için 4,2 mm",
+    "M6 için 5 mm",
+    "M8 için 6,8 mm",
+    "M10 için 8,5 mm",
+    "M12 için 10,2 mm",
+    "Kaydet, paylaş"
+   ],
+   "caption": "Kılavuz ön delik çapları: M5 4,2 · M6 5,0 · M8 6,8 · M10 8,5 · M12 10,2 mm. 🔩\n\nKural basit: anma çapı eksi diş adımı. Kılavuzdan önce doğru matkapla delmek hem kılavuzu hem dişi kurtarır.\n\n💾 Kaydet, lazım olur.\n📤 Ustana gönder.\n🛒 tuzlahirdavat.com.tr\n✉️ Sipariş: satis5@tuzlacivata.com.tr\n📞 0542 189 02 69\n\n#kılavuz #matkapucu #talaşlıimalat #metalişleme #tuzlahırdavat",
+   "id": "2026-12-03-ipucu-kilavuz-on-delik",
+   "date": "2026-12-03",
+   "format": "carousel",
+   "metricool": {
+    "uuid": "-4980431986250594587",
+    "ilk_id": 419252852,
+    "url": "https://app.metricool.com/planner/calendar?blogId=7877690&openWithPostUuid=-4980431986250594587",
+    "planlandi": "2026-11-06"
+   }
+  },
+  {
+   "key": "crommac-isitici",
+   "group": "isitma",
+   "url": "https://tuzlahirdavat.com.tr/elektrikli-fanli-isitici-crm3kw-small",
+   "search_code": "CRM3KW",
+   "caption": "Isıtıcıyı uzatma kablosuna mı takıyorsun? ❌ Sık yapılan hata.\n\nGüçlü ısıtıcı yüksek akım çeker; ince ya da makaraya sarılı uzatma kablosu ısınır. Doğrusu: fişi doğrudan duvar prizine tak.\n\nCrommac CRM3KW fanlı ısıtıcı: saatte 150 m³ hava akışı, devrilme emniyeti ve 4 kg'lık taşınabilir gövde. 🔥\n\n📤 Üşüyen arkadaşına gönder.\n🔎 Sitede “CRM3KW” arat\n🛒 tuzlahirdavat.com.tr\n✉️ Sipariş: satis5@tuzlacivata.com.tr\n📞 0542 189 02 69\n\n#ısıtıcı #crommac #ofis #hırdavat #tuzlahırdavat",
+   "id": "2026-12-04-crommac-isitici",
+   "date": "2026-12-04",
+   "format": "reel",
+   "product_dir": "work/crommac-isitici",
+   "metricool": {
+    "uuid": "-4972109523897792242",
+    "ilk_id": 419252939,
+    "url": "https://app.metricool.com/planner/calendar?blogId=7877690&openWithPostUuid=-4972109523897792242",
+    "planlandi": "2026-11-06",
+    "guncellendi": "2026-11-23",
+    "son_id": 438947635,
+    "ses_guncellendi": "2026-11-23"
+   },
+   "template": "reel_yd",
+   "tag": "USTA HATASI",
+   "hook_kicker": "SIK YAPILAN HATA",
+   "hook": [
+    "Isıtıcıyı",
+    "uzatmaya mı",
+    "takıyorsun?"
+   ],
+   "yanlis": {
+    "ne": "Isıtıcıyı uzatma kablosuna ya da çoklu prize takmak",
+    "alt": "Kablo ısınır, priz erir",
+    "product_dir": "work/aralik-yeni/destek/uzatma"
+   },
+   "dogru": {
+    "ne": "Fişi doğrudan duvar prizine takmak",
+    "alt": "Crommac CRM3KW fanlı ısıtıcı",
+    "product_dir": "work/crommac-isitici"
+   },
+   "why_kicker": "Neden?",
+   "why": "Güçlü ısıtıcı yüksek akım çeker. İnce ya da makaraya sarılı kablo ısınır, yangına yol açabilir.",
+   "urun": {
+    "marka": "CROMMAC",
+    "ad": "Fanlı ısıtıcı CRM3KW",
+    "ozellik": "150 m³/sa hava · devrilme emniyeti"
+   },
+   "bg_video": {
+    "file": "work/stok/pexels-4873237.mp4",
+    "url": "https://videos.pexels.com/video-files/4873237/4873237-hd_1920_1080_30fps.mp4",
+    "start": 1.5,
+    "x": 0.72,
+    "pan": 0.0
+   },
+   "kaynak_video": "https://www.pexels.com/video/4873237/ (Pexels lisansı)",
+   "kaynak": "CPSC, NFPA, ESFI: ısıtıcı doğrudan duvar prizine takılır; uzatma kablosu ve çoklu priz kullanılmaz",
+   "stil": "sinematik",
+   "muzik": "e",
+   "eski_tur": "reel (ürün Reels'i); 23 Kasım 2026'da yeni türe çevrildi",
+   "kanca_kalibi": "ima",
+   "cift": "yanlis-dogru"
+  }
+ ]
 }
