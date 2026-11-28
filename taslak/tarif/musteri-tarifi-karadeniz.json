@@ -1,0 +1,213 @@
+{
+ "hafta": "taslak",
+ "taslak": "28 Kasım 2026: Karadeniz şiveli, fıkra havalı sürüm; ses kullanıcının kendi kaydıyla gelecek (taslak sessiz)",
+ "posts": [
+  {
+   "id": "musteri-tarifi-karadeniz",
+   "key": "musteri-tarifi-karadeniz",
+   "format": "reel",
+   "template": "reel_tarif",
+   "stil": "sinematik",
+   "group": "mizah",
+   "kanca_kalibi": "musteri-tarifi",
+   "tag": "KARADENİZ USULÜ",
+   "baslik": [
+    "MÜŞTERİ",
+    "NE İSTİYOR?"
+   ],
+   "gaglar": [
+    {
+     "musteri": "Uşağum, habu matkabun ucundaki dönen zımbırtidan var mi?",
+     "cevap": "MANDREN",
+     "cevap_ses": "Mandren da o, dayı.",
+     "alt": "Matkap ucunu tutan parça",
+     "urun": {
+      "product_dir": "work/gfb/e35"
+     },
+     "bekle": 0.6,
+     "kal": 0.5,
+     "c0": 0.15,
+     "c1": 3.203,
+     "r": 3.803,
+     "son": 5.793,
+     "kelimeler": [
+      {
+       "k": "Uşağum,",
+       "t": 0.2
+      },
+      {
+       "k": "habu",
+       "t": 0.55
+      },
+      {
+       "k": "matkabun",
+       "t": 0.901
+      },
+      {
+       "k": "ucundaki",
+       "t": 1.251
+      },
+      {
+       "k": "dönen",
+       "t": 1.602
+      },
+      {
+       "k": "zımbırtidan",
+       "t": 1.952
+      },
+      {
+       "k": "var",
+       "t": 2.303
+      },
+      {
+       "k": "mi?",
+       "t": 2.653
+      }
+     ]
+    },
+    {
+     "musteri": "Uşağum, bana öyle bi anahtar ver ki her somuna uysun.",
+     "cevap": "KURBAĞACIK",
+     "cevap_ses": "Kurbağacık var, dayı.",
+     "alt": "Ayarlı anahtar",
+     "urun": {
+      "product_dir": "work/tarif/10-kurbagacik-anahtar-pvc-izeltas"
+     },
+     "sonsoz": "He, ondan ver. Ama somunlara da söyle, onlar da ona uysun daa!",
+     "fikra": true,
+     "bekle": 0.6,
+     "kal": 0.3,
+     "fikra_sure": 1.7,
+     "c0": 5.913,
+     "c1": 9.071,
+     "r": 9.671,
+     "son": 17.516,
+     "kelimeler": [
+      {
+       "k": "Uşağum,",
+       "t": 5.963
+      },
+      {
+       "k": "bana",
+       "t": 6.254
+      },
+      {
+       "k": "öyle",
+       "t": 6.545
+      },
+      {
+       "k": "bi",
+       "t": 6.835
+      },
+      {
+       "k": "anahtar",
+       "t": 7.126
+      },
+      {
+       "k": "ver",
+       "t": 7.417
+      },
+      {
+       "k": "ki",
+       "t": 7.708
+      },
+      {
+       "k": "her",
+       "t": 7.999
+      },
+      {
+       "k": "somuna",
+       "t": 8.289
+      },
+      {
+       "k": "uysun.",
+       "t": 8.58
+      }
+     ],
+     "s0": 11.449,
+     "son_kelimeler": [
+      {
+       "k": "He,",
+       "t": 11.499
+      },
+      {
+       "k": "ondan",
+       "t": 11.807
+      },
+      {
+       "k": "ver.",
+       "t": 12.115
+      },
+      {
+       "k": "Ama",
+       "t": 12.423
+      },
+      {
+       "k": "somunlara",
+       "t": 12.731
+      },
+      {
+       "k": "da",
+       "t": 13.04
+      },
+      {
+       "k": "söyle,",
+       "t": 13.348
+      },
+      {
+       "k": "onlar",
+       "t": 13.656
+      },
+      {
+       "k": "da",
+       "t": 13.964
+      },
+      {
+       "k": "ona",
+       "t": 14.272
+      },
+      {
+       "k": "uysun",
+       "t": 14.58
+      },
+      {
+       "k": "daa!",
+       "t": 14.888
+      }
+     ],
+     "f0": 15.516
+    }
+   ],
+   "uzat": 11.74,
+   "kart": 18.49,
+   "bg_gecis": 999,
+   "sahneler": [
+    {
+     "file": "work/dukkan/d-3601.mp4",
+     "start": 0.3,
+     "hiz": 0.7,
+     "sure": 5.913
+    },
+    {
+     "file": "work/dukkan/d-3596.mp4",
+     "start": 0.2,
+     "hiz": 0.5,
+     "sure": 11.723
+    },
+    {
+     "file": "work/dukkan/d-3602.mp4",
+     "start": 3.5,
+     "hiz": 0.7
+    }
+   ],
+   "ses_dosya": "work/ses/tts/musteri-tarifi-karadeniz/karisim.wav",
+   "seslendirme": "yok",
+   "kapanis_k": "SEN TARİF ET",
+   "search_code": "BİZ BULURUZ",
+   "kapak_ms": 1500,
+   "caption": "Müşteri ne istiyor? Karadeniz usulü. 😄 Sen kaçını bildin?\n\nSana en garip nasıl tarif ettiler? Yoruma yaz, en iyisini videoya koyalım.\n\n➕ Takip et: her hafta yeni hırdavat hâlleri.\n📤 Karadenizli arkadaşına gönder.\n🛒 tuzlahirdavat.com.tr\n✉️ Sipariş: satis5@tuzlacivata.com.tr\n📞 0542 189 02 69\n\n#hırdavat #karadeniz #fıkra #komik #tuzlahırdavat",
+   "kaynak": "Espri özgün (ayarlı anahtar fıkrası). Ürünler: GFB 2725 mandren, DIN 125 pul, İzeltaş 10\" kurbağacık anahtar (0600011010; 28 Kasım 2026'da stokta). Fıkra havası kodla üretilmiş özgün ezgi (assets/fikra-havasi.wav); kayıt ya da başkasının eseri değil. Ses: kullanıcının kendi kaydı bekleniyor.",
+   "kaynak_video": "Zemin: kullanıcının kendi dükkân ve depo çekimleri (3601, 3602, 3596)."
+  }
+ ]
+}

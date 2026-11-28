@@ -19,6 +19,15 @@
 .mus .et{color:#5B6472}
 .mus p{margin:0;font-weight:700;font-size:74px;line-height:1.14}
 .mus p span{opacity:0}
+.gag{isolation:isolate}
+/* son söz: müşterinin vurucu cümlesi ilk balonun yerine gelir */
+.mus2{position:absolute;left:0;top:0;z-index:3;max-width:830px;background:#fff;color:#14171C;border-radius:44px 44px 44px 10px;padding:30px 42px 40px;box-shadow:0 30px 80px rgba(0,0,0,.55);opacity:0}
+.mus2 .et{color:#5B6472}
+.mus2 p{margin:0;font-weight:700;font-size:60px;line-height:1.14}
+.mus2 p span{opacity:0}
+@keyframes nota{0%,100%{transform:translateY(0) rotate(-6deg)}50%{transform:translateY(-16px) rotate(6deg)}}
+.hava{position:absolute;left:10px;top:330px;font-size:120px;line-height:1;color:var(--accent);text-shadow:0 4px 30px rgba(0,0,0,.8);opacity:0}
+.hava span{display:inline-block;animation:nota .42s ease-in-out infinite}.hava span:nth-child(2){animation-delay:.14s}.hava span:nth-child(3){animation-delay:.28s}
 .alt{position:relative;height:430px}
 .dus{position:absolute;left:10px;top:20px;font-weight:700;font-size:64px;color:#fff;text-shadow:0 2px 20px rgba(0,0,0,.9);opacity:0}
 .dus i{font-style:normal;display:inline-block;animation:nokta .6s linear infinite}
@@ -31,6 +40,10 @@
 .cev .et{color:#193D73}
 .cev b{font-size:150px;line-height:.92;white-space:nowrap}
 .cev .urunsuz b,.cev.urunsuz b{font-size:112px}
+/* uzun cevap (8 harften çok): küçük yazı ve küçük fotoğraf, kart taşmasın */
+.cev{max-width:100%;box-sizing:border-box}
+.cev.orta b{font-size:124px}.cev.orta .f{width:260px;height:260px}.cev.orta .f img{max-width:228px;max-height:228px}
+.cev.uzun b{font-size:104px}.cev.uzun .f{width:210px;height:210px}.cev.uzun .f img{max-width:184px;max-height:184px}.cev.uzun{gap:22px;padding:24px 34px 28px 24px}
 .cev small{margin-top:10px;font-weight:700;font-size:38px;line-height:1.15;color:#193D73}
 .damga{position:absolute;right:20px;top:250px;border:8px solid #16A34A;color:#16A34A;background:rgba(255,255,255,.96);border-radius:22px;padding:8px 30px;font-size:92px;line-height:1;letter-spacing:.04em;opacity:0;box-shadow:0 20px 60px rgba(0,0,0,.5)}
 {% for g in gaglar %}{% set i = loop.index0 %}
@@ -41,16 +54,23 @@
 .g{{ i }} .dus{animation:gor .15s linear {{ g.c1 }}s both,yok .1s linear {{ g.r - 0.08 }}s forwards}
 .g{{ i }} .cev{animation:cevap .3s cubic-bezier(.2,.8,.3,1) {{ g.r }}s both}
 .g{{ i }} .damga{animation:damga .3s cubic-bezier(.2,.9,.3,1) {{ g.r + 0.75 }}s both}
+{% if g.s0 %}.g{{ i }} .mus{animation:balon .3s cubic-bezier(.2,.8,.2,1) {{ g.c0 - 0.28 }}s both,yok .12s linear {{ g.s0 - 0.12 }}s forwards}
+.g{{ i }} .mus2{animation:balon .3s cubic-bezier(.2,.8,.2,1) {{ g.s0 - 0.1 }}s both}
+{% for w in g.son_kelimeler %}.g{{ i }} .mus2 p span:nth-child({{ loop.index }}){animation:gor .1s linear {{ w.t }}s both}
+{% endfor %}{% endif %}
+{% if g.f0 %}.g{{ i }} .hava{animation:gor .15s linear {{ g.f0 }}s both}{% endif %}
 {% endfor %}
 {% endblock %}
 {% block sahne %}
 <div class="bas disp">{% for l in baslik %}{{ l }}{% if not loop.last %}<br>{% endif %}{% endfor %}</div>
 {% for g in gaglar %}<div class="gag g{{ loop.index0 }}">
 <div class="mus"><span class="et">MÜŞTERİ</span><p>{% for w in g.kelimeler %}<span>{{ w.k }} </span>{% endfor %}</p></div>
+{% if g.s0 %}<div class="mus2"><span class="et">MÜŞTERİ</span><p>{% for w in g.son_kelimeler %}<span>{{ w.k }} </span>{% endfor %}</p></div>{% endif %}
 <div class="alt">
 <div class="dus">Ne istiyor<i>.</i><i>.</i><i>.</i></div>
-<div class="cev{% if not g.urun %} urunsuz{% endif %}">{% if g.urun %}<div class="f"><img src="{{ g.urun.image }}" alt=""></div>{% endif %}<div class="y"><span class="et">HIRDAVATÇI</span><b class="disp">{{ g.cevap }}</b>{% if g.alt %}<small>{{ g.alt }}</small>{% endif %}</div></div>
+<div class="cev{% if not g.urun %} urunsuz{% endif %}{% if g.cevap|length > 8 %} uzun{% elif g.cevap|length > 6 and g.urun %} orta{% endif %}">{% if g.urun %}<div class="f"><img src="{{ g.urun.image }}" alt=""></div>{% endif %}<div class="y"><span class="et">HIRDAVATÇI</span><b class="disp">{{ g.cevap }}</b>{% if g.alt %}<small>{{ g.alt }}</small>{% endif %}</div></div>
 {% if g.damga %}<div class="damga disp">{{ g.damga }}</div>{% endif %}
+{% if g.f0 %}<div class="hava disp"><span>♪</span><span>♫</span><span>♪</span></div>{% endif %}
 </div>
 </div>
 {% endfor %}

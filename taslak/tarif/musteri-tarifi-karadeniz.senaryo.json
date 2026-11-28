@@ -1,0 +1,61 @@
+{
+ "id": "musteri-tarifi-karadeniz",
+ "taslak": "28 Kasım 2026: Karadeniz şiveli, fıkra havalı sürüm; ses kullanıcının kendi kaydıyla gelecek (taslak sessiz)",
+ "baslik": [
+  "MÜŞTERİ",
+  "NE İSTİYOR?"
+ ],
+ "tag": "KARADENİZ USULÜ",
+ "gaglar": [
+  {
+   "musteri": "Uşağum, habu matkabun ucundaki dönen zımbırtidan var mi?",
+   "cevap": "MANDREN",
+   "cevap_ses": "Mandren da o, dayı.",
+   "alt": "Matkap ucunu tutan parça",
+   "urun": {
+    "product_dir": "work/gfb/e35"
+   },
+   "bekle": 0.6,
+   "kal": 0.5
+  },
+  {
+   "musteri": "Uşağum, bana öyle bi anahtar ver ki her somuna uysun.",
+   "cevap": "KURBAĞACIK",
+   "cevap_ses": "Kurbağacık var, dayı.",
+   "alt": "Ayarlı anahtar",
+   "urun": {
+    "product_dir": "work/tarif/10-kurbagacik-anahtar-pvc-izeltas"
+   },
+   "sonsoz": "He, ondan ver. Ama somunlara da söyle, onlar da ona uysun daa!",
+   "fikra": true,
+   "bekle": 0.6,
+   "kal": 0.3,
+   "fikra_sure": 1.7
+  }
+ ],
+ "kapanis_k": "SEN TARİF ET",
+ "kapanis": "BİZ BULURUZ",
+ "kapanis_ses": "Sen tarif et, biz buluruz daa!",
+ "sahneler": [
+  {
+   "file": "work/dukkan/d-3601.mp4",
+   "start": 0.3,
+   "hiz": 0.7
+  },
+  {
+   "file": "work/dukkan/d-3596.mp4",
+   "start": 0.2,
+   "hiz": 0.5
+  },
+  {
+   "file": "work/dukkan/d-3602.mp4",
+   "start": 3.5,
+   "hiz": 0.7
+  }
+ ],
+ "kaynak": "Espri özgün (ayarlı anahtar fıkrası). Ürünler: GFB 2725 mandren, DIN 125 pul, İzeltaş 10\" kurbağacık anahtar (0600011010; 28 Kasım 2026'da stokta). Fıkra havası kodla üretilmiş özgün ezgi (assets/fikra-havasi.wav); kayıt ya da başkasının eseri değil. Ses: kullanıcının kendi kaydı bekleniyor.",
+ "kaynak_video": "Zemin: kullanıcının kendi dükkân ve depo çekimleri (3601, 3602, 3596).",
+ "caption": "Müşteri ne istiyor? Karadeniz usulü. 😄 Sen kaçını bildin?\n\nSana en garip nasıl tarif ettiler? Yoruma yaz, en iyisini videoya koyalım.\n\n➕ Takip et: her hafta yeni hırdavat hâlleri.\n📤 Karadenizli arkadaşına gönder.\n🛒 tuzlahirdavat.com.tr\n✉️ Sipariş: satis5@tuzlacivata.com.tr\n📞 0542 189 02 69\n\n#hırdavat #karadeniz #fıkra #komik #tuzlahırdavat",
+ "hiz": 1.0,
+ "fikra_kapanis": false
+}

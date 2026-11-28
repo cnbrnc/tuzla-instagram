@@ -593,7 +593,8 @@ Kullanıcının sözleri: "Ekranda kalma süresi uzun olmalı, gören hemen geç
 - **Mizah kuralları:** Müşteriyle alay etme; espri tarifin kendisinde ve hırdavatçının anlamasında. Kalıp yargı, argo, küfür yok. Ürün tanıtımı ve güvenlik bilgisi ciddi kalır.
 - **Trend biçimleri:** Biçim ve tema alınır; başkasının videosu, sesi ya da görüntüsü alınmaz. Instagram müziği Facebook bağlantısı gelene kadar eklenemez.
 - **Yapılmayacak:** Sahte hesapla yorum, beğeni ya da takipçi (kullanıcı sordu, reddedildi). "Yoruma FİYAT yaz" satırı, DM'e bakacak biri olunca eklenir (Aralık'ta yok).
-- İlk deneme `taslak/tarif/musteri-tarifi-1.json`: onay bekliyor; onaysız planlama.
+- **Yapay ses kullanıcıya göre çok yapay (28 Kasım gece):** Yayında yapay ses kullanma. Konuşmalar kullanıcının (ya da izin veren bir ustanın) kendi kaydıyla yapılır: senaryoya `"kayit": "<dosya>"` yaz; kullanıcı cümleleri sırayla, aralarında en az 1 sn susarak okur, `tarif.py` kaydı sessizliklerden böler. Yapay ses yalnız süre ölçmek ve `--sessiz` taslak için kullanılır. Fon müziği istenmiyor; yalnız Karadeniz sürümünde espriden sonra fıkra havası çalar (`"fikra": true`; `assets/fikra-havasi.wav`, kodla üretilmiş özgün ezgi). Dil: halk ağzı ama anlaşılır.
+- Taslaklar `taslak/tarif/musteri-tarifi-1` ve `musteri-tarifi-karadeniz` (sessiz): onay bekliyor; onaysız planlama.
 
 ### Adımlar
 1. **Karne:** 3. adımdaki karneyi çıkar ve `state.json` dosyasına ekle.
