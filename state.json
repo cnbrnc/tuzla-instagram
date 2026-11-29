@@ -173,20 +173,67 @@
    "ek": true,
    "metricool_id": 441547329,
    "medya": "posts/ek/a4-tersane-l400.mp4"
+  },
+  {
+   "date": "2026-11-30T10:00:00",
+   "id": "2026-11-30-volkel-helikoil",
+   "type": "reel",
+   "key": "volkel-helikoil",
+   "group": "helikoil",
+   "url": "https://tuzlahirdavat.com.tr/m8x125-helikoil-tamir-seti-volkel-v-04012",
+   "metricool": "https://app.metricool.com/planner/calendar?blogId=7877690&openWithPostUuid=3999527185590994202"
+  },
+  {
+   "date": "2026-12-01T10:00:00",
+   "id": "2026-12-01-paslanmaz-din933",
+   "type": "reel",
+   "key": "paslanmaz-din933",
+   "group": "baglanti",
+   "url": "https://tuzlahirdavat.com.tr/m8x100-inox-akb-civata-din933-a2-304",
+   "metricool": "https://app.metricool.com/planner/calendar?blogId=7877690&openWithPostUuid=-4220170377183672701"
+  },
+  {
+   "date": "2026-12-02T10:00:00",
+   "id": "2026-12-02-bil-miknatis",
+   "type": "reel",
+   "key": "bil-miknatis",
+   "group": "paslanmaz",
+   "url": "",
+   "metricool": "https://app.metricool.com/planner/calendar?blogId=7877690&openWithPostUuid=8344394724353720333",
+   "fikir": "bil-miknatis"
+  },
+  {
+   "date": "2026-12-03T10:00:00",
+   "id": "2026-12-03-ipucu-kilavuz-on-delik",
+   "type": "carousel",
+   "key": "ipucu-kilavuz-on-delik",
+   "group": "kilavuz/matkap",
+   "url": "",
+   "metricool": "https://app.metricool.com/planner/calendar?blogId=7877690&openWithPostUuid=-4980431986250594587"
+  },
+  {
+   "date": "2026-12-04T10:00:00",
+   "id": "2026-12-04-crommac-isitici",
+   "type": "reel",
+   "key": "crommac-isitici",
+   "group": "isitma",
+   "url": "https://tuzlahirdavat.com.tr/elektrikli-fanli-isitici-crm3kw-small",
+   "metricool": "https://app.metricool.com/planner/calendar?blogId=7877690&openWithPostUuid=-4972109523897792242"
   }
  ],
  "planned_weeks": [
   "2026-11-09",
   "2026-11-16",
-  "2026-11-23"
+  "2026-11-23",
+  "2026-11-30"
  ],
  "recent_groups": [
+  "kimyasal",
+  "helikoil",
   "baglanti",
-  "kaynak",
-  "kaldirma",
-  "akulu",
-  "baglanti",
-  "kimyasal"
+  "paslanmaz",
+  "kilavuz/matkap",
+  "isitma"
  ],
  "last_product_theme": "dark",
  "last_tekli_week": "2026-11-09",
@@ -280,6 +327,107 @@
     }
    ],
    "not": "İlk Reels haftası. Takipçi 1503'ten 1501'e (3 kazanılan, 5 kaybedilen; 22 Kasım verisi henüz yok). Reels erişimi kaydırmalıların 2–4 katı. Soru kancalı Gedore Reels'i 3 sn üstü izlenmede %26, Kolege %9,5. İki hikaye de yayınlandı (Metricool: PUBLISHED) ama hikaye ölçümleri boş geldi. yg1-kilavuz-seti stokta yok; kuyruğun sonuna alındı, yerine hikoki-dv18dd eklendi."
+  },
+  {
+   "hafta": "2026-11-23",
+   "takipci": 1499,
+   "yeni_takipci": 1,
+   "kaybedilen": 2,
+   "erisim": 583,
+   "etkilesen": 10,
+   "en_iyi": {
+    "id": "2026-11-24-oyun-usta-modu",
+    "erisim": 137,
+    "kaydetme": 0,
+    "paylasim": 0
+   },
+   "reels": [
+    {
+     "id": "2026-11-23-rayno-vinc",
+     "tur": "urun",
+     "erisim": 128,
+     "izlenme": 153,
+     "kaydetme": 0,
+     "paylasim": 0,
+     "yorum": 0,
+     "izlenme_3sn_orani": 18.5,
+     "gecme_orani": 81.5,
+     "ort_izlenme": 2.47
+    },
+    {
+     "id": "2026-11-24-oyun-usta-modu",
+     "tur": "oyun",
+     "erisim": 137,
+     "izlenme": 177,
+     "kaydetme": 0,
+     "paylasim": 0,
+     "yorum": 0,
+     "izlenme_3sn_orani": 21.0,
+     "gecme_orani": 79.0,
+     "ort_izlenme": 3.435,
+     "kanca_kalibi": "oyun"
+    },
+    {
+     "id": "2026-11-27-crc-5-56",
+     "tur": "urun",
+     "erisim": 118,
+     "izlenme": 147,
+     "kaydetme": 0,
+     "paylasim": 0,
+     "yorum": 0,
+     "izlenme_3sn_orani": 8.8,
+     "gecme_orani": 91.2,
+     "ort_izlenme": 2.095
+    },
+    {
+     "id": "2026-11-28-rayno-kaynak-200",
+     "tur": "fragman",
+     "erisim": 127,
+     "izlenme": 156,
+     "kaydetme": 0,
+     "paylasim": 0,
+     "yorum": 0,
+     "izlenme_3sn_orani": 18.7,
+     "gecme_orani": 81.3,
+     "ort_izlenme": 3.254,
+     "kanca_kalibi": "fragman"
+    }
+   ],
+   "kaydirmali": [
+    {
+     "id": "2026-11-25-hikoki-dv18dd",
+     "erisim": 33,
+     "kaydetme": 0,
+     "paylasim": 0
+    },
+    {
+     "id": "2026-11-26-ipucu-din-numaralari",
+     "erisim": 56,
+     "kaydetme": 0,
+     "paylasim": 0
+    }
+   ],
+   "hikayeler": [
+    {
+     "tarih": "2026-11-23T18:00",
+     "erisim": null,
+     "gosterim": null,
+     "yanit": null,
+     "ileri": null,
+     "cikis": null,
+     "reels_erisim": 128
+    },
+    {
+     "tarih": "2026-11-27T18:00",
+     "erisim": null,
+     "gosterim": null,
+     "yanit": null,
+     "ileri": null,
+     "cikis": null,
+     "reels_erisim": 118
+    }
+   ],
+   "not": "7 gönderinin hepsi yayınlandı (Metricool: PUBLISHED), iki hikaye de yayınlandı ama hikaye ölçümleri yine boş geldi. Takipçi 1.501 → 1.499 (1 kazanılan, 2 kaybedilen; 28-29 Kasım takipçi verisi henüz yok). Erişim toplamı 583 (29 Kasım hariç). En iyi: oyun temalı Usta Modu (137 erişim, ort. izlenme 3,4 sn, geçme %79). Fragman Rayno: geçme %81, ort. 3,3 sn. Ürün Reels'i CRC en zayıf (geçme %91, 2,1 sn). Kaydırmalılar 33 ve 56. Kaydetme, paylaşım ve yorum 0. 29 Kasım deneme Reels'inin ölçümü henüz gelmedi."
   }
  ],
  "notes": [
@@ -320,9 +468,10 @@
   "2026-11-28 akşam: Kullanıcı: (1) TikTok trend biçimlerini deneyelim; (2) videolar ilk saniyede tutmalı, ortalama 3 saniyede geçiliyor; (3) hiç seslendirmeli video yok, hep müzik: bu hata, seslendirme / müzik / karma olsun; (4) çok ciddi gidiyoruz: ürün tanıtımı ve bilgi ciddi kalabilir ama komik kurgular da olmalı. Sahte yorum botu istedi: yapılmadı (Instagram kuralına aykırı, hesabı riske atar). 'Yoruma FİYAT yaz' satırı bekletildi: Aralık'ta DM'e bakacak kimse yok. YAPILAN: seslendirme altyapısı kuruldu (seslendir.py, Piper; sesler fahrettin ve fettah, CC0) ve yeni tür 'Müşteri ne istiyor?' (reel_tarif, tarif.py): müşteri ürünü tarif eder, izleyen tahmin eder, hırdavatçı cevaplar; zemin kullanıcının kendi dükkân çekimleri. İlk deneme videosu gönderildi (taslak/tarif/musteri-tarifi-1, 18 sn): onay bekliyor, planlanmadı. Robot sesi dinleyemez; telaffuzu kullanıcı dinleyecek. Esprili müzik henüz yok (kütüphanedeki parçalar sinematik).",
   "2026-11-28 gece: Kullanıcı ilk seslendirmeli denemeyi dinledi: \"Konuşmalar inanılmaz yapay; tonlama yok, ne söylediği anlaşılmıyor. Öncelik bu.\" Fon müziği istemiyor. Kendi sesinin kullanılabileceğini söyledi. Ayrıca Karadeniz şiveli, esprili, arkasında fıkra havası çalan bir sürüm istedi; ilk videonun da halk ağzıyla ama anlaşılır hâlini istedi. SONUÇ: eldeki ücretsiz yapay ses (Piper) doğal olmuyor; şive hiç yapamaz. Çözüm kullanıcının kendi ses kaydı: tarif.py artık gerçek kaydı sessizliklerden bölüp cümlelere yerleştiriyor (senaryoda \"kayit\"). Okuma metinleri kullanıcıya verildi (iki sürüm). Karadeniz sürümünün SESSİZ taslağı gönderildi (taslak/tarif/musteri-tarifi-karadeniz: zımbırtı → mandren; 'her somuna uyan anahtar' → kurbağacık → 'somunlara da söyle, onlar da ona uysun'; ardından kodla üretilmiş özgün fıkra havası, assets/fikra-havasi.wav). Kayıt gelince iki video kurulacak; onaysız planlama yok.",
   "2026-11-29 sabah: 09:15 hatırlatması gönderildi (Metricool'da altı deneme Reels'inde 'Herkesle otomatik paylaş' kutusu; telefon bildirimi + sohbet + Google Takvim). Söz verilen trend biçimi örneği yapıldı: sıralama listesi / not kâğıdı Reels'i (reel_liste, liste.py): 'Hırdavatçıda en çok duyulan 5 cümle' (taslak/tarif/en-cok-duyulan-5; 15,5 sn; yalnız yazı ve efekt, yapay ses yok). 1 numara sona kadar '? ? ?' olarak bekler. Onay bekliyor, planlanmadı. Araştırmada öne çıkan biçimler: POV skeç, küçük yazı, sıralama, liste, not kâğıdı görünümü, numaralı seri, önce/sonra. Kullanıcıdan beklenenler: iki ses kaydı (düz ve Karadeniz), fıkra müziği için dosya ve izin ekran görüntüsü.",
-  "2026-11-29 10:25: Sınama deneme Reels'i YAYINLANDI (8.8 mi 10.9 mu; TRIAL_REEL; https://www.instagram.com/reel/DgUP8bFNO9W/). Hesapta deneme Reels'i açık; Aralık'ın beş Çarşamba deneme Reels'i olduğu gibi kalıyor. Bu videoda 'herkesle otomatik paylaş' kapalı göründü (shareTrialAutomatically false): takipçilere kendiliğinden gitmez; kullanıcı Instagram'dan elle paylaşabilir."
+  "2026-11-29 10:25: Sınama deneme Reels'i YAYINLANDI (8.8 mi 10.9 mu; TRIAL_REEL; https://www.instagram.com/reel/DgUP8bFNO9W/). Hesapta deneme Reels'i açık; Aralık'ın beş Çarşamba deneme Reels'i olduğu gibi kalıyor. Bu videoda 'herkesle otomatik paylaş' kapalı göründü (shareTrialAutomatically false): takipçilere kendiliğinden gitmez; kullanıcı Instagram'dan elle paylaşabilir.",
+  "2026-11-29 18:55 (Pazar çalışması, 2026-11-30 önceden planlı hafta): 29 Kasım deneme Reels'i yayınlandı (TRIAL_REEL, PUBLISHED). Geçen haftanın 7 gönderisi ve 2 hikayesi yayınlandı. Stok denetimi: 5 gönderinin hepsi TAMAM, yedek kullanılmadı."
  ],
- "ses_sirasi": 4,
+ "ses_sirasi": 8,
  "kullanilan_yedekler": [],
  "hikaye_denemesi": {
   "haftalar": [
@@ -340,7 +489,11 @@
   "bil-m8-516",
   "bil-miknatis",
   "bil-imbus-alyan",
-  "bil-a2-70"
+  "bil-a2-70",
+  {
+   "id": "bil-miknatis",
+   "hafta": "2026-11-30"
+  }
  ],
  "deneme_reels": {
   "baslangic": "2026-11-29",
