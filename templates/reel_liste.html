@@ -1,0 +1,41 @@
+{% extends "reel_taban.html" %}
+{# "Sıralama listesi": trend olan not defteri / sıralama biçimi (liste.py hazırlar). Başlık ilk karede durur.
+   Satırlar sondan başa (5, 4, 3, 2) daktilo gibi yazılır; 1 numara en sona kadar "?" olarak bekler (izleyeni tutan şey bu),
+   sonra büyüyerek açılır. Zemin: gerçek görüntü (sahneler). Konuşma yok; yalnız yazı ve efekt (kullanıcı isterse kendi sesiyle okur). #}
+{% block style %}
+@keyframes gor{from{opacity:0}to{opacity:1}}
+@keyframes yok{to{opacity:0}}
+@keyframes satir{from{opacity:0;transform:translateX(-30px)}to{opacity:1;transform:none}}
+@keyframes bekle{0%,100%{opacity:.35}50%{opacity:1}}
+@keyframes patla{0%{transform:scale(1)}40%{transform:scale(1.07)}100%{transform:scale(1)}}
+@keyframes damga{0%{opacity:0;transform:rotate(-7deg) scale(2.2)}70%{opacity:1;transform:rotate(-7deg) scale(.94)}100%{opacity:1;transform:rotate(-7deg) scale(1)}}
+.sin .kamera{animation:none}
+.sin .perde{background:linear-gradient(180deg,rgba(3,6,13,.88) 0%,rgba(3,6,13,.62) 28%,rgba(3,6,13,.55) 66%,rgba(3,6,13,.9) 100%)}
+.bas{position:absolute;left:60px;right:150px;top:270px;font-size:108px;line-height:.95;color:var(--accent);text-shadow:0 6px 40px rgba(0,0,0,.85);animation:yok .2s ease-in {{ kart - 0.1 }}s forwards}
+.bas small{display:block;font-family:'DM Sans',Arial,sans-serif;font-weight:700;font-size:34px;letter-spacing:.14em;color:#fff;margin-bottom:14px}
+.kagit{position:absolute;left:60px;right:150px;top:640px;background:#FFFDF4;color:#14171C;border-radius:36px;padding:26px 34px 30px;box-shadow:0 30px 90px rgba(0,0,0,.6);animation:yok .2s ease-in {{ kart - 0.1 }}s forwards}
+.sat{position:relative;display:flex;align-items:flex-start;gap:22px;padding:17px 0;border-bottom:2px solid rgba(20,23,28,.1);min-height:96px;box-sizing:border-box}
+.sat:last-child{border-bottom:0}
+.no{flex:none;width:62px;height:62px;border-radius:50%;background:#193D73;color:#fff;display:flex;align-items:center;justify-content:center;font-size:40px;line-height:1}
+.sat p{margin:0;font-weight:700;font-size:48px;line-height:1.18;padding-top:5px}
+.sat p span{opacity:0}
+.sat .soru{font-weight:700;font-size:52px;color:#5B6472;padding-top:5px}
+.sat.bir .no{background:var(--accent);color:#14171C}
+.sat.bir p{font-size:56px}
+.damga{position:absolute;right:170px;top:{{ damga_ust|default(1330) }}px;border:8px solid #E5383B;color:#E5383B;background:rgba(255,255,255,.96);border-radius:22px;padding:8px 28px;font-size:76px;line-height:1;letter-spacing:.04em;opacity:0;box-shadow:0 20px 60px rgba(0,0,0,.5);animation:damga .3s cubic-bezier(.2,.9,.3,1) {{ damga_t }}s both,yok .2s ease-in {{ kart - 0.1 }}s forwards}
+{% for s in satirlar %}{% set i = loop.index %}
+.s{{ i }} .no{animation:gor .15s linear {{ s.t - 0.05 if not s.bir else 0 }}s both}
+{% if s.bir %}.s{{ i }} .soru{animation:bekle .9s linear infinite,yok .1s linear {{ s.t - 0.1 }}s forwards}
+.s{{ i }}{animation:patla .35s ease-out {{ s.t }}s both}
+{% endif %}
+{% for c in s.harfler %}.s{{ i }} p span:nth-child({{ loop.index }}){animation:gor .01s linear {{ c.t }}s both}
+{% endfor %}{% endfor %}
+{% endblock %}
+{% block sahne %}
+<div class="bas disp"><small>{{ ust }}</small>{% for l in baslik %}{{ l }}{% if not loop.last %}<br>{% endif %}{% endfor %}</div>
+<div class="kagit">
+{% for s in satirlar %}<div class="sat s{{ loop.index }}{% if s.bir %} bir{% endif %}"><span class="no disp">{{ s.no }}</span>{% if s.bir %}<span class="soru" style="position:absolute;left:84px">? ? ?</span>{% endif %}<p>{% for c in s.harfler %}<span>{{ c.h }}</span>{% endfor %}</p></div>
+{% endfor %}
+</div>
+{% if damga %}<div class="damga disp">{{ damga }}</div>{% endif %}
+{% endblock %}
