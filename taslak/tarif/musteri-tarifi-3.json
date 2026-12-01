@@ -1,0 +1,221 @@
+{
+ "hafta": "taslak",
+ "taslak": "1 Aralık 2026: Müşteri ne istiyor? Bölüm 3; onay bekliyor",
+ "posts": [
+  {
+   "id": "musteri-tarifi-3",
+   "key": "musteri-tarifi-3",
+   "format": "reel",
+   "template": "reel_tarif",
+   "stil": "sinematik",
+   "group": "mizah",
+   "kanca_kalibi": "musteri-tarifi",
+   "tag": "BÖLÜM 3",
+   "baslik": [
+    "MÜŞTERİ",
+    "NE İSTİYOR?"
+   ],
+   "gaglar": [
+    {
+     "musteri": "Abi, her şeye sıkılan spreyden ver. Gıcırtıyı kesiyor ya.",
+     "ses": "st8",
+     "cevap": "PAS SÖKÜCÜ",
+     "cevap_ses": "Ona pas sökücü diyoruz abi.",
+     "alt": "CRC 5-56",
+     "urun": {
+      "product_dir": "work/crc-5-56"
+     },
+     "bekle": 0.45,
+     "kal": 0.3,
+     "c0": 0.15,
+     "c1": 3.639,
+     "r": 4.089,
+     "son": 6.495,
+     "kelimeler": [
+      {
+       "k": "Abi,",
+       "t": 0.2
+      },
+      {
+       "k": "her",
+       "t": 0.56
+      },
+      {
+       "k": "şeye",
+       "t": 0.92
+      },
+      {
+       "k": "sıkılan",
+       "t": 1.28
+      },
+      {
+       "k": "spreyden",
+       "t": 1.639
+      },
+      {
+       "k": "ver.",
+       "t": 1.999
+      },
+      {
+       "k": "Gıcırtıyı",
+       "t": 2.359
+      },
+      {
+       "k": "kesiyor",
+       "t": 2.719
+      },
+      {
+       "k": "ya.",
+       "t": 3.079
+      }
+     ]
+    },
+    {
+     "musteri": "Usta, kabloya sarılan siyah bant var ya, ondan.",
+     "ses": "st0",
+     "cevap": "ELEKTRİK BANDI",
+     "cevap_ses": "Ona elektrik bandı diyoruz abla.",
+     "alt": "İzole bant",
+     "urun": {
+      "product_dir": "work/tarif/elektrik-bandi-rayno-ryn10673"
+     },
+     "bekle": 0.45,
+     "kal": 0.3,
+     "c0": 6.615,
+     "c1": 9.557,
+     "r": 10.007,
+     "son": 12.526,
+     "kelimeler": [
+      {
+       "k": "Usta,",
+       "t": 6.665
+      },
+      {
+       "k": "kabloya",
+       "t": 7.002
+      },
+      {
+       "k": "sarılan",
+       "t": 7.338
+      },
+      {
+       "k": "siyah",
+       "t": 7.675
+      },
+      {
+       "k": "bant",
+       "t": 8.011
+      },
+      {
+       "k": "var",
+       "t": 8.348
+      },
+      {
+       "k": "ya,",
+       "t": 8.684
+      },
+      {
+       "k": "ondan.",
+       "t": 9.02
+      }
+     ]
+    },
+    {
+     "musteri": "Abi, bana bir tane vida ver.",
+     "ses": "st9",
+     "cevap": "HANGİSİNDEN?",
+     "cevap_ses": "Hangisinden abi? Binlerce çeşit var.",
+     "urun": null,
+     "sonsoz": "Normalinden ver işte abi!",
+     "bekle": 0.45,
+     "kal": 0.6,
+     "c0": 12.646,
+     "c1": 14.465,
+     "r": 14.915,
+     "son": 19.899,
+     "kelimeler": [
+      {
+       "k": "Abi,",
+       "t": 12.696
+      },
+      {
+       "k": "bana",
+       "t": 12.958
+      },
+      {
+       "k": "bir",
+       "t": 13.219
+      },
+      {
+       "k": "tane",
+       "t": 13.481
+      },
+      {
+       "k": "vida",
+       "t": 13.742
+      },
+      {
+       "k": "ver.",
+       "t": 14.003
+      }
+     ],
+     "s0": 17.575,
+     "son_kelimeler": [
+      {
+       "k": "Normalinden",
+       "t": 17.625
+      },
+      {
+       "k": "ver",
+       "t": 17.994
+      },
+      {
+       "k": "işte",
+       "t": 18.362
+      },
+      {
+       "k": "abi!",
+       "t": 18.731
+      }
+     ]
+    }
+   ],
+   "uzat": 13.86,
+   "kart": 20.61,
+   "bg_gecis": 999,
+   "sahneler": [
+    {
+     "file": "work/dukkan/d-3592.mp4",
+     "start": 0.6,
+     "hiz": 0.7,
+     "sure": 6.615
+    },
+    {
+     "file": "work/dukkan/d-3602.mp4",
+     "start": 0.2,
+     "hiz": 0.7,
+     "sure": 6.031
+    },
+    {
+     "file": "work/dukkan/d-3601.mp4",
+     "start": 2.0,
+     "hiz": 0.7,
+     "sure": 7.373
+    },
+    {
+     "file": "work/dukkan/d-3602.mp4",
+     "start": 3.5,
+     "hiz": 0.7
+    }
+   ],
+   "ses_dosya": "work/ses/tts/musteri-tarifi-3/karisim.wav",
+   "seslendirme": "yapay",
+   "kapanis_k": "SEN TARİF ET",
+   "search_code": "BİZ BULURUZ",
+   "kapak_ms": 1500,
+   "caption": "Müşteri ne istiyor? Bölüm 3. 🤔 “Normal vida” hangisi sence?\n\nSana en garip nasıl tarif ettiler? Yoruma yaz, en iyisini videoya koyalım.\n\n➕ Takip et: her hafta yeni hırdavat hâlleri.\n📤 “Normalinden ver” diyen arkadaşına gönder.\n🛒 tuzlahirdavat.com.tr\n✉️ Sipariş: satis5@tuzlacivata.com.tr\n📞 0542 189 02 69\n\n#hırdavat #usta #sanayi #komik #tuzlahırdavat",
+   "kaynak": "Espri özgün. Ürünler (1 Aralık 2026'da stokta): CRC 5-56 Pro pas sökücü, Rayno siyah elektrik izole bant RYN10673.",
+   "kaynak_video": "Zemin: kullanıcının kendi dükkân ve depo çekimleri."
+  }
+ ]
+}

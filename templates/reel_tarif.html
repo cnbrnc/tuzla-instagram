@@ -44,6 +44,7 @@
 .cev{max-width:100%;box-sizing:border-box}
 .cev.orta b{font-size:124px}.cev.orta .f{width:260px;height:260px}.cev.orta .f img{max-width:228px;max-height:228px}
 .cev.uzun b{font-size:104px}.cev.uzun .f{width:210px;height:210px}.cev.uzun .f img{max-width:184px;max-height:184px}.cev.uzun{gap:22px;padding:24px 34px 28px 24px}
+.cev.uzun.cok b{font-size:84px}
 .cev small{margin-top:10px;font-weight:700;font-size:38px;line-height:1.15;color:#193D73}
 .damga{position:absolute;right:20px;top:250px;border:8px solid #16A34A;color:#16A34A;background:rgba(255,255,255,.96);border-radius:22px;padding:8px 30px;font-size:92px;line-height:1;letter-spacing:.04em;opacity:0;box-shadow:0 20px 60px rgba(0,0,0,.5)}
 {% for g in gaglar %}{% set i = loop.index0 %}
@@ -68,7 +69,7 @@
 {% if g.s0 %}<div class="mus2"><span class="et">MÜŞTERİ</span><p>{% for w in g.son_kelimeler %}<span>{{ w.k }} </span>{% endfor %}</p></div>{% endif %}
 <div class="alt">
 <div class="dus">Ne istiyor<i>.</i><i>.</i><i>.</i></div>
-<div class="cev{% if not g.urun %} urunsuz{% endif %}{% if g.cevap|length > 8 %} uzun{% elif g.cevap|length > 6 and g.urun %} orta{% endif %}">{% if g.urun %}<div class="f"><img src="{{ g.urun.image }}" alt=""></div>{% endif %}<div class="y"><span class="et">HIRDAVATÇI</span><b class="disp">{{ g.cevap }}</b>{% if g.alt %}<small>{{ g.alt }}</small>{% endif %}</div></div>
+<div class="cev{% if not g.urun %} urunsuz{% endif %}{% if g.cevap|length > 12 %} uzun cok{% elif g.cevap|length > 8 %} uzun{% elif g.cevap|length > 6 and g.urun %} orta{% endif %}">{% if g.urun %}<div class="f"><img src="{{ g.urun.image }}" alt=""></div>{% endif %}<div class="y"><span class="et">HIRDAVATÇI</span><b class="disp">{{ g.cevap }}</b>{% if g.alt %}<small>{{ g.alt }}</small>{% endif %}</div></div>
 {% if g.damga %}<div class="damga disp">{{ g.damga }}</div>{% endif %}
 {% if g.f0 %}<div class="hava disp"><span>♪</span><span>♫</span><span>♪</span></div>{% endif %}
 </div>

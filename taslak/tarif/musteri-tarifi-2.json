@@ -1,0 +1,226 @@
+{
+ "hafta": "taslak",
+ "taslak": "1 Aralık 2026: Müşteri ne istiyor? Bölüm 2; onay bekliyor",
+ "posts": [
+  {
+   "id": "musteri-tarifi-2",
+   "key": "musteri-tarifi-2",
+   "format": "reel",
+   "template": "reel_tarif",
+   "stil": "sinematik",
+   "group": "mizah",
+   "kanca_kalibi": "musteri-tarifi",
+   "tag": "BÖLÜM 2",
+   "baslik": [
+    "MÜŞTERİ",
+    "NE İSTİYOR?"
+   ],
+   "gaglar": [
+    {
+     "musteri": "Abi, duvara çakınca içeride açılan plastikten var mı?",
+     "ses": "st8",
+     "cevap": "DÜBEL",
+     "cevap_ses": "Ona dübel diyoruz abi.",
+     "alt": "Plastik dübel",
+     "urun": {
+      "product_dir": "work/tarif/10mm-plastik-dubel-004-y"
+     },
+     "bekle": 0.45,
+     "kal": 0.3,
+     "hiz": 1.2,
+     "c0": 0.15,
+     "c1": 3.513,
+     "r": 3.963,
+     "son": 6.029,
+     "kelimeler": [
+      {
+       "k": "Abi,",
+       "t": 0.2
+      },
+      {
+       "k": "duvara",
+       "t": 0.589
+      },
+      {
+       "k": "çakınca",
+       "t": 0.978
+      },
+      {
+       "k": "içeride",
+       "t": 1.367
+      },
+      {
+       "k": "açılan",
+       "t": 1.756
+      },
+      {
+       "k": "plastikten",
+       "t": 2.145
+      },
+      {
+       "k": "var",
+       "t": 2.535
+      },
+      {
+       "k": "mı?",
+       "t": 2.924
+      }
+     ]
+    },
+    {
+     "musteri": "Usta, çekince uzuyor, bırakınca şak diye geri kaçıyor ya, ondan.",
+     "ses": "st0",
+     "cevap": "ŞERİT METRE",
+     "cevap_ses": "Ona şerit metre diyoruz abla.",
+     "alt": "Kendi kendine sarar",
+     "urun": {
+      "product_dir": "work/gfb/e26"
+     },
+     "bekle": 0.45,
+     "kal": 0.3,
+     "c0": 6.149,
+     "c1": 9.965,
+     "r": 10.415,
+     "son": 12.748,
+     "kelimeler": [
+      {
+       "k": "Usta,",
+       "t": 6.199
+      },
+      {
+       "k": "çekince",
+       "t": 6.556
+      },
+      {
+       "k": "uzuyor,",
+       "t": 6.912
+      },
+      {
+       "k": "bırakınca",
+       "t": 7.269
+      },
+      {
+       "k": "şak",
+       "t": 7.625
+      },
+      {
+       "k": "diye",
+       "t": 7.982
+      },
+      {
+       "k": "geri",
+       "t": 8.339
+      },
+      {
+       "k": "kaçıyor",
+       "t": 8.695
+      },
+      {
+       "k": "ya,",
+       "t": 9.052
+      },
+      {
+       "k": "ondan.",
+       "t": 9.408
+      }
+     ]
+    },
+    {
+     "musteri": "Abi, geçen aldığımdan ver.",
+     "ses": "st9",
+     "cevap": "GEÇEN NE ALDIN?",
+     "cevap_ses": "Geçen ne almıştın abi?",
+     "urun": null,
+     "sonsoz": "Onu bilsem sana sorar mıyım abi!",
+     "bekle": 0.45,
+     "kal": 0.6,
+     "c0": 12.868,
+     "c1": 14.558,
+     "r": 15.008,
+     "son": 19.768,
+     "kelimeler": [
+      {
+       "k": "Abi,",
+       "t": 12.918
+      },
+      {
+       "k": "geçen",
+       "t": 13.278
+      },
+      {
+       "k": "aldığımdan",
+       "t": 13.638
+      },
+      {
+       "k": "ver.",
+       "t": 13.998
+      }
+     ],
+     "s0": 16.944,
+     "son_kelimeler": [
+      {
+       "k": "Onu",
+       "t": 16.994
+      },
+      {
+       "k": "bilsem",
+       "t": 17.323
+      },
+      {
+       "k": "sana",
+       "t": 17.652
+      },
+      {
+       "k": "sorar",
+       "t": 17.981
+      },
+      {
+       "k": "mıyım",
+       "t": 18.31
+      },
+      {
+       "k": "abi!",
+       "t": 18.639
+      }
+     ]
+    }
+   ],
+   "uzat": 13.73,
+   "kart": 20.48,
+   "bg_gecis": 999,
+   "sahneler": [
+    {
+     "file": "work/dukkan/d-3601.mp4",
+     "start": 0.3,
+     "hiz": 0.7,
+     "sure": 6.149
+    },
+    {
+     "file": "work/dukkan/d-3593.mp4",
+     "start": 0.5,
+     "hiz": 0.7,
+     "sure": 6.719
+    },
+    {
+     "file": "work/dukkan/d-3596.mp4",
+     "start": 0.2,
+     "hiz": 0.5,
+     "sure": 7.02
+    },
+    {
+     "file": "work/dukkan/d-3602.mp4",
+     "start": 3.5,
+     "hiz": 0.7
+    }
+   ],
+   "ses_dosya": "work/ses/tts/musteri-tarifi-2/karisim.wav",
+   "seslendirme": "yapay",
+   "kapanis_k": "SEN TARİF ET",
+   "search_code": "BİZ BULURUZ",
+   "kapak_ms": 1500,
+   "caption": "Müşteri ne istiyor? Bölüm 2. 🤔 Sen kaçını bildin?\n\nSana en garip nasıl tarif ettiler? Yoruma yaz, en iyisini videoya koyalım.\n\n➕ Takip et: her hafta yeni hırdavat hâlleri.\n📤 “Geçen aldığımdan” diyen arkadaşına gönder.\n🛒 tuzlahirdavat.com.tr\n✉️ Sipariş: satis5@tuzlacivata.com.tr\n📞 0542 189 02 69\n\n#hırdavat #usta #sanayi #komik #tuzlahırdavat",
+   "kaynak": "Espri özgün. Ürünler (1 Aralık 2026'da stokta): 10 mm plastik dübel, GFB 5102 şerit metre.",
+   "kaynak_video": "Zemin: kullanıcının kendi dükkân ve depo çekimleri."
+  }
+ ]
+}

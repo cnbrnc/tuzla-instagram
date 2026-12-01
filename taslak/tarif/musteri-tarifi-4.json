@@ -1,0 +1,202 @@
+{
+ "hafta": "taslak",
+ "taslak": "1 Aralık 2026: Müşteri ne istiyor? Bölüm 4; onay bekliyor",
+ "posts": [
+  {
+   "id": "musteri-tarifi-4",
+   "key": "musteri-tarifi-4",
+   "format": "reel",
+   "template": "reel_tarif",
+   "stil": "sinematik",
+   "group": "mizah",
+   "kanca_kalibi": "musteri-tarifi",
+   "tag": "BÖLÜM 4",
+   "baslik": [
+    "MÜŞTERİ",
+    "NE İSTİYOR?"
+   ],
+   "gaglar": [
+    {
+     "musteri": "Abi, prize dokunduruyorsun, elektrik varsa yanıyor ya. Ondan.",
+     "ses": "st8",
+     "cevap": "KONTROL KALEMİ",
+     "cevap_ses": "Ona kontrol kalemi diyoruz abi.",
+     "alt": "Elektrik var mı, gösterir",
+     "urun": {
+      "product_dir": "work/tarif/rkk0190-kontrol-kalemi-buyuk-retta-rkk0190"
+     },
+     "bekle": 0.45,
+     "kal": 0.3,
+     "c0": 0.15,
+     "c1": 3.898,
+     "r": 4.348,
+     "son": 6.851,
+     "kelimeler": [
+      {
+       "k": "Abi,",
+       "t": 0.2
+      },
+      {
+       "k": "prize",
+       "t": 0.637
+      },
+      {
+       "k": "dokunduruyorsun,",
+       "t": 1.075
+      },
+      {
+       "k": "elektrik",
+       "t": 1.512
+      },
+      {
+       "k": "varsa",
+       "t": 1.949
+      },
+      {
+       "k": "yanıyor",
+       "t": 2.387
+      },
+      {
+       "k": "ya.",
+       "t": 2.824
+      },
+      {
+       "k": "Ondan.",
+       "t": 3.261
+      }
+     ]
+    },
+    {
+     "musteri": "Usta, demiri kıvılcım çıkara çıkara kesen yuvarlak taştan ver.",
+     "ses": "st0",
+     "cevap": "KESME TAŞI",
+     "cevap_ses": "Ona kesme taşı diyoruz abla.",
+     "alt": "Karbosan, 115 mm",
+     "urun": {
+      "product_dir": "work/f-karbosan-thinline"
+     },
+     "bekle": 0.45,
+     "kal": 0.3,
+     "c0": 6.971,
+     "c1": 10.802,
+     "r": 11.252,
+     "son": 13.584,
+     "kelimeler": [
+      {
+       "k": "Usta,",
+       "t": 7.021
+      },
+      {
+       "k": "demiri",
+       "t": 7.419
+      },
+      {
+       "k": "kıvılcım",
+       "t": 7.817
+      },
+      {
+       "k": "çıkara",
+       "t": 8.215
+      },
+      {
+       "k": "çıkara",
+       "t": 8.613
+      },
+      {
+       "k": "kesen",
+       "t": 9.011
+      },
+      {
+       "k": "yuvarlak",
+       "t": 9.409
+      },
+      {
+       "k": "taştan",
+       "t": 9.807
+      },
+      {
+       "k": "ver.",
+       "t": 10.204
+      }
+     ]
+    },
+    {
+     "musteri": "Abi, ölçüsünü bilmiyorum ama görünce tanırım.",
+     "ses": "st9",
+     "cevap": "DEPO SENİN ABİ",
+     "cevap_ses": "Depo senin abi, buyur bak.",
+     "urun": null,
+     "damga": "BUYUR",
+     "bekle": 0.6,
+     "kal": 0.6,
+     "c0": 13.704,
+     "c1": 16.73,
+     "r": 17.33,
+     "son": 19.62,
+     "kelimeler": [
+      {
+       "k": "Abi,",
+       "t": 13.754
+      },
+      {
+       "k": "ölçüsünü",
+       "t": 14.217
+      },
+      {
+       "k": "bilmiyorum",
+       "t": 14.679
+      },
+      {
+       "k": "ama",
+       "t": 15.142
+      },
+      {
+       "k": "görünce",
+       "t": 15.605
+      },
+      {
+       "k": "tanırım.",
+       "t": 16.068
+      }
+     ]
+    }
+   ],
+   "uzat": 13.58,
+   "kart": 20.33,
+   "bg_gecis": 999,
+   "sahneler": [
+    {
+     "file": "work/dukkan/d-3593.mp4",
+     "start": 0.5,
+     "hiz": 0.7,
+     "sure": 6.971
+    },
+    {
+     "file": "work/dukkan/d-3596.mp4",
+     "start": 0.2,
+     "hiz": 0.5,
+     "sure": 6.733
+    },
+    {
+     "file": "work/dukkan/d-3601.mp4",
+     "start": 0.3,
+     "hiz": 0.7,
+     "sure": 6.036
+    },
+    {
+     "file": "work/dukkan/d-3602.mp4",
+     "start": 3.5,
+     "hiz": 0.7
+    }
+   ],
+   "ses_dosya": "work/ses/tts/musteri-tarifi-4/karisim.wav",
+   "seslendirme": "yapay",
+   "kapanis_k": "SEN TARİF ET",
+   "search_code": "BİZ BULURUZ",
+   "kapak_ms": 1500,
+   "caption": "Müşteri ne istiyor? Bölüm 4. 🤔 Sen kaçını bildin?\n\nSana en garip nasıl tarif ettiler? Yoruma yaz, en iyisini videoya koyalım.\n\n➕ Takip et: her hafta yeni hırdavat hâlleri.\n📤 “Görünce tanırım” diyen arkadaşına gönder.\n🛒 tuzlahirdavat.com.tr\n✉️ Sipariş: satis5@tuzlacivata.com.tr\n📞 0542 189 02 69\n\n#hırdavat #usta #sanayi #komik #tuzlahırdavat",
+   "kaynak": "Espri özgün. Ürünler (1 Aralık 2026'da stokta): Retta RKK0190 kontrol kalemi, Karbosan 115x1,6 NK Thinline kesme taşı.",
+   "kaynak_video": "Zemin: kullanıcının kendi dükkân ve depo çekimleri."
+  }
+ ]
+}

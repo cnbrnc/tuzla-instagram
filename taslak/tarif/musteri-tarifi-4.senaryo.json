@@ -1,0 +1,76 @@
+{
+ "baslik": [
+  "MÜŞTERİ",
+  "NE İSTİYOR?"
+ ],
+ "hiz": 1.3,
+ "hirdavatci_ses": "st6",
+ "musteri_ses": "st8",
+ "kapanis_k": "SEN TARİF ET",
+ "kapanis": "BİZ BULURUZ",
+ "kapanis_ses": "Sen tarif et, biz buluruz.",
+ "kaynak_video": "Zemin: kullanıcının kendi dükkân ve depo çekimleri.",
+ "tag": "BÖLÜM 4",
+ "gaglar": [
+  {
+   "musteri": "Abi, prize dokunduruyorsun, elektrik varsa yanıyor ya. Ondan.",
+   "ses": "st8",
+   "cevap": "KONTROL KALEMİ",
+   "cevap_ses": "Ona kontrol kalemi diyoruz abi.",
+   "alt": "Elektrik var mı, gösterir",
+   "urun": {
+    "product_dir": "work/tarif/rkk0190-kontrol-kalemi-buyuk-retta-rkk0190"
+   },
+   "bekle": 0.45,
+   "kal": 0.3
+  },
+  {
+   "musteri": "Usta, demiri kıvılcım çıkara çıkara kesen yuvarlak taştan ver.",
+   "ses": "st0",
+   "cevap": "KESME TAŞI",
+   "cevap_ses": "Ona kesme taşı diyoruz abla.",
+   "alt": "Karbosan, 115 mm",
+   "urun": {
+    "product_dir": "work/f-karbosan-thinline"
+   },
+   "bekle": 0.45,
+   "kal": 0.3
+  },
+  {
+   "musteri": "Abi, ölçüsünü bilmiyorum ama görünce tanırım.",
+   "ses": "st9",
+   "cevap": "DEPO SENİN ABİ",
+   "cevap_ses": "Depo senin abi, buyur bak.",
+   "urun": null,
+   "damga": "BUYUR",
+   "bekle": 0.6,
+   "kal": 0.6
+  }
+ ],
+ "sahneler": [
+  {
+   "file": "work/dukkan/d-3593.mp4",
+   "start": 0.5,
+   "hiz": 0.7
+  },
+  {
+   "file": "work/dukkan/d-3596.mp4",
+   "start": 0.2,
+   "hiz": 0.5
+  },
+  {
+   "file": "work/dukkan/d-3601.mp4",
+   "start": 0.3,
+   "hiz": 0.7
+  },
+  {
+   "file": "work/dukkan/d-3602.mp4",
+   "start": 3.5,
+   "hiz": 0.7
+  }
+ ],
+ "caption": "Müşteri ne istiyor? Bölüm 4. 🤔 Sen kaçını bildin?\n\nSana en garip nasıl tarif ettiler? Yoruma yaz, en iyisini videoya koyalım.\n\n➕ Takip et: her hafta yeni hırdavat hâlleri.\n📤 “Görünce tanırım” diyen arkadaşına gönder.\n🛒 tuzlahirdavat.com.tr\n✉️ Sipariş: satis5@tuzlacivata.com.tr\n📞 0542 189 02 69\n\n#hırdavat #usta #sanayi #komik #tuzlahırdavat",
+ "kaynak": "Espri özgün. Ürünler (1 Aralık 2026'da stokta): Retta RKK0190 kontrol kalemi, Karbosan 115x1,6 NK Thinline kesme taşı.",
+ "id": "musteri-tarifi-4",
+ "taslak": "1 Aralık 2026: Müşteri ne istiyor? Bölüm 4; onay bekliyor"
+}

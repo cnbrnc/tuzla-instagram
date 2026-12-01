@@ -1,0 +1,76 @@
+{
+ "baslik": [
+  "MÜŞTERİ",
+  "NE İSTİYOR?"
+ ],
+ "hiz": 1.3,
+ "hirdavatci_ses": "st6",
+ "musteri_ses": "st8",
+ "kapanis_k": "SEN TARİF ET",
+ "kapanis": "BİZ BULURUZ",
+ "kapanis_ses": "Sen tarif et, biz buluruz.",
+ "kaynak_video": "Zemin: kullanıcının kendi dükkân ve depo çekimleri.",
+ "tag": "BÖLÜM 3",
+ "gaglar": [
+  {
+   "musteri": "Abi, her şeye sıkılan spreyden ver. Gıcırtıyı kesiyor ya.",
+   "ses": "st8",
+   "cevap": "PAS SÖKÜCÜ",
+   "cevap_ses": "Ona pas sökücü diyoruz abi.",
+   "alt": "CRC 5-56",
+   "urun": {
+    "product_dir": "work/crc-5-56"
+   },
+   "bekle": 0.45,
+   "kal": 0.3
+  },
+  {
+   "musteri": "Usta, kabloya sarılan siyah bant var ya, ondan.",
+   "ses": "st0",
+   "cevap": "ELEKTRİK BANDI",
+   "cevap_ses": "Ona elektrik bandı diyoruz abla.",
+   "alt": "İzole bant",
+   "urun": {
+    "product_dir": "work/tarif/elektrik-bandi-rayno-ryn10673"
+   },
+   "bekle": 0.45,
+   "kal": 0.3
+  },
+  {
+   "musteri": "Abi, bana bir tane vida ver.",
+   "ses": "st9",
+   "cevap": "HANGİSİNDEN?",
+   "cevap_ses": "Hangisinden abi? Binlerce çeşit var.",
+   "urun": null,
+   "sonsoz": "Normalinden ver işte abi!",
+   "bekle": 0.45,
+   "kal": 0.6
+  }
+ ],
+ "sahneler": [
+  {
+   "file": "work/dukkan/d-3592.mp4",
+   "start": 0.6,
+   "hiz": 0.7
+  },
+  {
+   "file": "work/dukkan/d-3602.mp4",
+   "start": 0.2,
+   "hiz": 0.7
+  },
+  {
+   "file": "work/dukkan/d-3601.mp4",
+   "start": 2.0,
+   "hiz": 0.7
+  },
+  {
+   "file": "work/dukkan/d-3602.mp4",
+   "start": 3.5,
+   "hiz": 0.7
+  }
+ ],
+ "caption": "Müşteri ne istiyor? Bölüm 3. 🤔 “Normal vida” hangisi sence?\n\nSana en garip nasıl tarif ettiler? Yoruma yaz, en iyisini videoya koyalım.\n\n➕ Takip et: her hafta yeni hırdavat hâlleri.\n📤 “Normalinden ver” diyen arkadaşına gönder.\n🛒 tuzlahirdavat.com.tr\n✉️ Sipariş: satis5@tuzlacivata.com.tr\n📞 0542 189 02 69\n\n#hırdavat #usta #sanayi #komik #tuzlahırdavat",
+ "kaynak": "Espri özgün. Ürünler (1 Aralık 2026'da stokta): CRC 5-56 Pro pas sökücü, Rayno siyah elektrik izole bant RYN10673.",
+ "id": "musteri-tarifi-3",
+ "taslak": "1 Aralık 2026: Müşteri ne istiyor? Bölüm 3; onay bekliyor"
+}
