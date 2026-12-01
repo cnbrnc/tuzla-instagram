@@ -151,30 +151,6 @@
    "tur": "deneme_reels"
   },
   {
-   "date": "2027-01-05T10:00:00",
-   "id": "2027-01-05-site-tanitim-uzun",
-   "type": "reel",
-   "key": "site-tanitim-uzun",
-   "group": "site",
-   "url": "",
-   "metricool": "https://app.metricool.com/planner/calendar?blogId=7877690&openWithPostUuid=-4359201216394344402",
-   "ek": true,
-   "metricool_id": 441455344,
-   "medya": "posts/ek/site-tanitim-uzun.mp4"
-  },
-  {
-   "date": "2027-01-19T10:00:00",
-   "id": "2027-01-19-a4-tersane-l400",
-   "type": "reel",
-   "key": "a4-tersane-l400",
-   "group": "baglanti",
-   "url": "",
-   "metricool": "https://app.metricool.com/planner/calendar?blogId=7877690&openWithPostUuid=-5005514698825642368",
-   "ek": true,
-   "metricool_id": 441547329,
-   "medya": "posts/ek/a4-tersane-l400.mp4"
-  },
-  {
    "date": "2026-11-30T10:00:00",
    "id": "2026-11-30-volkel-helikoil",
    "type": "reel",
@@ -219,6 +195,40 @@
    "group": "isitma",
    "url": "https://tuzlahirdavat.com.tr/elektrikli-fanli-isitici-crm3kw-small",
    "metricool": "https://app.metricool.com/planner/calendar?blogId=7877690&openWithPostUuid=-4972109523897792242"
+  },
+  {
+   "date": "2026-12-05T10:00:00",
+   "id": "2026-12-05-musteri-ne-istiyor-1",
+   "type": "reel",
+   "key": "musteri-tarifi-1",
+   "group": "mizah",
+   "metricool": "https://app.metricool.com/planner/calendar?blogId=7877690&openWithPostUuid=-4168391434381998133",
+   "ek": true,
+   "tur": "tarif"
+  },
+  {
+   "date": "2027-01-05T10:00:00",
+   "id": "2027-01-05-site-tanitim-uzun",
+   "type": "reel",
+   "key": "site-tanitim-uzun",
+   "group": "site",
+   "url": "",
+   "metricool": "https://app.metricool.com/planner/calendar?blogId=7877690&openWithPostUuid=-4359201216394344402",
+   "ek": true,
+   "metricool_id": 441455344,
+   "medya": "posts/ek/site-tanitim-uzun.mp4"
+  },
+  {
+   "date": "2027-01-19T10:00:00",
+   "id": "2027-01-19-a4-tersane-l400",
+   "type": "reel",
+   "key": "a4-tersane-l400",
+   "group": "baglanti",
+   "url": "",
+   "metricool": "https://app.metricool.com/planner/calendar?blogId=7877690&openWithPostUuid=-5005514698825642368",
+   "ek": true,
+   "metricool_id": 441547329,
+   "medya": "posts/ek/a4-tersane-l400.mp4"
   }
  ],
  "planned_weeks": [
@@ -470,7 +480,8 @@
   "2026-11-29 sabah: 09:15 hatırlatması gönderildi (Metricool'da altı deneme Reels'inde 'Herkesle otomatik paylaş' kutusu; telefon bildirimi + sohbet + Google Takvim). Söz verilen trend biçimi örneği yapıldı: sıralama listesi / not kâğıdı Reels'i (reel_liste, liste.py): 'Hırdavatçıda en çok duyulan 5 cümle' (taslak/tarif/en-cok-duyulan-5; 15,5 sn; yalnız yazı ve efekt, yapay ses yok). 1 numara sona kadar '? ? ?' olarak bekler. Onay bekliyor, planlanmadı. Araştırmada öne çıkan biçimler: POV skeç, küçük yazı, sıralama, liste, not kâğıdı görünümü, numaralı seri, önce/sonra. Kullanıcıdan beklenenler: iki ses kaydı (düz ve Karadeniz), fıkra müziği için dosya ve izin ekran görüntüsü.",
   "2026-11-29 10:25: Sınama deneme Reels'i YAYINLANDI (8.8 mi 10.9 mu; TRIAL_REEL; https://www.instagram.com/reel/DgUP8bFNO9W/). Hesapta deneme Reels'i açık; Aralık'ın beş Çarşamba deneme Reels'i olduğu gibi kalıyor. Bu videoda 'herkesle otomatik paylaş' kapalı göründü (shareTrialAutomatically false): takipçilere kendiliğinden gitmez; kullanıcı Instagram'dan elle paylaşabilir.",
   "2026-11-29 18:55 (Pazar çalışması, 2026-11-30 önceden planlı hafta): 29 Kasım deneme Reels'i yayınlandı (TRIAL_REEL, PUBLISHED). Geçen haftanın 7 gönderisi ve 2 hikayesi yayınlandı. Stok denetimi: 5 gönderinin hepsi TAMAM, yedek kullanılmadı.",
-  "2026-12-01: Kullanıcı: \"Karadeniz'i bırak; normal Türkçe ile, normal seslendirmeli güzel bir video yap.\" Ses kaydı göndermedi. Karadeniz sürümü ve fıkra müziği RAFA KALKTI. Yeni ses motoru bulundu ve kuruldu: Supertonic 3 (Türkçe dahil 31 dil, 10 ses; kod MIT, model OpenRAIL-M; GitHub'dan iner). Robotun kulağı kuruldu: dinle.py (Whisper small) üretilen sesi yazıya döker; eski Piper sesi 'Mandren'i 'Man ben' okutuyordu, yeni ses cümleleri birebir okutuyor. tarif.py her cümleyi en çok 8 kez üretip yazıya dökülünce metinle tutanı seçiyor. 'Müşteri ne istiyor?' yeni seslerle yeniden kuruldu (müşteriler st8, st0 kadın, st9; hırdavatçı st6; cevaplar tam cümle: 'Buna mandren denir abi', 'Ona pul derler abi', 'Anladım abi'; 21 sn; müzik yok). Bitmiş videonun sesi yazıya dökülünce senaryoyla birebir çıktı. Kullanıcıya gönderildi; doğallığı o dinleyecek. Onay bekliyor, planlanmadı."
+  "2026-12-01: Kullanıcı: \"Karadeniz'i bırak; normal Türkçe ile, normal seslendirmeli güzel bir video yap.\" Ses kaydı göndermedi. Karadeniz sürümü ve fıkra müziği RAFA KALKTI. Yeni ses motoru bulundu ve kuruldu: Supertonic 3 (Türkçe dahil 31 dil, 10 ses; kod MIT, model OpenRAIL-M; GitHub'dan iner). Robotun kulağı kuruldu: dinle.py (Whisper small) üretilen sesi yazıya döker; eski Piper sesi 'Mandren'i 'Man ben' okutuyordu, yeni ses cümleleri birebir okutuyor. tarif.py her cümleyi en çok 8 kez üretip yazıya dökülünce metinle tutanı seçiyor. 'Müşteri ne istiyor?' yeni seslerle yeniden kuruldu (müşteriler st8, st0 kadın, st9; hırdavatçı st6; cevaplar tam cümle: 'Buna mandren denir abi', 'Ona pul derler abi', 'Anladım abi'; 21 sn; müzik yok). Bitmiş videonun sesi yazıya dökülünce senaryoyla birebir çıktı. Kullanıcıya gönderildi; doğallığı o dinleyecek. Onay bekliyor, planlanmadı.",
+  "2026-12-01 akşam: Kullanıcı yeni seslendirmeli videoyu onayladı: \"Tamam, bunu kullan ileriki planda. Buna benzer birkaç video daha yap, mümkünse daha iyi Türkçe ile.\" (1) 'Müşteri ne istiyor?' 1. bölüm 5 Aralık Cumartesi 10:00'a normal Reels olarak planlandı (Metricool id 449879308, uuid -4168391434381998133; weeks/2026-11-30.json içinde ek). ARALIK ARTIK 20 GÖNDERİ: sınırda, başka ekleme yok. (2) Üç yeni bölüm yapıldı ve gönderildi (taslak/tarif/musteri-tarifi-2, -3, -4; her biri yaklaşık 23 sn): Bölüm 2 dübel, şerit metre, 'geçen aldığımdan ver'; Bölüm 3 pas sökücü (CRC 5-56), elektrik bandı, 'normalinden ver'; Bölüm 4 kontrol kalemi, kesme taşı, 'görünce tanırım / depo senin'. Hırdavatçının cevabı seri kalıbı: 'Ona … diyoruz abi/abla.' Hepsinin sesi yazıya dökülerek denetlendi. ONAY BEKLİYOR; Aralık'ta boş yer yok, yerleri kullanıcıya soruldu."
  ],
  "ses_sirasi": 8,
  "kullanilan_yedekler": [],

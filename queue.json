@@ -598,5 +598,25 @@
    "medya": "posts/ek/fragman-egesan-inox",
    "onay": "2026-11-23"
   }
+ ],
+ "ek_tarif": [
+  {
+   "key": "musteri-tarifi-2",
+   "taslak": "taslak/tarif/musteri-tarifi-2.json",
+   "senaryo": "taslak/tarif/musteri-tarifi-2.senaryo.json",
+   "not": "Müşteri ne istiyor? Bölüm 2. 1 Aralık 2026'da kullanıcıya gönderildi; onayı ve yeri bekliyor. Yayından önce ürünlerin stokta olduğuna bak."
+  },
+  {
+   "key": "musteri-tarifi-3",
+   "taslak": "taslak/tarif/musteri-tarifi-3.json",
+   "senaryo": "taslak/tarif/musteri-tarifi-3.senaryo.json",
+   "not": "Müşteri ne istiyor? Bölüm 3. 1 Aralık 2026'da kullanıcıya gönderildi; onayı ve yeri bekliyor. Yayından önce ürünlerin stokta olduğuna bak."
+  },
+  {
+   "key": "musteri-tarifi-4",
+   "taslak": "taslak/tarif/musteri-tarifi-4.json",
+   "senaryo": "taslak/tarif/musteri-tarifi-4.senaryo.json",
+   "not": "Müşteri ne istiyor? Bölüm 4. 1 Aralık 2026'da kullanıcıya gönderildi; onayı ve yeri bekliyor. Yayından önce ürünlerin stokta olduğuna bak."
+  }
  ]
 }

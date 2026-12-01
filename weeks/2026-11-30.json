@@ -595,7 +595,15 @@
    "ek": true,
    "hazir": true,
    "tur": "tarif",
-   "onay": "2026-12-01"
+   "onay": "2026-12-01",
+   "metricool": {
+    "uuid": "-4168391434381998133",
+    "ilk_id": 449879308,
+    "son_id": 449879308,
+    "planlandi": "2026-12-01",
+    "tur": "REEL",
+    "url": "https://app.metricool.com/planner/calendar?blogId=7877690&openWithPostUuid=-4168391434381998133"
+   }
   }
  ]
 }

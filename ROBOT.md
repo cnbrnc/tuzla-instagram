@@ -567,6 +567,8 @@ Kullanıcı 23 Kasım 2026'da Aralık'ın 10 ürün Reels'inin yeni türlere çe
 - **1 Aralık Salı 10:00, ek gönderi:** Paslanmaz DIN 933 A2 cıvata fragmanı (`weeks/2026-11-30.json` içinde `"ek": true`). Bu yüzden 30 Kasım haftasında 5 gönderi var ve Aralık'ın toplamı 19. Stok denetimi ve yedekle değiştirme kuralı bu gönderi için de geçerli.
 - **24 Kasım Salı 10:00:** Oyun temalı "Usta Modu" site tanıtımı. **28 Kasım Cumartesi 10:00:** Rayno 200A kaynak makinesi, fragman sürümü. İkisi de `weeks/2026-11-23.json` içinde `"ek": true`; Kasım'ın toplamı 19.
 - **Aralık'ta başka gönderi ekleme.** İki ay da sınırda.
+- **5 Aralık Cumartesi 10:00, ek gönderi (1 Aralık'ta onaylandı):** "Müşteri ne istiyor?" 1. bölüm, seslendirmeli (`weeks/2026-11-30.json` içinde `"ek": true, "hazir": true`). Aralık böylece 20 gönderi: sınırın tam üstünde, tek bir gönderi daha eklenemez.
+- **Sırada bekleyen bölümler:** `queue.json` → `ek_tarif` (2., 3., 4. bölüm; videoları üretildi, kullanıcının onayı ve yer kararı bekleniyor). Seri kalıbı: hırdavatçı "Ona … diyoruz abi/abla" diye cevaplar; her bölümün son esprisi ürünsüzdür. Etiket "BÖLÜM n".
 
 ### 28 Kasım 2026: Deneme Reels'leri (kullanıcı: "Yayılamıyoruz; yapabileceğin her şeyi yap, önümüzdeki ay yokum")
 
