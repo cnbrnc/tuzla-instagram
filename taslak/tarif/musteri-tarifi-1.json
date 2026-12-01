@@ -1,6 +1,6 @@
 {
  "hafta": "taslak",
- "taslak": "28 Kasım 2026: seslendirmeli, esprili deneme videosu (Müşteri ne istiyor?); onay bekliyor",
+ "taslak": "1 Aralık 2026: düz Türkçe, yeni seslendirme (Supertonic); onay bekliyor",
  "posts": [
   {
    "id": "musteri-tarifi-1",
@@ -17,19 +17,20 @@
    ],
    "gaglar": [
     {
-     "musteri": "Abi, şu matkabın ucundaki dönen zımbırtıdan var mı?",
+     "musteri": "Abi, şu matkabın ucundaki dönen zımbırtıdan var mı ya?",
      "cevap": "MANDREN",
-     "cevap_ses": "Mandren.",
+     "cevap_ses": "Buna mandren denir abi.",
      "alt": "Matkap ucunu tutan parça",
      "urun": {
       "product_dir": "work/gfb/e35"
      },
-     "bekle": 0.6,
-     "kal": 0.5,
+     "bekle": 0.5,
+     "kal": 0.35,
+     "ses": "st8",
      "c0": 0.15,
-     "c1": 2.751,
-     "r": 3.351,
-     "son": 4.551,
+     "c1": 3.412,
+     "r": 3.912,
+     "son": 5.938,
      "kelimeler": [
       {
        "k": "Abi,",
@@ -37,160 +38,166 @@
       },
       {
        "k": "şu",
-       "t": 0.494
+       "t": 0.535
       },
       {
        "k": "matkabın",
-       "t": 0.788
+       "t": 0.869
       },
       {
        "k": "ucundaki",
-       "t": 1.081
+       "t": 1.204
       },
       {
        "k": "dönen",
-       "t": 1.375
+       "t": 1.539
       },
       {
        "k": "zımbırtıdan",
-       "t": 1.669
+       "t": 1.874
       },
       {
        "k": "var",
-       "t": 1.963
+       "t": 2.208
       },
       {
-       "k": "mı?",
-       "t": 2.257
+       "k": "mı",
+       "t": 2.543
+      },
+      {
+       "k": "ya?",
+       "t": 2.878
       }
      ]
     },
     {
-     "musteri": "Usta, vidanın altına konan yuvarlak teneke lazım.",
+     "musteri": "Usta, vidanın altına konan yuvarlak tenekeden lazım.",
      "cevap": "PUL",
-     "cevap_ses": "Pul, abi.",
+     "cevap_ses": "Ona pul derler abi.",
      "alt": "DIN 125 düz pul",
      "urun": {
       "product_dir": "work/a4/m10-inox-pul-din125-a4-316"
      },
-     "bekle": 0.6,
-     "kal": 0.5,
-     "c0": 4.671,
-     "c1": 7.48,
-     "r": 8.08,
-     "son": 9.269,
+     "bekle": 0.5,
+     "kal": 0.35,
+     "ses": "st0",
+     "c0": 6.058,
+     "c1": 9.436,
+     "r": 9.936,
+     "son": 11.885,
      "kelimeler": [
       {
        "k": "Usta,",
-       "t": 4.721
+       "t": 6.108
       },
       {
        "k": "vidanın",
-       "t": 5.086
+       "t": 6.554
       },
       {
        "k": "altına",
-       "t": 5.452
+       "t": 7.001
       },
       {
        "k": "konan",
-       "t": 5.818
+       "t": 7.448
       },
       {
        "k": "yuvarlak",
-       "t": 6.183
+       "t": 7.895
       },
       {
-       "k": "teneke",
-       "t": 6.549
+       "k": "tenekeden",
+       "t": 8.342
       },
       {
        "k": "lazım.",
-       "t": 6.915
+       "t": 8.789
       }
      ]
     },
     {
-     "musteri": "Abi, şeyin şeyi var mı? Hani şey yapınca şey oluyor ya.",
+     "musteri": "Abi şeyin şeyi var mı? Hani şey yapınca şey oluyor ya.",
      "cevap": "ANLADIM ABİ.",
      "cevap_ses": "Anladım abi.",
      "damga": "BULDUK",
      "urun": null,
-     "bekle": 0.9,
-     "kal": 1.0,
-     "c0": 9.389,
-     "c1": 12.326,
-     "r": 13.226,
-     "son": 15.217,
+     "bekle": 0.75,
+     "kal": 0.6,
+     "ses": "st9",
+     "c0": 12.005,
+     "c1": 15.581,
+     "r": 16.331,
+     "son": 18.168,
      "kelimeler": [
       {
-       "k": "Abi,",
-       "t": 9.439
+       "k": "Abi",
+       "t": 12.055
       },
       {
        "k": "şeyin",
-       "t": 9.683
+       "t": 12.357
       },
       {
        "k": "şeyi",
-       "t": 9.928
+       "t": 12.659
       },
       {
        "k": "var",
-       "t": 10.172
+       "t": 12.962
       },
       {
        "k": "mı?",
-       "t": 10.416
+       "t": 13.264
       },
       {
        "k": "Hani",
-       "t": 10.66
+       "t": 13.567
       },
       {
        "k": "şey",
-       "t": 10.905
+       "t": 13.869
       },
       {
        "k": "yapınca",
-       "t": 11.149
+       "t": 14.172
       },
       {
        "k": "şey",
-       "t": 11.393
+       "t": 14.474
       },
       {
        "k": "oluyor",
-       "t": 11.638
+       "t": 14.777
       },
       {
        "k": "ya.",
-       "t": 11.882
+       "t": 15.079
       }
      ]
     }
    ],
-   "uzat": 9.27,
-   "kart": 16.02,
+   "uzat": 12.24,
+   "kart": 18.99,
    "bg_gecis": 999,
    "sahneler": [
     {
      "file": "work/dukkan/d-3601.mp4",
      "start": 0.3,
      "hiz": 0.7,
-     "sure": 4.671
+     "sure": 6.058
     },
     {
      "file": "work/dukkan/d-3602.mp4",
      "start": 0.2,
      "hiz": 0.7,
-     "sure": 4.718
+     "sure": 5.947
     },
     {
      "file": "work/dukkan/d-3596.mp4",
      "start": 0.2,
      "hiz": 0.5,
-     "sure": 5.948
+     "sure": 6.283
     },
     {
      "file": "work/dukkan/d-3602.mp4",
@@ -199,12 +206,12 @@
     }
    ],
    "ses_dosya": "work/ses/tts/musteri-tarifi-1/karisim.wav",
-   "seslendirme": true,
+   "seslendirme": "yapay",
    "kapanis_k": "SEN TARİF ET",
    "search_code": "BİZ BULURUZ",
    "kapak_ms": 1500,
    "caption": "Müşteri ne istiyor? 🤔 Sen kaçını bildin?\n\nSana en garip nasıl tarif ettiler? Yoruma yaz, en iyisini videoya koyalım.\n\n➕ Takip et: her hafta yeni hırdavat hâlleri.\n📤 Hırdavatçı arkadaşına gönder.\n🛒 tuzlahirdavat.com.tr\n✉️ Sipariş: satis5@tuzlacivata.com.tr\n📞 0542 189 02 69\n\n#hırdavat #usta #sanayi #komik #tuzlahırdavat",
-   "kaynak": "Espri: müşterilerin ürünleri tarif etme biçimi (hırdavatçı esprisi). Ürünler: GFB 2725 mandren, DIN 125 pul (fotoğraflar sitenin kendi ürün sayfalarından). Sesler yapay: Piper 'fahrettin' (müşteri) ve 'fettah' (hırdavatçı), ikisi de CC0 veriyle eğitilmiş.",
+   "kaynak": "Espri: müşterilerin ürünleri tarif etme biçimi. Ürünler: GFB 2725 mandren, DIN 125 pul (fotoğraflar sitenin kendi ürün sayfalarından). Sesler yapay: Supertonic 3 (kod MIT, model OpenRAIL-M); müşteriler st8, st0, st9; hırdavatçı st6. Her cümle yazıya dökülerek denetlendi.",
    "kaynak_video": "Zemin: kullanıcının kendi dükkân ve depo çekimleri (3601, 3602, 3596)."
   }
  ]

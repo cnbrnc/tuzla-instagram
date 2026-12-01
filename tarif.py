@@ -7,7 +7,8 @@
 Senaryo: {"id", "caption", "baslik", "kapanis", "kapanis_ses", "hiz" (müşteri sesinin hızı, örn. 1.1), "sahneler": [zemin videoları],
           "gaglar": [{"musteri": "müşterinin tarifi", "cevap": "CEVAP", "cevap_ses": "Cevap.", "alt": "küçük açıklama",
                       "urun": {"product_dir": ...} | null, "bekle": 0.65}]}
-Yaptığı iş: her cümleyi seslendirir (müşteri: fahrettin, hırdavatçı: fettah), zaman çizelgesini seslerin süresinden
+Yaptığı iş: her cümleyi seslendirir (Supertonic: müşteri "musteri_ses" ya da espri başına "ses", hırdavatçı "hirdavatci_ses";
+her cümle dinle.py ile yazıya dökülüp denetlenir: FARKLI çıkanı yeniden yaz), zaman çizelgesini seslerin süresinden
 çıkarır, sesleri ve efektleri (balon sesi, tik, zil) tek dosyada karıştırır, reel.py için hafta dosyasını yazar.
 Kurgu: müşteri tarif eder → izleyen tahmin eder (kısa bekleme) → cevap ve ürün gelir. Son espride ürün yoktur.
 
@@ -85,7 +86,40 @@ def main():
         if sira:
             p = sira.pop(0)
             return p, len(p) / float(SR)
-        s = seslendir(ses, metin, dosya, hiz)
+        # Yapay ses her üretimde biraz farklı okur. En çok 8 kez üret, her birini yazıya dök (robotun kulağı bu),
+        # metinle birebir tutanı al; tutan çıkmazsa en yakın olanı al ve FARKLI diye yaz (o cümleyi yeniden yazmak gerekir).
+        import shutil
+        try:
+            import dinle
+        except Exception as e:
+            dinle = None
+            print("  (dinleme denetimi yapılamadı: %s)" % e)
+
+        def uzaklik(a, b):
+            onceki = list(range(len(b) + 1))
+            for i, x in enumerate(a, 1):
+                simdi = [i]
+                for j, y in enumerate(b, 1):
+                    simdi.append(min(onceki[j] + 1, simdi[j - 1] + 1, onceki[j - 1] + (x != y)))
+                onceki = simdi
+            return onceki[-1]
+
+        en_iyi = None
+        for deneme in range(8 if dinle else 1):
+            gecici = dosya + ".deneme.wav"
+            s = seslendir(ses, metin, gecici, hiz)
+            duyulan = dinle.dinle(gecici) if dinle else ""
+            u = uzaklik(dinle.sade(duyulan), dinle.sade(metin)) if dinle else 0
+            if en_iyi is None or u < en_iyi[0]:
+                en_iyi = (u, s, duyulan)
+                shutil.copy(gecici, dosya)
+            if u == 0:
+                break
+        if os.path.exists(dosya + ".deneme.wav"):
+            os.remove(dosya + ".deneme.wav")
+        u, s, duyulan = en_iyi
+        if dinle:
+            print("  %s [%s, %d. denemede] %s  →  %s" % ("TAMAM " if u == 0 else "FARKLI", ses, deneme + 1, metin, duyulan))
         return ([] if sessiz else oku(dosya)), s
 
     pid = sen["id"]
@@ -105,7 +139,7 @@ def main():
 
     for i, g in enumerate(sen["gaglar"]):
         m = os.path.join(d, "m%d.wav" % i)
-        mses, ms = konus("fahrettin", g["musteri"], m, g.get("hiz", sen.get("hiz", 1.0)))
+        mses, ms = konus(g.get("ses") or sen.get("musteri_ses", "st8"), g["musteri"], m, g.get("hiz", sen.get("hiz", 1.0)))
         c0, c1 = t, t + ms
         olay += [(c0 - 0.05, pop, 1.0), (c0, mses, 1.0)]
         bekle = float(g.get("bekle", 0.65))
@@ -113,14 +147,14 @@ def main():
             olay.append((c1 + 0.08 + k * 0.3, tik, 1.0))
         r = c1 + bekle
         c = os.path.join(d, "c%d.wav" % i)
-        cses, cs = konus("fettah", g.get("cevap_ses") or g["cevap"], c)
+        cses, cs = konus(sen.get("hirdavatci_ses", "st9"), g.get("cevap_ses") or g["cevap"], c, sen.get("hiz", 1.0))
         olay += [(r - 0.02, zil, 0.8), (r + 0.05, cses, 1.0)]
         son = r + 0.05 + cs
         ek = {}
         if g.get("sonsoz"):
             s = os.path.join(d, "s%d.wav" % i)
             s0 = son + 0.3
-            sses, ss = konus("fahrettin", g["sonsoz"], s, g.get("hiz", sen.get("hiz", 1.0)))
+            sses, ss = konus(g.get("ses") or sen.get("musteri_ses", "st8"), g["sonsoz"], s, g.get("hiz", sen.get("hiz", 1.0)))
             olay += [(s0 - 0.05, pop, 1.0), (s0, sses, 1.0)]
             son = s0 + ss
             sk = g["sonsoz"].split()
@@ -137,7 +171,7 @@ def main():
         t = son + 0.12
     # kapanış: standart kapanış kartı t anında gelir; hırdavatçı son sözü söyler
     k = os.path.join(d, "kapanis.wav")
-    kses, ks = konus("fettah", sen["kapanis_ses"], k)
+    kses, ks = konus(sen.get("hirdavatci_ses", "st9"), sen["kapanis_ses"], k, sen.get("hiz", 1.0))
     olay.append((t + 0.35, kses, 1.0))
     toplam = t + 0.35 + ks + 0.7
     if sen.get("fikra_kapanis") and fikra:
