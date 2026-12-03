@@ -9,6 +9,10 @@ kaydedilecek küçük tablo → "Kaydet". Her adım seslendirilir; yazı ve ses 
 Senaryo: {"id", "soru": {"yazi": [satırlar], "ses"}, "secenek": {"a", "b", "ses"}, "hukum": {"yazi", "ses"},
           "aciklama": [{"a", "b", "ses", "beklenen"}], "tablo": [{"a", "b", "ses", "beklenen"}], "birim",
           "kapanis": {"yazi", "ses"}, "ses_adi" (st0…st9), "hiz", "search_code", "sahneler", "caption"}
+Hazır seslendirme (ör. ElevenLabs'ten tek parça kayıt): senaryoya "hazir_ses": {"dosya": "work/ses/...mp3", "bolumler": [[t0, t1], ...]} ekle.
+"bolumler" adımların kayıttaki başlangıç ve bitiş saniyeleridir; sıra: soru, seçenek, hüküm, açıklamalar, tablo satırları, kapanış.
+Kayıt kesilmez, olduğu gibi çalar (doğal tonlama bozulmasın); yazılar bu zamanlara oturur. Sessizlikleri görmek için:
+  ffmpeg -i kayit.mp3 -af silencedetect=noise=-38dB:d=0.12 -f null -
 "beklenen": sesin yazıya dökülmüş hâli (sayılar rakamla çıkar: "M6'ya 10" gibi); verilmezse "ses" metniyle karşılaştırılır.
 """
 import json
@@ -33,8 +37,23 @@ def main():
     olay = []
     sayac = [0]
 
+    hazir = sen.get("hazir_ses")
+    if hazir:
+        import subprocess
+        wav = os.path.join(d, "hazir.wav")
+        subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", os.path.join(ROOT, hazir["dosya"]), "-ac", "1", "-ar", str(SR), wav], check=True)
+        olay.append((0.12, oku(wav), 1.0))
+        bolumler = [(a + 0.12, b + 0.12) for a, b in hazir["bolumler"]]
+
     def konus(adim, t, efekt=None):
         """Adımı seslendirir, t anına koyar; adıma t0 ve t1 yazar; bitiş zamanını döndürür."""
+        if hazir:                          # hazır kayıt: zaman kayıttan gelir, efekt kısık çalar
+            t0, t1 = bolumler[sayac[0]]
+            sayac[0] += 1
+            if efekt:
+                olay.append((t0 - 0.04, efekt, 0.45))
+            adim["t0"], adim["t1"] = round(t0, 3), round(t1, 3)
+            return t1
         sayac[0] += 1
         dosya = os.path.join(d, "%02d.wav" % sayac[0])
         sure, duyulan, tam = seslendir_denetimli(ses_adi, adim["ses"], dosya, hiz, beklenen=adim.get("beklenen"))
@@ -73,7 +92,7 @@ def main():
             "soru": sen["soru"], "secenek": sen["secenek"], "hukum": sen["hukum"], "aciklama": sen.get("aciklama", []),
             "tablo": sen.get("tablo", []), "birim": sen.get("birim", ""), "kapanis": sen["kapanis"],
             "uzat": uzat, "kart": round(kart, 3), "bg_gecis": 999, "sahneler": sen["sahneler"],
-            "ses_dosya": os.path.relpath(ses, ROOT), "seslendirme": "yapay",
+            "ses_dosya": os.path.relpath(ses, ROOT), "seslendirme": sen.get("seslendirme", "yapay"),
             "search_code": sen["search_code"], "kapanis_k": sen.get("kapanis_k", "SİTEDE ARAT"),
             "kapak_ms": int(sen.get("kapak_ms", 1500)), "caption": sen["caption"], "kaynak": sen.get("kaynak", ""),
             "kaynak_video": sen.get("kaynak_video", "")}

@@ -1,0 +1,77 @@
+{
+ "id": "ders-kilavuz-matkabi",
+ "taslak": "3 Aralık 2026: sesli kısa ders 2 (M8 kılavuza kaç matkap?); onay bekliyor",
+ "tag": "USTA BİLGİSİ",
+ "ses_adi": "st6",
+ "hiz": 1.2,
+ "birim": "mm",
+ "soru": {
+  "yazi": [
+   "M8 KILAVUZA",
+   "KAÇ MATKAP?"
+  ],
+  "ses": "Sekizlik kılavuz çekeceksin. Kaç matkapla delersin?"
+ },
+ "secenek": {
+  "a": "8",
+  "b": "6,8",
+  "ses": "Sekiz mi, altı sekiz mi?",
+  "beklenen": "8 mi 6 8 mi?"
+ },
+ "hukum": {
+  "yazi": "6,8 mm",
+  "ses": "Doğrusu altı sekiz.",
+  "beklenen": "Doğrusu 6 8."
+ },
+ "aciklama": [
+  {
+   "a": "KURAL",
+   "b": "ÇAP − ADIM",
+   "birim": "",
+   "ses": "Kural basit: çaptan diş adımını çıkar."
+  }
+ ],
+ "tablo": [
+  {
+   "a": "M6",
+   "b": "5,0",
+   "ses": "Altılık kılavuza beş matkap.",
+   "beklenen": "6'lık kılavuza 5 matkap."
+  },
+  {
+   "a": "M10",
+   "b": "8,5",
+   "ses": "Onluk kılavuza sekiz buçuk matkap.",
+   "beklenen": "10'luk kılavuza 8 buçuk matkap."
+  },
+  {
+   "a": "M12",
+   "b": "10,2",
+   "ses": "On ikilik kılavuza on virgül iki matkap.",
+   "beklenen": "12'lik kılavuza 10,2 matkap."
+  }
+ ],
+ "kapanis": {
+  "yazi": "Kaydet, lazım olur",
+  "ses": "Kaydet, lazım olur."
+ },
+ "search_code": "kılavuz",
+ "sahneler": [
+  {
+   "file": "work/stok/pexels-8926451.mp4",
+   "url": "https://www.pexels.com/video/8926451/",
+   "start": 1.0,
+   "x": 0.5,
+   "sure": 7.0
+  },
+  {
+   "file": "work/stok/pexels-4941356.mp4",
+   "url": "https://www.pexels.com/video/4941356/",
+   "start": 1.0,
+   "x": 0.5
+  }
+ ],
+ "kaynak": "Kılavuz ön delik çapları (normal diş): M6×1 → 5,0; M8×1,25 → 6,8; M10×1,5 → 8,5; M12×1,75 → 10,2 mm. Kural: anma çapı eksi diş adımı. 3 Aralık 2026'da yayınlanan 'Kılavuzdan önce hangi matkap?' kaydırmalısındaki doğrulanmış değerler (weeks/2026-11-30.json). Ses yapay (Supertonic st6), yazıya dökülerek denetlendi.",
+ "kaynak_video": "Pexels 8926451 (metale giren matkap), Pexels 4941356 (eldivenli elle delme).",
+ "caption": "M8 kılavuz çekmeden önce kaç mm matkapla delinir? 8 değil, 6,8 mm. 🔩\n\nKural: anma çapı eksi diş adımı. M6 için 5,0 · M8 için 6,8 · M10 için 8,5 · M12 için 10,2 mm (normal diş).\n\n💾 Kaydet, tezgâhta lazım olur.\n📤 Ustana gönder.\n➕ Takip et: her hafta yeni usta bilgisi.\n🔎 Sitede “kılavuz” arat\n🛒 tuzlahirdavat.com.tr\n✉️ Sipariş: satis5@tuzlacivata.com.tr\n📞 0542 189 02 69\n\n#kılavuz #matkapucu #diş #torna #tuzlahırdavat"
+}

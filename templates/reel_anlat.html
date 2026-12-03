@@ -1,0 +1,101 @@
+{% extends "reel_taban.html" %}
+{# Kaydırmalı gönderinin sesli anlatımlı videosu (anlat.py hazırlar). Zemin gerçek görüntü.
+   Sıra: kapak (kanca) → her sayfa kendi anlatımıyla → "Kaydet / Ustana gönder" → kapanış ekranı.
+   Zamanlar seslerin süresinden gelir (s0, s1); elle değiştirme. Sayfa türleri: madde, tablo. #}
+{% block style %}
+@keyframes gor{from{opacity:0}to{opacity:1}}
+@keyframes yok{to{opacity:0}}
+@keyframes gir{0%{opacity:0;transform:translateY(40px) scale(.95)}60%{opacity:1;transform:translateY(-5px) scale(1.01)}100%{opacity:1;transform:none}}
+@keyframes sagdan{from{opacity:0;transform:translateX(70px)}to{opacity:1;transform:none}}
+@keyframes pat{0%{opacity:0;transform:scale(.5) rotate(-6deg)}70%{opacity:1;transform:scale(1.08) rotate(1deg)}100%{opacity:1;transform:none}}
+@keyframes dol{from{width:0}to{width:100%}}
+@keyframes nabiz2{0%,100%{transform:scale(1)}50%{transform:scale(1.05)}}
+.sin .kamera{animation:none}
+.sin .perde{background:linear-gradient(180deg,rgba(3,6,13,.9) 0%,rgba(3,6,13,.6) 26%,rgba(3,6,13,.5) 66%,rgba(3,6,13,.88) 100%)}
+.koyu{position:absolute;inset:0;background:rgba(4,9,20,.36);opacity:0;animation:gor .35s ease-out {{ kapak.s1 - 0.1 }}s forwards}
+.kap{position:absolute;left:60px;right:120px;top:290px;animation:yok .2s ease-in {{ kapak.s1 - 0.2 }}s forwards}
+.kap .kk{display:block;font-weight:700;font-size:30px;letter-spacing:.14em;color:var(--accent)}
+.kap h1{margin:16px 0 0;font-size:176px;line-height:.9;color:#fff;text-shadow:0 6px 40px rgba(0,0,0,.85)}
+.kap h1 span{display:block;white-space:nowrap;overflow:hidden;animation:gir .32s cubic-bezier(.2,.8,.2,1) both}
+.kap h1 span:nth-child(2){color:var(--accent);animation-delay:.22s}
+.kap p{margin:30px 0 0;font-weight:500;font-size:54px;line-height:1.22;color:#EEF3FB;text-shadow:0 2px 16px rgba(0,0,0,.85);animation:gir .3s ease-out .55s both}
+.kap .ciz{margin-top:44px;border-radius:34px;background:rgba(8,14,28,.8);border:2px solid rgba(255,255,255,.16);padding:30px 14px;animation:gir .35s ease-out .8s both}
+.kap .ciz svg{width:100%;height:auto}
+.bant{position:absolute;left:60px;right:120px;top:262px;opacity:0;animation:gor .25s ease-out {{ kapak.s1 }}s forwards,yok .2s ease-in {{ kart - 0.1 }}s forwards}
+.bant b{display:block;font-size:62px;line-height:1;color:var(--accent);white-space:nowrap;overflow:hidden;text-shadow:0 4px 24px rgba(0,0,0,.8)}
+.ilerle{display:flex;gap:10px;margin-top:18px}
+.ilerle i{flex:1;height:8px;border-radius:4px;background:rgba(255,255,255,.24);overflow:hidden;display:block}
+.ilerle u{display:block;height:100%;width:0;background:var(--accent)}
+.pg{position:absolute;left:60px;right:120px;top:410px;display:flex;flex-direction:column;gap:22px;opacity:0}
+.cip{align-self:flex-start;background:var(--accent);color:#14171C;border-radius:26px;padding:4px 32px 10px;font-size:132px;line-height:1;white-space:nowrap;box-shadow:0 20px 60px rgba(0,0,0,.5)}
+.pg h2{margin:0;font-size:116px;line-height:.94;color:#fff;text-shadow:0 5px 30px rgba(0,0,0,.85)}
+.gor{height:380px;border-radius:34px;background:#fff;position:relative;overflow:hidden;box-shadow:0 26px 70px rgba(0,0,0,.5)}
+.gor img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;padding:18px 34px;box-sizing:border-box}
+.buyuk{height:230px;border-radius:34px;background:#fff;display:flex;align-items:center;justify-content:center;padding:0 30px;overflow:hidden;box-shadow:0 26px 70px rgba(0,0,0,.5)}
+.buyuk span{font-size:150px;line-height:1;color:#12305E;white-space:nowrap;overflow:hidden;max-width:100%}
+.ciz2{border-radius:34px;background:rgba(8,14,28,.78);border:2px solid rgba(255,255,255,.16);padding:26px 20px}
+.ciz2 svg{width:100%;height:auto}
+.met{margin:0;font-weight:500;font-size:54px;line-height:1.25;color:#F2F6FC;text-shadow:0 2px 16px rgba(0,0,0,.9)}
+.not{border-radius:24px;padding:20px 28px 24px;background:rgba(42,33,6,.9);border-left:10px solid var(--accent);display:flex;flex-direction:column;gap:6px;box-shadow:0 20px 50px rgba(0,0,0,.4)}
+.not .l{font-weight:700;font-size:26px;letter-spacing:.14em;color:var(--accent)}
+.not .t{font-weight:500;font-size:44px;line-height:1.28;color:#fff}
+.row{height:132px;display:flex;align-items:center;gap:22px;border-radius:28px;padding:0 30px 0 20px;background:rgba(8,14,28,.84);border:2px solid rgba(255,255,255,.2);opacity:0;box-shadow:0 22px 60px rgba(0,0,0,.45)}
+.row.v{border-color:var(--accent);background:rgba(40,32,6,.88)}
+.row .a{flex:none;min-width:190px;height:94px;padding:0 22px;box-sizing:border-box;border-radius:20px;background:var(--accent);color:#14171C;display:flex;align-items:center;justify-content:center;font-size:70px;line-height:1;white-space:nowrap}
+.row .nok{flex:1;border-bottom:4px dotted rgba(255,255,255,.32);transform:translateY(10px)}
+.row .ek{flex:none;font-weight:700;font-size:28px;line-height:1.15;color:var(--accent);text-align:right;white-space:pre-line}
+.row .b{flex:none;font-size:102px;line-height:1;color:#fff;white-space:nowrap}
+.row .b small{font-family:'DM Sans',Arial,sans-serif;font-weight:700;font-size:34px;color:var(--mist);margin-left:10px}
+{% for p in sayfalar %}{% set d = p.s1 - p.s0 %}
+.pg{{ loop.index }}{animation:gor .01s linear {{ p.s0 }}s forwards,yok .16s ease-in {{ p.s1 - 0.16 }}s forwards}
+.pg{{ loop.index }} .cip{animation:pat .3s cubic-bezier(.2,.9,.3,1) {{ p.s0 }}s both}
+.pg{{ loop.index }} h2{animation:gir .3s cubic-bezier(.2,.8,.2,1) {{ p.s0 + 0.14 }}s both}
+.pg{{ loop.index }} .gor,.pg{{ loop.index }} .buyuk,.pg{{ loop.index }} .ciz2{animation:gir .32s cubic-bezier(.2,.8,.2,1) {{ p.s0 + 0.3 }}s both}
+.pg{{ loop.index }} .met{animation:gir .3s ease-out {{ p.s0 + 0.5 }}s both}
+.pg{{ loop.index }} .not{animation:sagdan .3s cubic-bezier(.2,.8,.2,1) {{ p.s0 + d * 0.55 }}s both}
+.il{{ loop.index }}{animation:dol {{ d }}s linear {{ p.s0 }}s forwards}
+{% endfor %}
+.kay{position:absolute;left:60px;right:120px;top:560px;opacity:0;animation:gor .01s linear {{ kapanis.s0 }}s forwards,yok .2s ease-in {{ kart - 0.1 }}s forwards}
+.kay h3{margin:0;font-size:168px;line-height:.9;color:#fff;text-shadow:0 6px 40px rgba(0,0,0,.85)}
+.kay h3 span{display:block;animation:gir .3s cubic-bezier(.2,.8,.2,1) {{ kapanis.s0 }}s both}
+.kay h3 span:nth-child(2){color:var(--accent);animation-delay:{{ kapanis.s0 + 0.18 }}s}
+.kutular{display:flex;gap:24px;margin-top:50px}
+.kutu{flex:1;border-radius:34px;padding:30px 30px 34px;background:rgba(8,14,28,.84);border:3px solid var(--accent);display:flex;flex-direction:column;gap:12px;box-shadow:0 26px 70px rgba(0,0,0,.5);animation:gir .32s cubic-bezier(.2,.8,.2,1) {{ kapanis.s0 + 0.4 }}s both,nabiz2 .6s ease-in-out {{ kapanis.s0 + 0.9 }}s 2}
+.kutu:nth-child(2){animation-delay:{{ kapanis.s0 + 0.58 }}s,{{ kapanis.s0 + 1.1 }}s}
+.kutu svg{width:76px;height:76px}
+.kutu b{font-family:'DM Sans',Arial,sans-serif;font-weight:700;font-size:47px;color:#fff;line-height:1.05;white-space:nowrap}
+.kutu em{font-style:normal;font-weight:500;font-size:30px;color:var(--mist)}
+{% endblock %}
+{% block sahne %}
+<div class="koyu"></div>
+<div class="kap">
+<span class="kk">{{ kapak.kicker }}</span>
+<h1 class="disp">{% for l in kapak.headline %}<span data-fit>{{ l }}</span>{% endfor %}</h1>
+{% if kapak.lead %}<p>{{ kapak.lead }}</p>{% endif %}
+{% if kapak.cizim %}<div class="ciz">{{ kapak.cizim|safe }}</div>{% endif %}
+</div>
+<div class="bant"><b class="disp" data-fit>{{ kapak.headline|join(' ') }}</b><div class="ilerle">{% for p in sayfalar %}<i><u class="il{{ loop.index }}"></u></i>{% endfor %}</div></div>
+{% for p in sayfalar %}{% set pi = loop.index %}{% set d = p.s1 - p.s0 %}
+<div class="pg pg{{ pi }}">
+{% if p.tur == 'tablo' %}
+<h2 class="disp">{% for l in p.headline %}{{ l }}{% if not loop.last %}<br>{% endif %}{% endfor %}</h2>
+{% for r in p.rows %}<div class="row{% if r.vurgu %} v{% endif %}" style="animation:sagdan .28s cubic-bezier(.2,.8,.2,1) {{ p.s0 + 0.35 + (d - 0.9) * loop.index0 / p.rows|length }}s both"><span class="a disp">{{ r.a }}</span><span class="nok"></span>{% if r.ek %}<span class="ek">{{ r.ek }}</span>{% endif %}<span class="b disp">{{ r.b }}{% if p.birim %}<small>{{ p.birim }}</small>{% endif %}</span></div>
+{% endfor %}
+{% if p.tip %}<div class="not"><span class="l">USTA NOTU</span><span class="t">{{ p.tip }}</span></div>{% endif %}
+{% else %}
+{% if p.code %}<span class="cip disp">{{ p.code }}</span>{% endif %}
+<h2 class="disp">{% for l in p.headline %}{{ l }}{% if not loop.last %}<br>{% endif %}{% endfor %}</h2>
+{% if p.image %}<div class="gor"><img src="{{ p.image }}" alt=""></div>{% elif p.big %}<div class="buyuk"><span class="disp" data-fit>{{ p.big }}</span></div>{% elif p.cizim %}<div class="ciz2">{{ p.cizim|safe }}</div>{% endif %}
+{% if p.text %}<p class="met">{{ p.text }}</p>{% endif %}
+{% if p.tip %}<div class="not"><span class="l">USTA NOTU</span><span class="t">{{ p.tip }}</span></div>{% endif %}
+{% endif %}
+</div>
+{% endfor %}
+<div class="kay">
+<h3 class="disp">{% for l in kapanis.yazi %}<span>{{ l }}</span>{% endfor %}</h3>
+<div class="kutular">
+<div class="kutu"><svg viewBox="0 0 24 24" fill="none" stroke="#FFC629" stroke-width="2.2" stroke-linejoin="round"><path d="M6 3.5h12v17l-6-4.5-6 4.5z"/></svg><b>Kaydet</b><em>Lazım olunca elinin altında</em></div>
+<div class="kutu"><svg viewBox="0 0 24 24" fill="none" stroke="#FFC629" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"><path d="M21 3 10.5 13.5M21 3l-6.5 18-4-7.5-7.5-4z"/></svg><b>Ustana gönder</b><em>Ustan da bilsin</em></div>
+</div>
+</div>
+{% endblock %}

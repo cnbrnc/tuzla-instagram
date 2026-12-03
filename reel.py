@@ -54,7 +54,7 @@ REEL_STYLE_DEFAULT = "max-width:860px;max-height:640px;width:auto;height:auto"
 # Yeni türlerin sesi ses_tur.py ile üretilir; zamanlaması reel_bil.html ve reel_yd.html ile aynıdır.
 SOUNDS = {k: os.path.join(ROOT, "assets", "reel-ses-%s.wav" % k)
           for k in ("enerjik", "atolye", "derin", "efekt", "bil", "yd", "bil-sin", "yd-sin")}
-DEFAULT_SOUND = {"reel": "enerjik", "reel_bil": "bil", "reel_yd": "yd", "reel_tanitim": "yd", "reel_fragman": "yd", "reel_oyun": "yd", "reel_tarif": "yd", "reel_liste": "yd", "reel_ders": "yd"}
+DEFAULT_SOUND = {"reel": "enerjik", "reel_bil": "bil", "reel_yd": "yd", "reel_tanitim": "yd", "reel_fragman": "yd", "reel_oyun": "yd", "reel_tarif": "yd", "reel_liste": "yd", "reel_ders": "yd", "reel_anlat": "yd"}
 PRO_TUR = {"reel_bil": "bil", "reel_yd": "yd", "reel_tanitim": "urun", "reel_fragman": "fragman", "reel_oyun": "urun"}      # ses_pro.py'deki zaman çizelgesi
 
 
@@ -136,8 +136,8 @@ def main():
             ctx.update(post)
             bg = post.get("bg_video") if post.get("stil") == "sinematik" and tpl != "reel" else None
             # Fragman: birden çok sahne art arda kesilir; her biri {"file", "start", "x", "pan", "hiz", "sure"}
-            sahneler = post.get("sahneler") if tpl in ("reel_fragman", "reel_tarif", "reel_liste", "reel_ders") else None
-            if tpl == "reel_ders":            # seslendirmeli kısa ders (ders.py hazırlar): zemin gerçek görüntü
+            sahneler = post.get("sahneler") if tpl in ("reel_fragman", "reel_tarif", "reel_liste", "reel_ders", "reel_anlat") else None
+            if tpl in ("reel_ders", "reel_anlat"):   # seslendirmeli kısa ders (ders.py) ve kaydırmalı anlatımı (anlat.py): zemin gerçek görüntü
                 if not sahneler:
                     raise SystemExit("HATA: reel_ders için sahneler (zemin görüntüsü) gerekir: %s" % post["id"])
                 bg = sahneler[0]

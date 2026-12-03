@@ -632,6 +632,28 @@ Kullanıcı: "Şu sarı ekranı da daha profesyonel bir hale getir." · "Adam g�
 - **Sıradaki tablo fikirleri (yapılmadı):** kılavuz için matkap çapı (M6 → 5,0; M8 → 6,8; M10 → 8,5), dübel-matkap-vida eşleşmesi, paslanmaz A2/A4 nerede, somun-rondela DIN numaraları, cıvata kalite damgası (8.8 / 10.9 / A2-70). Her değeri yayından önce kaynakla doğrula.
 - Hiçbiri planlanmadı ("planlara dokunma"). 3 Ocak 2027 onay mesajında göster.
 
+### 3 Aralık 2026 (gece): usta bilgisi devamı ve kaydırmalının anlatımlı videosu
+
+Kullanıcı: "Videoların devamını yap. Ek olarak kaydırmalı gönderileri de böyle videoya çevirsen? Anlatmalı."
+
+- **Usta bilgisi (reel_ders) bölümleri** (`taslak/ders/`; hepsi onay bekliyor): 1 "M10'a kaç anahtar?", 2 "M8 kılavuza kaç matkap?" (`kilavuz-matkabi`), 3 "8.8 ne demek?" (`sekiz-sekiz`). Şablon esnedi: seçenek yazı olabilir (ÇAP / DAYANIM), `secenek.birim` ve satırda `birim` ayrı verilebilir, hüküm tek değer olabilir ("6,8 mm").
+- **Yeni tür `reel_anlat`: kaydırmalının sesli anlatımlı videosu.** `python3 anlat.py <senaryo.json> <hafta.json>` sonra `reel.py`.
+  - Senaryo kaydırmalıyı gösterir (`kaynak_hafta`, `kaynak_id`) ve `slide_cta` dışındaki her slayta bir `anlatim` cümlesi verir. Slaytın kodu, başlığı, çizimi ya da ürün fotoğrafı kaydırmalıdan alınır; içerik yeniden yazılmaz.
+  - Kurgu: kapak (kanca, net görüntü) → her sayfa kendi sesiyle (zemin bulanır; kod rozeti, başlık, görsel, kısa metin, usta notu sırayla gelir; üstte ilerleme çubuğu) → "Kaydet / Ustana gönder" → kapanış ekranı.
+  - `anlatim` alanları: `ses` (okunacak cümle), `yazi` (ekrandaki kısa metin; videoda slayttaki uzun metin yerine bunu kullan), `not`, `baslik`, `cizim: false`, `beklenen`.
+  - Desteklenen slaytlar: `slide_kapak`, `slide_madde`, `slide_tablo`. Ürün kaydırmalısı (`urun`, `slide_liste`) desteklenmez; ürün için fragman türü var.
+  - Örnekler (`taslak/anlat/`; onay bekliyor): `civata-okuma` (19 Kasım kaydırmalısı), `pul-cesitleri` (10 Aralık kaydırmalısı).
+- **Öneri (karar kullanıcının, 3 Ocak'ta sor):** Perşembe İpucu kaydırmalısı aynen çıksın; aynı içeriğin anlatımlı videosu başka bir hafta ayrı gönderi olarak çıksın (aynı hafta ikisi birden çıkmaz). Aylık 20 sınırına sayılır.
+- Kaydı uzun süren videolar (20 sn üstü) 5-10 dakikada üretilir; `reel.py` komutunu arka planda çalıştır.
+- **ElevenLabs sesi (3 Aralık 2026 gece; kullanıcı eklentiyi kurdu: "sesleri oradan, güzel tonlamalı yap bakalım").**
+  - Araç: `creative_generate_speech` (model `eleven_v4`, ses `creative_list_voices` ile seçilir; ilk deneme "Orcun Togan", `c9eIhSvMHBxtYhLX4oBt`). Bir videonun bütün anlatımı **tek parça** üretilir (tonlama akıcı kalır); cümle aralarına `[pause]`, başa `[curious]`, cevaba `[confident]` gibi etiket konur. Sayılar rakamla yazılır; "onluk cıvata" gibi usta ağzı burada da iyi okunuyor.
+  - Dosya: `creative_get_generations` → `preview_url` (elevenlabsusercontent.com) kabuktan `curl` ile iniyor. `work/ses/eleven/` altına konur (depoya girmez).
+  - Videoya bağlama: senaryoya `hazir_ses` (dosya + `bolumler`) yaz; `ders.py` kaydı kesmeden kullanır, yazıları sessizlik aralarına göre oturtur. İki çekimi de `dinle.py` ile yazıya dök, doğru olanı seç. (`anlat.py` için aynı destek henüz yok; gerekince ekle.)
+  - **LİSANS: hesap ücretsiz planda (10.000 kredi/ay). Ücretsiz planda üretilen ses TİCARİ AMAÇLA KULLANILAMAZ ve ücretli plana geçilse bile o ses ticari kullanılamaz.** İşletme hesabında yayınlanacak her ses, ücretli plan açıkken üretilmiş olmalı. Yayından önce `account_get_usage` ile `tier` değerine bak; `free` ise ElevenLabs sesli videoyu planlama, kullanıcıya söyle. Kaynak: elevenlabs.io/docs/help-center/legal/can-i-publish-the-content-i-generate-on-the-platform
+  - Her üretim kredi harcar (varsayılan 2 çekim; 260 karakter ≈ 520 kredi). Aynı metni yeniden üretme; deneme için tek video yeter.
+  - Deneme: `taslak/ders/anahtar-agzi-eleven.senaryo.json` (yalnız dinleme için; yayınlanmaz).
+- Sıradaki fikirler: dübel-matkap-vida eşleşmesi (üretici tablosuyla doğrulanamadı; doğrulanmadan yapma), diş adımı (normal / ince), A2/A4, somun çeşitleri ve DIN numaraları kaydırmalılarının videosu.
+
 ### Adımlar
 1. **Karne:** 3. adımdaki karneyi çıkar ve `state.json` dosyasına ekle.
 2. **Geçen hafta:** Geçen haftayı 2. adımdaki gibi kontrol et.
@@ -700,7 +722,7 @@ Kullanıcı: "Şu sarı ekranı da daha profesyonel bir hale getir." · "Adam g�
 - `planla.py`: Dosyaları kopyalar, Metricool isteklerini hazırlar, durumu kaydeder.
   - Önceden planlanmış haftalar için `stok`, `yedek` ve `yakala` komutları da onda.
 - `fetch_product.py`, `pick_products.py`, `tools_svg.py`: Ürün verisi, ürün adayları, cıvata çizimleri.
-- `templates/`: `urun`, `slide_liste`, `slide_kapak`, `slide_madde`, `slide_cta`, `reel`, `reel_taban`, `reel_bil`, `reel_yd`, `reel_tanitim`, `reel_fragman`, `reel_oyun`, `kampanya`, `toplu`, `bilgi`, `karsilastirma`, `slide_tablo`, `reel_tarif`, `reel_liste`, `reel_ders`.
+- `templates/`: `urun`, `slide_liste`, `slide_kapak`, `slide_madde`, `slide_cta`, `reel`, `reel_taban`, `reel_bil`, `reel_yd`, `reel_tanitim`, `reel_fragman`, `reel_oyun`, `kampanya`, `toplu`, `bilgi`, `karsilastirma`, `slide_tablo`, `reel_tarif`, `reel_liste`, `reel_ders`, `reel_anlat`.
 - `queue.json`: İçerik kuyruğu. `state.json`: Geçmiş, karne ve ayarlar.
 - `weeks/`: Haftalık gönderi tanımları. `weeks/yedek.json`: Önceden planlanmış haftaların onaylı yedekleri.
 - `posts/`: Onaylanmış dosyalar. `posts/ek/`: sırasını bekleyen onaylı ek fragmanlar.

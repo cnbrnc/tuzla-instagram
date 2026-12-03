@@ -1,0 +1,117 @@
+{
+ "hafta": "taslak",
+ "taslak": "3 Aralık 2026: sesli kısa ders 3 (8.8 ne demek?); onay bekliyor",
+ "posts": [
+  {
+   "id": "ders-sekiz-sekiz",
+   "key": "ders-sekiz-sekiz",
+   "format": "reel",
+   "template": "reel_ders",
+   "stil": "sinematik",
+   "group": "bilgi",
+   "kanca_kalibi": "soru-secenek",
+   "tag": "USTA BİLGİSİ",
+   "soru": {
+    "yazi": [
+     "8.8 NE",
+     "DEMEK?"
+    ],
+    "ses": "Cıvatanın başında sekiz sekiz yazıyor. Ne demek?",
+    "beklenen": "Cıvatanın başında 8 8 yazıyor. Ne demek?",
+    "t0": 0.12,
+    "t1": 3.638
+   },
+   "secenek": {
+    "a": "ÇAP",
+    "b": "DAYANIM",
+    "birim": "",
+    "ses": "Çap mı, dayanım mı?",
+    "t0": 3.788,
+    "t1": 5.274
+   },
+   "hukum": {
+    "yazi": "DAYANIM",
+    "ses": "Cıvatanın dayanımı.",
+    "t0": 5.724,
+    "t1": 7.269
+   },
+   "aciklama": [
+    {
+     "a": "İLK 8 × 100",
+     "b": "800",
+     "ses": "İlk sayı çekme dayanımı: sekiz yüz.",
+     "beklenen": "İlk sayı çekme dayanımı 800.",
+     "t0": 7.739,
+     "t1": 10.459
+    },
+    {
+     "a": "8 × 8 × 10",
+     "b": "640",
+     "ses": "İki sayıyı çarp, sıfır ekle: altı yüz kırk. Bu da akma dayanımı.",
+     "beklenen": "İki sayıyı çarp, sıfır ekle 640. Bu da akma dayanımı.",
+     "t0": 10.579,
+     "t1": 15.245
+    }
+   ],
+   "tablo": [
+    {
+     "a": "4.6",
+     "b": "400",
+     "ses": "Dört altı cıvata dört yüz.",
+     "beklenen": "4 6 cıvata 400.",
+     "t0": 15.545,
+     "t1": 17.512
+    },
+    {
+     "a": "10.9",
+     "b": "1000",
+     "ses": "On dokuz cıvata bin.",
+     "beklenen": "10 9 cıvata 1000.",
+     "t0": 17.612,
+     "t1": 19.32
+    },
+    {
+     "a": "12.9",
+     "b": "1200",
+     "ses": "On iki dokuz cıvata bin iki yüz.",
+     "beklenen": "12 9 cıvata 1200.",
+     "t0": 19.42,
+     "t1": 21.777
+    }
+   ],
+   "birim": "N/mm²",
+   "kapanis": {
+    "yazi": "Kaydet, lazım olur",
+    "ses": "Kaydet, lazım olur.",
+    "t0": 22.077,
+    "t1": 23.632
+   },
+   "uzat": 17.43,
+   "kart": 24.182,
+   "bg_gecis": 999,
+   "sahneler": [
+    {
+     "file": "work/stok/pexels-9373200.mp4",
+     "url": "https://www.pexels.com/video/9373200/",
+     "start": 0.5,
+     "x": 0.6,
+     "sure": 7.5
+    },
+    {
+     "file": "work/stok/pixabay-73875.mp4",
+     "url": "https://pixabay.com/videos/id-73875/",
+     "start": 0.5,
+     "x": 0.5
+    }
+   ],
+   "ses_dosya": "work/ses/tts/ders-sekiz-sekiz/karisim.wav",
+   "seslendirme": "yapay",
+   "search_code": "DIN 933",
+   "kapanis_k": "SİTEDE ARAT",
+   "kapak_ms": 1500,
+   "caption": "Cıvatanın başındaki 8.8 ne demek? Çap değil, dayanım sınıfı. 💪\n\nİlk sayı × 100 = çekme dayanımı (800 N/mm²). İki sayının çarpımı × 10 = akma dayanımı (640 N/mm²). 4.6 → 400, 10.9 → 1000, 12.9 → 1200 N/mm².\n\n💾 Kaydet, lazım olur.\n📤 Ustana gönder.\n➕ Takip et: her hafta yeni usta bilgisi.\n🔎 Sitede “DIN 933” arat\n🛒 tuzlahirdavat.com.tr\n✉️ Sipariş: satis5@tuzlacivata.com.tr\n📞 0542 189 02 69\n\n#cıvata #mukavemet #bağlantıelemanları #imalat #tuzlahırdavat",
+   "kaynak": "Mukavemet sınıfı (ISO 898-1): ilk sayı × 100 = çekme dayanımı (N/mm²); iki sayının çarpımı × 10 = akma dayanımı. 8.8 → 800 / 640; 4.6 → 400; 10.9 → 1000; 12.9 → 1200. 19 Kasım 2026'da yayınlanan 'M8 × 40 · 8.8 ne demek?' kaydırmalısındaki doğrulanmış bilgi. Ses yapay (Supertonic st6), yazıya dökülerek denetlendi.",
+   "kaynak_video": "Pexels 9373200 (lokmayla sıkılan cıvata), Pixabay 73875 (cıvata kutuları)."
+  }
+ ]
+}

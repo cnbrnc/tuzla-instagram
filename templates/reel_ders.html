@@ -19,6 +19,8 @@
 .sec .s{flex:1;height:420px;border-radius:40px;background:rgba(8,14,28,.8);border:3px solid rgba(255,255,255,.3);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;opacity:0;box-shadow:0 30px 80px rgba(0,0,0,.5)}
 .sec .s b{font-size:250px;line-height:.9;color:#fff}
 .sec .s span{font-weight:700;font-size:40px;color:var(--mist)}
+.sec.uzun .s b{font-size:112px;white-space:nowrap}
+.huk.uzun b{font-size:84px}
 .sec .s:nth-child(1){animation:gir .3s cubic-bezier(.2,.8,.2,1) .7s both,vur .4s ease-in-out {{ secenek.t0 }}s}
 .sec .s:nth-child(2){animation:gir .3s cubic-bezier(.2,.8,.2,1) 1.25s both,vur .4s ease-in-out {{ secenek.t0 + (secenek.t1 - secenek.t0) * 0.5 }}s}
 .huk{position:absolute;left:60px;right:150px;top:800px;display:flex;justify-content:center}
@@ -31,6 +33,7 @@
 .row .b small{font-family:'DM Sans',Arial,sans-serif;font-weight:700;font-size:36px;color:var(--mist);margin-left:10px}
 .row.ac{border-color:var(--accent);background:rgba(40,32,6,.86)}
 .row.ac .a{font-size:58px;min-width:300px}
+.row .b.uz{font-size:66px}
 {% for r in aciklama + tablo %}.r{{ loop.index }}{animation:sagdan .28s cubic-bezier(.2,.8,.2,1) {{ r.t0 }}s both}
 {% endfor %}
 .kay{position:absolute;left:60px;right:150px;top:{{ 620 + (aciklama|length + tablo|length) * 156 + 14 }}px;display:flex;justify-content:center}
@@ -39,11 +42,12 @@
 {% endblock %}
 {% block sahne %}
 <div class="soru disp son">{% for l in soru.yazi %}{{ l }}{% if not loop.last %}<br>{% endif %}{% endfor %}</div>
-<div class="sec"><div class="s"><b class="disp">{{ secenek.a }}</b>{% if birim %}<span>{{ birim }}</span>{% endif %}</div><div class="s"><b class="disp">{{ secenek.b }}</b>{% if birim %}<span>{{ birim }}</span>{% endif %}</div></div>
-<div class="huk"><b class="disp">{{ hukum.yazi }}</b></div>
+{% set sb = secenek.birim if secenek.birim is defined else birim %}
+<div class="sec{% if secenek.a|length > 3 or secenek.b|length > 3 %} uzun{% endif %}"><div class="s"><b class="disp">{{ secenek.a }}</b>{% if sb %}<span>{{ sb }}</span>{% endif %}</div><div class="s"><b class="disp">{{ secenek.b }}</b>{% if sb %}<span>{{ sb }}</span>{% endif %}</div></div>
+<div class="huk{% if hukum.yazi|length > 16 %} uzun{% endif %}"><b class="disp">{{ hukum.yazi }}</b></div>
 <div class="rows son">
-{% for r in aciklama %}<div class="row ac r{{ loop.index }}"><span class="a disp">{{ r.a }}</span><span class="nok"></span><span class="b disp">{{ r.b }}{% if birim %}<small>{{ birim }}</small>{% endif %}</span></div>
-{% endfor %}{% for r in tablo %}<div class="row r{{ loop.index + aciklama|length }}"><span class="a disp">{{ r.a }}</span><span class="nok"></span><span class="b disp">{{ r.b }}{% if birim %}<small>{{ birim }}</small>{% endif %}</span></div>
+{% for r in aciklama %}{% set rb = r.birim if r.birim is defined else birim %}<div class="row ac r{{ loop.index }}"><span class="a disp">{{ r.a }}</span><span class="nok"></span><span class="b disp{% if r.b|length > 5 %} uz{% endif %}">{{ r.b }}{% if rb %}<small>{{ rb }}</small>{% endif %}</span></div>
+{% endfor %}{% for r in tablo %}{% set rb = r.birim if r.birim is defined else birim %}<div class="row r{{ loop.index + aciklama|length }}"><span class="a disp">{{ r.a }}</span><span class="nok"></span><span class="b disp{% if r.b|length > 5 %} uz{% endif %}">{{ r.b }}{% if rb %}<small>{{ rb }}</small>{% endif %}</span></div>
 {% endfor %}
 </div>
 <div class="kay son"><span><svg viewBox="0 0 24 24" fill="none" stroke="#14171C" stroke-width="2.6" stroke-linejoin="round"><path d="M6 3.5h12v17l-6-4.5-6 4.5z"/></svg>{{ kapanis.yazi }}</span></div>

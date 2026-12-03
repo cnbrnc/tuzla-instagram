@@ -1,0 +1,139 @@
+{
+ "hafta": "taslak",
+ "taslak": "3 Aralık 2026: kaydırmalının sesli anlatımlı videosu (Pul pul değildir); onay bekliyor",
+ "posts": [
+  {
+   "id": "anlat-pul-cesitleri",
+   "key": "anlat-pul-cesitleri",
+   "format": "reel",
+   "template": "reel_anlat",
+   "stil": "sinematik",
+   "group": "bilgi",
+   "kanca_kalibi": "kaydirmali-anlatim",
+   "tag": "USTA İPUCU",
+   "kapak": {
+    "tur": "kapak",
+    "kicker": "USTA İPUCU · BAĞLANTI ELEMANI",
+    "code": "",
+    "headline": [
+     "Pul pul",
+     "değildir."
+    ],
+    "text": "Düz, geniş, yaylı, tırtıllı: hangisi nerede?",
+    "tip": "",
+    "big": "",
+    "lead": "Düz, geniş, yaylı, tırtıllı: hangisi nerede?",
+    "rows": [],
+    "birim": "",
+    "s0": 0.0,
+    "s1": 3.302
+   },
+   "sayfalar": [
+    {
+     "tur": "madde",
+     "kicker": "",
+     "code": "DIN 125",
+     "headline": [
+      "Düz pul"
+     ],
+     "text": "Yükü yayar, yüzeyi korur.",
+     "tip": "Cıvatayla aynı ölçü: M10 cıvataya M10 pul.",
+     "big": "",
+     "lead": "Yükü yayar, yüzeyi korur.",
+     "rows": [],
+     "birim": "",
+     "s0": 3.302,
+     "s1": 6.31,
+     "image": "/home/claude/igbot/work/ipucu-pul-cesitleri/02/product.png"
+    },
+    {
+     "tur": "madde",
+     "kicker": "",
+     "code": "DIN 9021",
+     "headline": [
+      "Geniş pul"
+     ],
+     "text": "Ahşap, sac, plastik: yükü geniş alana yayar.",
+     "tip": "Halk arasında “şase pulu” da denir.",
+     "big": "",
+     "lead": "Ahşap, sac, plastik: yükü geniş alana yayar.",
+     "rows": [],
+     "birim": "",
+     "s0": 6.31,
+     "s1": 10.617,
+     "image": "/home/claude/igbot/work/ipucu-pul-cesitleri/03/product.png"
+    },
+    {
+     "tur": "madde",
+     "kicker": "",
+     "code": "DIN 127",
+     "headline": [
+      "Yaylı pul"
+     ],
+     "text": "Yay gibi gerer; titreşimli yerde kullanılır.",
+     "tip": "Ağır titreşimde fiberli somun: DIN 985.",
+     "big": "",
+     "lead": "Yay gibi gerer; titreşimli yerde kullanılır.",
+     "rows": [],
+     "birim": "",
+     "s0": 10.617,
+     "s1": 15.228,
+     "image": "/home/claude/igbot/work/ipucu-pul-cesitleri/04/product.png"
+    },
+    {
+     "tur": "madde",
+     "kicker": "",
+     "code": "DIN 6798",
+     "headline": [
+      "Tırtıllı pul"
+     ],
+     "text": "Dişleri yüzeye tutunur; topraklamada da kullanılır.",
+     "tip": "A tipi dıştan, J tipi içten tırtıllı.",
+     "big": "",
+     "lead": "Dişleri yüzeye tutunur; topraklamada da kullanılır.",
+     "rows": [],
+     "birim": "",
+     "s0": 15.228,
+     "s1": 20.52,
+     "image": "/home/claude/igbot/work/ipucu-pul-cesitleri/05/product.png"
+    }
+   ],
+   "kapanis": {
+    "yazi": [
+     "Kaydet,",
+     "siparişte aç."
+    ],
+    "ses": "Kaydet, siparişte aç. Ustana da gönder.",
+    "s0": 20.52,
+    "s1": 23.587
+   },
+   "uzat": 17.54,
+   "kart": 24.287,
+   "bg_gecis": 3.202,
+   "sahneler": [
+    {
+     "file": "work/stok/pixabay-4729.mp4",
+     "url": "https://pixabay.com/videos/id-4729/",
+     "start": 0.5,
+     "x": 0.4,
+     "sure": 8.0
+    },
+    {
+     "file": "work/stok/pixabay-73875.mp4",
+     "url": "https://pixabay.com/videos/id-73875/",
+     "start": 0.5,
+     "x": 0.5
+    }
+   ],
+   "ses_dosya": "work/ses/tts/anlat-pul-cesitleri/karisim.wav",
+   "seslendirme": "yapay",
+   "search_code": "DIN 125",
+   "kapanis_k": "SİTEDE ARAT",
+   "kapak_ms": 1200,
+   "caption": "Pul çeşitleri: düz pul DIN 125, geniş pul DIN 9021, yaylı pul DIN 127, tırtıllı pul DIN 6798. Hangisi nerede kullanılır, 30 saniyede. 🔩\n\n💾 Kaydet, siparişte aç.\n📤 Ustana gönder.\n➕ Takip et: her hafta yeni usta bilgisi.\n🔎 Sitede “DIN 125” arat\n🛒 tuzlahirdavat.com.tr\n✉️ Sipariş: satis5@tuzlacivata.com.tr\n📞 0542 189 02 69\n\n#pul #bağlantıelemanları #din125 #imalat #tuzlahırdavat",
+   "kaynak": "10 Aralık 2026 için planlı 'Pul pul değildir' kaydırmalısı (doğrulanmış içerik; ürün fotoğrafları siteden). Ses yapay (Supertonic st6), yazıya dökülerek denetlendi.",
+   "kaynak_video": "Pixabay 4729 (pullu vida takan el), Pixabay 73875 (cıvata kutuları).",
+   "kaynak_kaydirmali": "2026-12-10-ipucu-pul-cesitleri"
+  }
+ ]
+}
