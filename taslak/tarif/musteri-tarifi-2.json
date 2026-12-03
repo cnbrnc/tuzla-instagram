@@ -215,6 +215,7 @@
    ],
    "ses_dosya": "work/ses/tts/musteri-tarifi-2/karisim.wav",
    "seslendirme": "yapay",
+   "kapanis_tur": "slogan",
    "kapanis_k": "SEN TARİF ET",
    "search_code": "BİZ BULURUZ",
    "kapak_ms": 1500,

@@ -16,6 +16,9 @@ ROOT = os.path.dirname(os.path.abspath(__file__))
 CHROME = "/usr/bin/google-chrome"
 
 
+V2_SABLONLAR = ("urun", "slide_kapak", "slide_liste", "slide_madde", "slide_cta", "kampanya", "bilgi", "karsilastirma")
+
+
 def build_html(env, post):
     ctx = {
         "fontdir": os.path.join(ROOT, "node_modules"),
@@ -24,6 +27,10 @@ def build_html(env, post):
         "title": post.get("id", "gonderi"),
     }
     ctx.update(post)
+    # Görünüş v2 (koyu, sinematik; base.html): 2027'den itibaren elden geçmiş şablonlarda kendiliğinden açılır.
+    # Daha eski tarihli gönderiler (Aralık 2026 planı) eski görünüşle kalır; "gorunum" alanı her zaman önceliklidir.
+    if "gorunum" not in post and str(post.get("date", "")) >= "2027-01-01" and post.get("template") in V2_SABLONLAR:
+        ctx["gorunum"] = "v2"
     if post.get("product_dir"):
         with open(os.path.join(post["product_dir"], "product.json"), encoding="utf-8") as f:
             prod = json.load(f)

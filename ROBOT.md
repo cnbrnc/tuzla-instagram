@@ -600,6 +600,17 @@ Kullanıcının sözleri: "Ekranda kalma süresi uzun olmalı, gören hemen geç
 - **Yapay ses kullanıcıya göre çok yapay (28 Kasım gece):** Yayında yapay ses kullanma. Konuşmalar kullanıcının (ya da izin veren bir ustanın) kendi kaydıyla yapılır: senaryoya `"kayit": "<dosya>"` yaz; kullanıcı cümleleri sırayla, aralarında en az 1 sn susarak okur, `tarif.py` kaydı sessizliklerden böler. Yapay ses yalnız süre ölçmek ve `--sessiz` taslak için kullanılır. Fon müziği istenmiyor; yalnız Karadeniz sürümünde espriden sonra fıkra havası çalar (`"fikra": true`; `assets/fikra-havasi.wav`, kodla üretilmiş özgün ezgi). Dil: halk ağzı ama anlaşılır.
 - Taslaklar `taslak/tarif/musteri-tarifi-1` ve `musteri-tarifi-karadeniz` (sessiz): onay bekliyor; onaysız planlama.
 
+### 3 Aralık 2026: görsel kalite ve yeni kapanış ekranı
+
+Kullanıcı: "Planlara dokunma, geleceğe kalsın." · "Görsel paylaşımlarımızda kaliteyi artır." · "Video sonunda çıkan mavi ekran amatörce kalıyor, profesyonel yapalım."
+
+- **Aralık planına dokunma.** Planlı gönderilerin görseli ve videosu değiştirilmez (stok yüzünden yedekle değiştirme kuralı sürer). "Müşteri ne istiyor?" 2-4. bölüm `queue.json → ek_tarif` içinde bekler; yerlerine kullanıcı 3 Ocak'ta karar verir.
+- **Görünüş v2 (görseller):** `templates/base.html` içinde, gönderide `"gorunum": "v2"` olunca açılır. `render.py` tarihi 2027-01-01 ve sonrası olan gönderilerde, elden geçmiş şablonlar için (`urun`, `slide_kapak`, `slide_liste`, `slide_madde`, `slide_cta`, `kampanya`, `bilgi`, `karsilastirma`) kendiliğinden açar. `toplu` şablonu henüz uyarlanmadı; kullanmadan önce v2 ile bir deneme çizip bak. Eski görünüşe dönmek için gönderiye `"gorunum": "eski"` yaz.
+  - Dil: videolardaki sinematik görünüş. Koyu lacivert zemin ve spot ışığı, ince teknik ızgara, üstte sarı-siyah şerit, yarı saydam kartlar, panele oturan ürün fotoğrafı (beyaz zemin `multiply` ile kaybolur), daha büyük yazı. Son slayt sarı kalır.
+  - Ürün fotoğrafı beyaz zeminli değilse (koyu ya da renkli zemin) `multiply` bozar: o gönderide önizlemeye bak, gerekirse `"gorunum": "eski"` kullan.
+- **Yeni kapanış ekranı (videolar):** `templates/reel_taban.html`. Ortalanmış düzen: logo, "SİTEDE ARAT" ve harf harf yazılan arama çubuğu (`search_code`), ürün kartı (varsa), site, e-posta ve telefon rozetleri, altta "Takip et · @tuzla_civata_hirdavat". `search_code` aranacak kod değil slogansa gönderiye `"kapanis_tur": "slogan"` yaz (`tarif.py` ve `liste.py` kendisi yazar): arama çubuğu yerine büyük yazı çıkar. Eski ürün Reels'i (`reel.html`) kendi kapanışını kullanır; yeni videolarda o tür kullanılmıyor.
+- 3 Ocak 2027 onay mesajında yeni görünüşlü görselleri ve yeni kapanışlı videoları göster; kullanıcı beğenmezse söyler.
+
 ### Adımlar
 1. **Karne:** 3. adımdaki karneyi çıkar ve `state.json` dosyasına ekle.
 2. **Geçen hafta:** Geçen haftayı 2. adımdaki gibi kontrol et.

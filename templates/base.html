@@ -39,10 +39,72 @@ h1{margin:0}
 .t-night .foot{background:var(--deep)} .t-night .foot .mail{color:var(--mist)}
 .t-night h1{color:#fff} .t-night .kicker{color:var(--accent)}
 {% block style %}{% endblock %}
+{% if gorunum == 'v2' %}
+/* ───── Görünüş v2 (3 Aralık 2026; kullanıcı: "görsel paylaşımlarda kaliteyi artır") ─────
+   Videolardaki sinematik görünüşle aynı dil: koyu lacivert zemin ve spot ışığı, ince teknik ızgara, üstte sarı-siyah şerit,
+   cam gibi yarı saydam kartlar, gölgeli ürün, daha büyük yazı. Gönderide "gorunum": "v2" varsa açılır; yoksa eski görünüş çizilir.
+   Elden geçen şablonlar: urun, slide_kapak, slide_liste, slide_madde, slide_cta, kampanya, bilgi. */
+#post.v2{background:radial-gradient(120% 75% at 26% 16%,#23498E 0%,#0C1A36 56%,#050A16 100%);color:#fff}
+#post.v2::before{content:"";position:absolute;inset:0;pointer-events:none;background-image:linear-gradient(rgba(255,255,255,.055) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.055) 1px,transparent 1px);background-size:72px 72px;-webkit-mask-image:radial-gradient(95% 70% at 30% 22%,#000 0%,transparent 100%);mask-image:radial-gradient(95% 70% at 30% 22%,#000 0%,transparent 100%)}
+#post.v2::after{content:"";position:absolute;left:0;right:0;top:0;height:14px;z-index:2;background:repeating-linear-gradient(-45deg,var(--accent) 0 22px,#0B1730 22px 44px)}
+.v2 .top{padding-top:62px}
+.v2 .logo{height:62px;border-radius:5px;box-shadow:0 12px 34px rgba(0,0,0,.45)}
+.v2 .tag{background:rgba(255,198,41,.1);border:2px solid var(--accent);color:var(--accent)}
+.v2 .foot{height:104px;background:rgba(3,6,13,.6);border-top:1px solid rgba(255,255,255,.12)}
+.v2 .foot .url{font-size:30px;color:#fff}.v2 .foot .mail{font-size:25px;color:var(--mist)}
+.v2 h1{color:#fff;text-shadow:0 4px 30px rgba(0,0,0,.4)}
+.v2 .kicker{color:var(--accent);display:inline-flex;align-items:center;gap:16px}
+.v2 .kicker::before{content:"";display:inline-block;width:44px;height:6px;border-radius:3px;background:var(--accent)}
+.v2 .sub,.v2 .lead{color:var(--mist)}
+.v2 .bar{width:96px;height:8px;border-radius:4px}
+/* ürün slaytı */
+.v2 .panel{background:linear-gradient(155deg,#FFFFFF 0%,#EDF1F7 100%)!important;box-shadow:0 44px 90px rgba(0,0,0,.5),inset 0 0 0 1.5px rgba(255,255,255,.9)}
+.v2 .panel::after{content:"";position:absolute;left:14%;right:14%;bottom:38px;height:36px;border-radius:50%;background:radial-gradient(closest-side,rgba(15,30,60,.26),rgba(15,30,60,0));pointer-events:none}
+/* ürün fotoğrafları beyaz zeminlidir: multiply ile beyaz kaybolur, fotoğraf panele oturur */
+.v2 .prod{position:relative;z-index:1;mix-blend-mode:multiply}
+.v2 .thumb img,.v2 .pimg img{mix-blend-mode:multiply}
+.v2 .brand{top:26px;left:28px;background:#0E1B33;color:#fff;padding:12px 20px;border-radius:999px;font-size:22px;z-index:2}
+.v2 .sku{top:26px;right:28px;border:2px solid #C3CCDA;background:#fff;padding:9px 18px;border-radius:999px;color:#374151;font-weight:700;font-size:21px;z-index:2}
+.v2 .txt h1.disp{font-size:100px}
+.v2 .txt .sub{font-size:32px}
+.v2 .chip{height:58px;padding:0 24px;background:rgba(255,198,41,.1);border:2px solid var(--accent);color:var(--accent);font-size:26px}
+/* liste slaytı */
+.v2 .thumb{background:linear-gradient(155deg,#FFFFFF,#EDF1F7);box-shadow:0 26px 60px rgba(0,0,0,.45)}
+.v2 .item{background:rgba(255,255,255,.065);border:1.5px solid rgba(255,255,255,.15);padding:26px 32px;gap:28px}
+.v2 .num{width:86px;height:86px;border-radius:50%;background:var(--accent);color:#14171C;display:flex;align-items:center;justify-content:center;font-size:50px;line-height:1}
+.v2 .it{color:#fff;font-size:38px}
+.v2 .id{color:#D7E0EE;font-size:30px}
+/* madde slaytı (Usta İpucu) */
+.v2 .code{color:var(--accent);text-shadow:0 0 70px rgba(255,198,41,.28)}
+.v2 .text{color:#E3EAF5;font-size:38px}
+.v2 .pbig{background:rgba(255,255,255,.05);border:3px dashed rgba(255,198,41,.6);box-shadow:inset 0 0 80px rgba(0,0,0,.25)}
+.v2 .pbig span{color:#fff}
+.v2 .pimg{background:linear-gradient(155deg,#FFFFFF,#EDF1F7);box-shadow:0 36px 80px rgba(0,0,0,.45)}
+.v2 .tip{background:rgba(255,198,41,.1);border:0;border-left:8px solid var(--accent);border-radius:18px;padding:26px 32px}
+.v2 .tip .lab{color:var(--accent);font-size:22px}.v2 .tip .tt{color:#fff;font-size:33px}
+/* karşılaştırma ve bilgi kartları */
+.v2 .bottom{color:var(--mist)}
+.v2 .grid .card{background:rgba(255,255,255,.065);border:1.5px solid rgba(255,255,255,.15)}
+.v2 .grid .code{color:var(--accent)}.v2 .ctext{color:#E3EAF5}.v2 .note{color:var(--mist)}
+/* kapak slaytı */
+.v2 .swipe{right:56px;bottom:40px;height:64px;padding:0 28px;border-radius:999px;background:var(--accent);color:#14171C}
+/* son slayt (sarı) */
+#post.v2.t-yellow{background:linear-gradient(160deg,#FFD85C 0%,#FFC629 46%,#EFAE00 100%);color:#0E1B33}
+#post.v2.t-yellow::before{background-image:repeating-linear-gradient(-45deg,rgba(14,27,51,.05) 0 3px,transparent 3px 34px);background-size:auto;-webkit-mask-image:none;mask-image:none}
+#post.v2.t-yellow::after{background:repeating-linear-gradient(-45deg,#0E1B33 0 22px,var(--accent) 22px 44px)}
+.v2.t-yellow h1{color:#0E1B33;text-shadow:none}
+.v2.t-yellow .kicker{color:#0E1B33}.v2.t-yellow .kicker::before{background:#0E1B33}
+.v2.t-yellow .lead{color:#1F2937;font-size:38px}
+.v2.t-yellow .tag{background:#0E1B33;border-color:#0E1B33;color:#fff}
+.v2.t-yellow .act{background:#0E1B33;color:#fff;height:78px;padding:0 34px;font-size:32px;box-shadow:0 14px 30px rgba(60,40,0,.25)}
+.v2.t-yellow .card{border-radius:30px;padding:36px 40px;box-shadow:0 34px 70px rgba(80,50,0,.3)}
+.v2.t-yellow .card .l1{font-size:46px}.v2.t-yellow .card .l2{font-size:34px}.v2.t-yellow .card .l3{font-size:31px}
+.v2.t-yellow .foot{background:#0E1B33;border-top:0}
+{% endif %}
 </style>
 </head>
 <body>
-<div id="post" class="t-{{ theme }}">
+<div id="post" class="t-{{ theme }}{% if gorunum == 'v2' %} v2{% endif %}">
 {% block deco %}{% endblock %}
 <div class="top"><img class="logo" src="{{ logo }}" alt="Tuzla Hırdavat"><span class="tag">{{ tag }}</span></div>
 {% block content %}{% endblock %}

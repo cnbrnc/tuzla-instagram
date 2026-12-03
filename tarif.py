@@ -196,7 +196,7 @@ def main():
             "group": sen.get("group", "mizah"), "kanca_kalibi": "musteri-tarifi", "tag": sen.get("tag", "POV: HIRDAVATÇISIN"),
             "baslik": sen["baslik"], "gaglar": gaglar, "uzat": uzat, "kart": round(kart, 3), "bg_gecis": 999,
             "sahneler": sen["sahneler"], "ses_dosya": os.path.relpath(ses, ROOT), "seslendirme": ("gercek" if kayit else "yok" if sessiz else "yapay"),
-            "kapanis_k": sen.get("kapanis_k", "SEN TARİF ET"), "search_code": sen.get("kapanis", "BİZ BULURUZ"),
+            "kapanis_tur": "slogan", "kapanis_k": sen.get("kapanis_k", "SEN TARİF ET"), "search_code": sen.get("kapanis", "BİZ BULURUZ"),
             "kapak_ms": int(sen.get("kapak_ms", 1500)), "caption": sen["caption"], "kaynak": sen.get("kaynak", ""),
             "kaynak_video": sen.get("kaynak_video", "")}
     # zemin sahnelerinin süresi: her espri bir sahne, sonuncusu videonun sonuna kadar

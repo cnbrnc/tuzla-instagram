@@ -63,7 +63,7 @@ def main():
             "kanca_kalibi": "siralama", "tag": sen.get("tag", "HIRDAVAT HÂLLERİ"), "ust": sen["ust"], "baslik": sen["baslik"],
             "satirlar": satirlar, "damga": sen.get("damga"), "damga_t": round(damga_t, 3), "uzat": uzat, "kart": round(kart, 3),
             "bg_gecis": 999, "sahneler": sen["sahneler"], "ses_dosya": os.path.relpath(ses, ROOT),
-            "kapanis_k": sen.get("kapanis_k", "SEN TARİF ET"), "search_code": sen.get("kapanis", "BİZ BULURUZ"),
+            "kapanis_tur": "slogan", "kapanis_k": sen.get("kapanis_k", "SEN TARİF ET"), "search_code": sen.get("kapanis", "BİZ BULURUZ"),
             "kapak_ms": int(sen.get("kapak_ms", 1500)), "caption": sen["caption"], "kaynak": sen.get("kaynak", ""),
             "kaynak_video": sen.get("kaynak_video", "")}
     json.dump({"hafta": "taslak", "taslak": sen.get("taslak", ""), "posts": [post]}, open(sys.argv[2], "w", encoding="utf-8"), ensure_ascii=False, indent=1)
