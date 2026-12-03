@@ -1,0 +1,94 @@
+{
+ "id": "anlat-pul-cesitleri-eleven",
+ "taslak": "3 Aralık 2026: kaydırmalının sesli anlatımlı videosu (Pul pul değildir); onay bekliyor — ElevenLabs sesiyle (Orcun Togan, eleven_v4; iki okumanın en temiz yarıları birleştirildi). ÜCRETSİZ PLANLA ÜRETİLDİ: ticari kullanım hakkı yok, bu ses dosyasıyla YAYINLANMAZ; ücretli plana geçilince ses yeniden üretilir.",
+ "kaynak_hafta": "weeks/2026-12-07.json",
+ "kaynak_id": "2026-12-10-ipucu-pul-cesitleri",
+ "ses_adi": "st6",
+ "hiz": 1.18,
+ "anlatim": [
+  {
+   "ses": "Pul pul değildir. Hangisi nereye takılır?",
+   "yazi": "Düz, geniş, yaylı, tırtıllı: hangisi nerede?",
+   "cizim": false
+  },
+  {
+   "ses": "Düz pul yükü yayar, yüzeyi korur.",
+   "yazi": "Yükü yayar, yüzeyi korur.",
+   "not": "Cıvatayla aynı ölçü: M10 cıvataya M10 pul."
+  },
+  {
+   "ses": "Geniş pul, ahşap ve sac gibi yumuşak yüzeyler içindir.",
+   "yazi": "Ahşap, sac, plastik: yükü geniş alana yayar.",
+   "not": "Halk arasında “şase pulu” da denir."
+  },
+  {
+   "ses": "Yaylı pul, titreşimli yerde somunun gevşemesini zorlaştırır.",
+   "yazi": "Yay gibi gerer; titreşimli yerde kullanılır.",
+   "not": "Ağır titreşimde fiberli somun: DIN 985."
+  },
+  {
+   "ses": "Tırtıllı pul dişleriyle yüzeye tutunur. Topraklamada da kullanılır.",
+   "yazi": "Dişleri yüzeye tutunur; topraklamada da kullanılır.",
+   "not": "A tipi dıştan, J tipi içten tırtıllı."
+  }
+ ],
+ "kapanis": {
+  "yazi": [
+   "Kaydet,",
+   "siparişte aç."
+  ],
+  "ses": "Kaydet, siparişte aç. Ustana da gönder."
+ },
+ "search_code": "DIN 125",
+ "sahneler": [
+  {
+   "file": "work/stok/pixabay-4729.mp4",
+   "url": "https://pixabay.com/videos/id-4729/",
+   "start": 0.5,
+   "x": 0.4,
+   "sure": 8.0
+  },
+  {
+   "file": "work/stok/pixabay-73875.mp4",
+   "url": "https://pixabay.com/videos/id-73875/",
+   "start": 0.5,
+   "x": 0.5
+  }
+ ],
+ "kaynak": "10 Aralık 2026 için planlı 'Pul pul değildir' kaydırmalısı (doğrulanmış içerik; ürün fotoğrafları siteden). Ses yapay (Supertonic st6), yazıya dökülerek denetlendi.",
+ "kaynak_video": "Pixabay 4729 (pullu vida takan el), Pixabay 73875 (cıvata kutuları).",
+ "caption": "Pul çeşitleri: düz pul DIN 125, geniş pul DIN 9021, yaylı pul DIN 127, tırtıllı pul DIN 6798. Hangisi nerede kullanılır, 30 saniyede. 🔩\n\n💾 Kaydet, siparişte aç.\n📤 Ustana gönder.\n➕ Takip et: her hafta yeni usta bilgisi.\n🔎 Sitede “DIN 125” arat\n🛒 tuzlahirdavat.com.tr\n✉️ Sipariş: satis5@tuzlacivata.com.tr\n📞 0542 189 02 69\n\n#pul #bağlantıelemanları #din125 #imalat #tuzlahırdavat",
+ "seslendirme": "elevenlabs-ucretsiz-plan",
+ "hazir_ses": {
+  "dosya": "work/ses/eleven/pul/c.mp3",
+  "ses": "Orcun Togan (c9eIhSvMHBxtYhLX4oBt)",
+  "model": "eleven_v4",
+  "metin": "[mischievously] Pul pul değildir. [curious] Hangisi nereye takılır? [pause] [confident] Düz pul yükü yayar, yüzeyi korur. [pause] Geniş pul; ahşap ve sac gibi yumuşak yüzeyler içindir. [pause] Yaylı pul, titreşimli yerde somunun gevşemesini zorlaştırır. [pause] Tırtıllı pul dişleriyle yüzeye tutunur. Topraklamada da kullanılır. [pause] [warmly] Kaydet, siparişte aç. Ustana da gönder.",
+  "bolumler": [
+   [
+    0.0,
+    2.92
+   ],
+   [
+    3.53,
+    5.57
+   ],
+   [
+    6.17,
+    9.43
+   ],
+   [
+    10.02,
+    13.53
+   ],
+   [
+    14.08,
+    17.65
+   ],
+   [
+    18.18,
+    20.87
+   ]
+  ]
+ }
+}

@@ -10,6 +10,8 @@ Senaryo: {"id", "kaynak_hafta": "weeks/....json", "kaynak_id": "<kaydırmalını
 "ses": o sayfada okunacak cümle (konuşma diliyle; kısaltma ve sembol yazma, bkz. ROBOT.md "sesli kısa ders").
 "cizim": false → o slaytın çizimi videoda gösterilmez (zemin görüntüsü konuyu zaten gösteriyorsa).
 "yazi": ekranda görünecek kısa metin (verilmezse slaytın metni); "not": usta notu (verilmezse slaytınki; "" gizler).
+Hazır seslendirme (ör. ElevenLabs'ten tek parça kayıt): "hazir_ses": {"dosya": "work/ses/...mp3", "bolumler": [[t0, t1], ...]};
+bölümler sırayla her slaytın anlatımı ve en sonda kapanıştır (python3 hazir.py ile çıkar). Kayıt kesilmeden çalar; sayfalar bu zamanlara oturur.
 Desteklenen slaytlar: slide_kapak, slide_madde, slide_tablo. slide_cta atlanır; yerine "Kaydet / Ustana gönder" sahnesi gelir.
 """
 import json
@@ -44,7 +46,23 @@ def main():
     gecis, zil = ton([330, 495], 0.12, 0.03, 0.4), ton([1318.5, 1975.5, 2637], 0.7, 0.16, 0.5)
     olay, sayac = [], [0]
 
+    hazir = sen.get("hazir_ses")
+    if hazir:
+        import subprocess
+        wav = os.path.join(d, "hazir.wav")
+        subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", os.path.join(ROOT, hazir["dosya"]), "-ac", "1", "-ar", str(SR), wav], check=True)
+        olay.append((0.12, oku(wav), 1.0))
+        bolumler = [(x + 0.12, y + 0.12) for x, y in hazir["bolumler"]]
+
     def konus(a, t, efekt=None):
+        if hazir:                          # hazır kayıt: zaman kayıttan gelir; t yok sayılır, efekt kısık çalar
+            t0, t1 = bolumler[sayac[0]]
+            sayac[0] += 1
+            if efekt:
+                olay.append((t0 - 0.3, efekt, 0.4))
+            # sayfa, sıradaki anlatım başlamadan 0,3 sn önce değişir
+            sonraki = bolumler[sayac[0]][0] - 0.3 if sayac[0] < len(bolumler) else t1
+            return max(t1, sonraki) - float(a.get("bekle", 0.35)) if sayac[0] < len(bolumler) else t1
         sayac[0] += 1
         dosya = os.path.join(d, "%02d.wav" % sayac[0])
         sure, duyulan, tam = seslendir_denetimli(ses_adi, a["ses"], dosya, float(a.get("hiz", hiz)), beklenen=a.get("beklenen"))
@@ -97,7 +115,7 @@ def main():
             "group": sen.get("group", "bilgi"), "kanca_kalibi": "kaydirmali-anlatim", "tag": sen.get("tag", "USTA İPUCU"),
             "kapak": kapak, "sayfalar": sayfalar, "kapanis": k, "uzat": uzat, "kart": round(kart, 3),
             "bg_gecis": round(kapak["s1"] - 0.1, 3), "sahneler": sen["sahneler"],
-            "ses_dosya": os.path.relpath(ses, ROOT), "seslendirme": "yapay",
+            "ses_dosya": os.path.relpath(ses, ROOT), "seslendirme": sen.get("seslendirme", "yapay"),
             "search_code": sen["search_code"], "kapanis_k": sen.get("kapanis_k", "SİTEDE ARAT"),
             "kapak_ms": int(sen.get("kapak_ms", 1200)), "caption": sen["caption"], "kaynak": sen.get("kaynak", ""),
             "kaynak_video": sen.get("kaynak_video", ""), "kaynak_kaydirmali": sen.get("kaynak_id", "")}

@@ -1,0 +1,98 @@
+{
+ "id": "anlat-civata-okuma-eleven",
+ "taslak": "3 Aralık 2026: kaydırmalının sesli anlatımlı videosu (M8 × 40 · 8.8 ne demek?); onay bekliyor — ElevenLabs sesiyle (Orcun Togan, eleven_v4). ÜCRETSİZ PLANLA ÜRETİLDİ: ticari kullanım hakkı yok, bu ses dosyasıyla YAYINLANMAZ; ücretli plana geçilince ses yeniden üretilir.",
+ "kaynak_hafta": "weeks/2026-11-16.json",
+ "kaynak_id": "2026-11-19-ipucu-civata-okuma",
+ "ses_adi": "st6",
+ "hiz": 1.18,
+ "anlatim": [
+  {
+   "ses": "Cıvatanın üstünde yazan bu sayılar ne demek?",
+   "yazi": "Siparişte en çok karışan 4 bilgi."
+  },
+  {
+   "ses": "Baştaki sayı dişin çapı: sekiz milimetre.",
+   "beklenen": "Baştaki sayı dişin çapı 8 milimetre.",
+   "yazi": "Dişin dış çapı: 8 mm.",
+   "not": "Kumpasta 7,8–7,9 mm çıkması normal."
+  },
+  {
+   "ses": "Diş adımı, iki diş arasındaki mesafe. Yazmıyorsa normal diştir.",
+   "yazi": "İki diş tepesi arası mesafe. Yazmıyorsa normal diş: M8'de 1,25 mm.",
+   "not": "İnce diş M8×1 diye yazılır."
+  },
+  {
+   "ses": "Kırk, cıvatanın boyu. Başın altından uca kadar ölçülür.",
+   "beklenen": "40, cıvatanın boyu. Başın altından uca kadar ölçülür.",
+   "yazi": "Baş altından uca kadar: 40 mm.",
+   "not": "Havşa başlıda başın üstünden ölçülür."
+  },
+  {
+   "ses": "Sekiz sekiz, dayanım sınıfı. Sayı büyüdükçe cıvata güçlenir.",
+   "beklenen": "8 8, dayanım sınıfı. Sayı büyüdükçe cıvata güçlenir.",
+   "baslik": [
+    "Dayanım sınıfı"
+   ],
+   "yazi": "İlk sayı × 100 = çekme dayanımı: 800 N/mm².",
+   "not": "Paslanmazda yerini A2-70 ve A4-80 alır."
+  }
+ ],
+ "kapanis": {
+  "yazi": [
+   "Kaydet,",
+   "lazım olur."
+  ],
+  "ses": "Kaydet, lazım olur. Ustana da gönder."
+ },
+ "search_code": "DIN 933",
+ "sahneler": [
+  {
+   "file": "work/stok/pexels-9808561.mp4",
+   "url": "https://www.pexels.com/video/9808561/",
+   "start": 0.5,
+   "x": 0.5,
+   "sure": 8.0
+  },
+  {
+   "file": "work/dukkan/d-3602.mp4",
+   "start": 0.3,
+   "hiz": 0.7
+  }
+ ],
+ "kaynak": "19 Kasım 2026'da yayınlanan 'M8 × 40 · 8.8 ne demek?' kaydırmalısı (doğrulanmış içerik). Ses yapay (Supertonic st6), yazıya dökülerek denetlendi.",
+ "kaynak_video": "Pexels 9808561 (cıvatalar), kullanıcının kendi depo çekimi (3602).",
+ "caption": "Cıvata ölçüsü nasıl okunur? M8 × 40 · 8.8: çap, diş adımı, boy ve dayanım sınıfı, 30 saniyede. 📏\n\nSipariş verirken ölçüyü doğru yazmak, yanlış ürünle zaman kaybetmemek demek.\n\n💾 Kaydet, lazım olur.\n📤 Ustana gönder.\n➕ Takip et: her hafta yeni usta bilgisi.\n🔎 Sitede “DIN 933” arat\n🛒 tuzlahirdavat.com.tr\n✉️ Sipariş: satis5@tuzlacivata.com.tr\n📞 0542 189 02 69\n\n#cıvata #bağlantıelemanları #paslanmazcıvata #usta #tuzlahırdavat",
+ "seslendirme": "elevenlabs-ucretsiz-plan",
+ "hazir_ses": {
+  "dosya": "work/ses/eleven/civata/a.mp3",
+  "metin": "[curious] Cıvatanın üstünde yazan bu sayılar ne demek? [pause] [confident] Baştaki sayı dişin çapı: 8 milimetre. [pause] Sonraki, diş adımı: iki diş arasındaki mesafe. Yazmıyorsa normal diştir. [pause] 40, cıvatanın boyu. Başın altından uca kadar ölçülür. [pause] 8.8 ise dayanım sınıfı. Sayı büyüdükçe cıvata güçlenir. [pause] [warmly] Kaydet, lazım olur. Ustana da gönder.",
+  "bolumler": [
+   [
+    0.0,
+    2.48
+   ],
+   [
+    3.07,
+    5.65
+   ],
+   [
+    6.1,
+    10.92
+   ],
+   [
+    11.35,
+    14.82
+   ],
+   [
+    15.21,
+    19.33
+   ],
+   [
+    19.76,
+    22.14
+   ]
+  ],
+  "ses": "Orcun Togan (c9eIhSvMHBxtYhLX4oBt)",
+  "model": "eleven_v4"
+ }
+}
