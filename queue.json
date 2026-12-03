@@ -194,7 +194,118 @@
   "cuma": "reels_yd",
   "stil": "sinematik"
  },
- "reels_bil": [],
+ "reels_bil": [
+  {
+   "key": "usta-anahtar-agzi",
+   "format": "reel",
+   "template": "reel_ders",
+   "stil": "sinematik",
+   "group": "bilgi",
+   "tag": "USTA BİLGİSİ",
+   "kanca_kalibi": "soru-secenek",
+   "search_code": "DIN 933",
+   "kapak_ms": 1500,
+   "medya": "posts/ek/usta-anahtar-agzi",
+   "taslak": "taslak/ders/anahtar-agzi.json",
+   "seslendirme": "yapay (Supertonic st6; yayınlanabilir)",
+   "yeni_ses": {
+    "senaryo": "taslak/ders/anahtar-agzi-eleven.senaryo.json",
+    "kosul": "ElevenLabs hesabı ücretli plandaysa (account_get_usage: tier != free) ses o planla YENİDEN üretilir, video yeniden kurulur ve bu dosyanın yerine konur. Ücretsiz planda üretilmiş ses yayınlanmaz."
+   },
+   "kaynak": "Anahtar ağzı ölçüleri: TorqBolt 'ISO vs DIN across flats' tablosu: M6 10, M8 13, M10 17 (DIN) / 16 (ISO), M12 19 (DIN) / 18 (ISO) (3 Aralık 2026'da doğrulandı). Videodaki M12 değeri DIN ölçüsüdür; açıklamada ISO farkı yazıyor. Ses yapay (Supertonic st6), yazıya dökülerek denetlendi.",
+   "kaynak_video": "Pexels 8447827 (cıvata alan el), kullanıcının kendi depo çekimi (3601).",
+   "caption": "M10 cıvataya kaç anahtar girer: 17 mi, 16 mı? İkisi de doğru olabilir. 🔧\n\nEski DIN 933 cıvatada 17, yeni ISO 4017 cıvatada 16 mm. Aynı fark M12 (19 / 18), M14 (22 / 21) ve M22'de (32 / 34) de var. M6 10, M8 13, M16 24 mm.\n\n💾 Kaydet, tezgâhta lazım olur.\n📤 Ustana gönder.\n➕ Takip et: her hafta yeni usta bilgisi.\n🔎 Sitede “DIN 933” arat\n🛒 tuzlahirdavat.com.tr\n✉️ Sipariş: satis5@tuzlacivata.com.tr\n📞 0542 189 02 69\n\n#cıvata #anahtarölçüsü #bağlantıelemanları #usta #tuzlahırdavat",
+   "not": "3 Aralık 2026: kullanıcı \"bu videoları gelecek plana al, araya sokmadan sonrakilere\" dedi. Pazartesi Reels yerine sırayla çıkar; Pazar onay mesajında gösterilir."
+  },
+  {
+   "key": "anlat-pul-cesitleri",
+   "format": "reel",
+   "template": "reel_anlat",
+   "stil": "sinematik",
+   "group": "bilgi",
+   "tag": "USTA İPUCU",
+   "kanca_kalibi": "kaydirmali-anlatim",
+   "search_code": "DIN 125",
+   "kapak_ms": 1200,
+   "medya": "posts/ek/anlat-pul-cesitleri",
+   "taslak": "taslak/anlat/pul-cesitleri.json",
+   "seslendirme": "yapay (Supertonic st6; yayınlanabilir)",
+   "yeni_ses": {
+    "senaryo": "taslak/anlat/pul-cesitleri-eleven.senaryo.json",
+    "kosul": "ElevenLabs hesabı ücretli plandaysa (account_get_usage: tier != free) ses o planla YENİDEN üretilir, video yeniden kurulur ve bu dosyanın yerine konur. Ücretsiz planda üretilmiş ses yayınlanmaz."
+   },
+   "kaynak": "10 Aralık 2026 için planlı 'Pul pul değildir' kaydırmalısı (doğrulanmış içerik; ürün fotoğrafları siteden). Ses yapay (Supertonic st6), yazıya dökülerek denetlendi.",
+   "kaynak_video": "Pixabay 4729 (pullu vida takan el), Pixabay 73875 (cıvata kutuları).",
+   "caption": "Pul çeşitleri: düz pul DIN 125, geniş pul DIN 9021, yaylı pul DIN 127, tırtıllı pul DIN 6798. Hangisi nerede kullanılır, 30 saniyede. 🔩\n\n💾 Kaydet, siparişte aç.\n📤 Ustana gönder.\n➕ Takip et: her hafta yeni usta bilgisi.\n🔎 Sitede “DIN 125” arat\n🛒 tuzlahirdavat.com.tr\n✉️ Sipariş: satis5@tuzlacivata.com.tr\n📞 0542 189 02 69\n\n#pul #bağlantıelemanları #din125 #imalat #tuzlahırdavat",
+   "not": "3 Aralık 2026: kullanıcı \"bu videoları gelecek plana al, araya sokmadan sonrakilere\" dedi. Pazartesi Reels yerine sırayla çıkar; Pazar onay mesajında gösterilir."
+  },
+  {
+   "key": "usta-kilavuz-matkabi",
+   "format": "reel",
+   "template": "reel_ders",
+   "stil": "sinematik",
+   "group": "bilgi",
+   "tag": "USTA BİLGİSİ",
+   "kanca_kalibi": "soru-secenek",
+   "search_code": "kılavuz",
+   "kapak_ms": 1500,
+   "medya": "posts/ek/usta-kilavuz-matkabi",
+   "taslak": "taslak/ders/kilavuz-matkabi.json",
+   "seslendirme": "yapay (Supertonic st6; yayınlanabilir)",
+   "yeni_ses": {
+    "senaryo": "taslak/ders/kilavuz-matkabi-eleven.senaryo.json",
+    "kosul": "ElevenLabs hesabı ücretli plandaysa (account_get_usage: tier != free) ses o planla YENİDEN üretilir, video yeniden kurulur ve bu dosyanın yerine konur. Ücretsiz planda üretilmiş ses yayınlanmaz."
+   },
+   "kaynak": "Kılavuz ön delik çapları (normal diş): M6×1 → 5,0; M8×1,25 → 6,8; M10×1,5 → 8,5; M12×1,75 → 10,2 mm. Kural: anma çapı eksi diş adımı. 3 Aralık 2026'da yayınlanan 'Kılavuzdan önce hangi matkap?' kaydırmalısındaki doğrulanmış değerler (weeks/2026-11-30.json). Ses yapay (Supertonic st6), yazıya dökülerek denetlendi.",
+   "kaynak_video": "Pexels 8926451 (metale giren matkap), Pexels 4941356 (eldivenli elle delme).",
+   "caption": "M8 kılavuz çekmeden önce kaç mm matkapla delinir? 8 değil, 6,8 mm. 🔩\n\nKural: anma çapı eksi diş adımı. M6 için 5,0 · M8 için 6,8 · M10 için 8,5 · M12 için 10,2 mm (normal diş).\n\n💾 Kaydet, tezgâhta lazım olur.\n📤 Ustana gönder.\n➕ Takip et: her hafta yeni usta bilgisi.\n🔎 Sitede “kılavuz” arat\n🛒 tuzlahirdavat.com.tr\n✉️ Sipariş: satis5@tuzlacivata.com.tr\n📞 0542 189 02 69\n\n#kılavuz #matkapucu #diş #torna #tuzlahırdavat",
+   "not": "3 Aralık 2026: kullanıcı \"bu videoları gelecek plana al, araya sokmadan sonrakilere\" dedi. Pazartesi Reels yerine sırayla çıkar; Pazar onay mesajında gösterilir."
+  },
+  {
+   "key": "anlat-civata-okuma",
+   "format": "reel",
+   "template": "reel_anlat",
+   "stil": "sinematik",
+   "group": "bilgi",
+   "tag": "USTA İPUCU",
+   "kanca_kalibi": "kaydirmali-anlatim",
+   "search_code": "DIN 933",
+   "kapak_ms": 1200,
+   "medya": "posts/ek/anlat-civata-okuma",
+   "taslak": "taslak/anlat/civata-okuma.json",
+   "seslendirme": "yapay (Supertonic st6; yayınlanabilir)",
+   "yeni_ses": {
+    "senaryo": "taslak/anlat/civata-okuma-eleven.senaryo.json",
+    "kosul": "ElevenLabs hesabı ücretli plandaysa (account_get_usage: tier != free) ses o planla YENİDEN üretilir, video yeniden kurulur ve bu dosyanın yerine konur. Ücretsiz planda üretilmiş ses yayınlanmaz."
+   },
+   "kaynak": "19 Kasım 2026'da yayınlanan 'M8 × 40 · 8.8 ne demek?' kaydırmalısı (doğrulanmış içerik). Ses yapay (Supertonic st6), yazıya dökülerek denetlendi.",
+   "kaynak_video": "Pexels 9808561 (cıvatalar), kullanıcının kendi depo çekimi (3602).",
+   "caption": "Cıvata ölçüsü nasıl okunur? M8 × 40 · 8.8: çap, diş adımı, boy ve dayanım sınıfı, 30 saniyede. 📏\n\nSipariş verirken ölçüyü doğru yazmak, yanlış ürünle zaman kaybetmemek demek.\n\n💾 Kaydet, lazım olur.\n📤 Ustana gönder.\n➕ Takip et: her hafta yeni usta bilgisi.\n🔎 Sitede “DIN 933” arat\n🛒 tuzlahirdavat.com.tr\n✉️ Sipariş: satis5@tuzlacivata.com.tr\n📞 0542 189 02 69\n\n#cıvata #bağlantıelemanları #paslanmazcıvata #usta #tuzlahırdavat",
+   "not": "3 Aralık 2026: kullanıcı \"bu videoları gelecek plana al, araya sokmadan sonrakilere\" dedi. Pazartesi Reels yerine sırayla çıkar; Pazar onay mesajında gösterilir."
+  },
+  {
+   "key": "usta-sekiz-sekiz",
+   "format": "reel",
+   "template": "reel_ders",
+   "stil": "sinematik",
+   "group": "bilgi",
+   "tag": "USTA BİLGİSİ",
+   "kanca_kalibi": "soru-secenek",
+   "search_code": "DIN 933",
+   "kapak_ms": 1500,
+   "medya": "posts/ek/usta-sekiz-sekiz",
+   "taslak": "taslak/ders/sekiz-sekiz.json",
+   "seslendirme": "yapay (Supertonic st6; yayınlanabilir)",
+   "yeni_ses": {
+    "senaryo": "taslak/ders/sekiz-sekiz-eleven.senaryo.json",
+    "kosul": "ElevenLabs hesabı ücretli plandaysa (account_get_usage: tier != free) ses o planla YENİDEN üretilir, video yeniden kurulur ve bu dosyanın yerine konur. Ücretsiz planda üretilmiş ses yayınlanmaz."
+   },
+   "kaynak": "Mukavemet sınıfı (ISO 898-1): ilk sayı × 100 = çekme dayanımı (N/mm²); iki sayının çarpımı × 10 = akma dayanımı. 8.8 → 800 / 640; 4.6 → 400; 10.9 → 1000; 12.9 → 1200. 19 Kasım 2026'da yayınlanan 'M8 × 40 · 8.8 ne demek?' kaydırmalısındaki doğrulanmış bilgi. Ses yapay (Supertonic st6), yazıya dökülerek denetlendi.",
+   "kaynak_video": "Pexels 9373200 (lokmayla sıkılan cıvata), Pixabay 73875 (cıvata kutuları).",
+   "caption": "Cıvatanın başındaki 8.8 ne demek? Çap değil, dayanım sınıfı. 💪\n\nİlk sayı × 100 = çekme dayanımı (800 N/mm²). İki sayının çarpımı × 10 = akma dayanımı (640 N/mm²). 4.6 → 400, 10.9 → 1000, 12.9 → 1200 N/mm².\n\n💾 Kaydet, lazım olur.\n📤 Ustana gönder.\n➕ Takip et: her hafta yeni usta bilgisi.\n🔎 Sitede “DIN 933” arat\n🛒 tuzlahirdavat.com.tr\n✉️ Sipariş: satis5@tuzlacivata.com.tr\n📞 0542 189 02 69\n\n#cıvata #mukavemet #bağlantıelemanları #imalat #tuzlahırdavat",
+   "not": "3 Aralık 2026: kullanıcı \"bu videoları gelecek plana al, araya sokmadan sonrakilere\" dedi. Pazartesi Reels yerine sırayla çıkar; Pazar onay mesajında gösterilir."
+  }
+ ],
  "reels_yd": [
   {
    "key": "yd-kesme-taslama",

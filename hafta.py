@@ -17,6 +17,8 @@ Slotlar (hepsi 10:00):
 queue.json içindeki "reels_slotlari" ayarı varsa ve HAFTA onun "baslangic" tarihinden önce değilse,
 Pazartesi ve Cuma Reels'i ayarda yazan listelerin ilk öğesinden alınır
 (4 Ocak 2027'den itibaren: Pazartesi reels_bil "Bil bakalım", Cuma reels_yd "Yanlış / doğru").
+Öğede "medya" varsa (posts/ek/… altında bitmiş video) video yeniden üretilmez; out/<HAFTA>/ klasörüne kopyalanır
+ve gönderi "hazir": true ile yazılır (reel.py atlar).
 Ayarda "stil" varsa (sinematik) yeni türlerin gönderilerine yazılır. Öğede bg_video.url varsa stok görüntü
 work/stok/ klasörüne indirilir; indirilemezse uyarı verilir ve gönderi kodla üretilmiş sahneyle hazırlanır.
 
@@ -27,6 +29,7 @@ Bir sorun varsa (kuyruk boş, ürün stokta yok, sayfa açılmadı) açıklayıp
 import datetime as dt
 import json
 import os
+import shutil
 import subprocess
 import sys
 
@@ -140,7 +143,17 @@ def main():
                 ses_i += 1
             if hikaye_saati:
                 post["hikaye"] = hikaye_saati
-            if post["template"] != "reel" and rs.get("stil") and hafta >= rs.get("baslangic", "9999"):
+            if item.get("medya"):
+                # Bitmiş, onaylı video (posts/ek/…): yeniden üretilmez, out/<HAFTA>/ klasörüne kopyalanır
+                cikis = os.path.join(ROOT, "out", hafta)
+                os.makedirs(cikis, exist_ok=True)
+                for son in (".mp4", "-kapak.jpg"):
+                    kaynak = os.path.join(ROOT, item["medya"] + son)
+                    if not os.path.exists(kaynak):
+                        fail("dosya yok: %s%s" % (item["medya"], son))
+                    shutil.copy2(kaynak, os.path.join(cikis, post["id"] + son))
+                post["hazir"] = True
+            elif post["template"] != "reel" and rs.get("stil") and hafta >= rs.get("baslangic", "9999"):
                 post.setdefault("stil", rs["stil"])
                 # profesyonel ses: müzik varyantı sırayla döner (a, b, c)
                 post.setdefault("muzik", muzik_sirasi[ses_i % len(muzik_sirasi)])

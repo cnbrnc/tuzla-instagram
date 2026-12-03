@@ -656,6 +656,15 @@ Kullanıcı: "Videoların devamını yap. Ek olarak kaydırmalı gönderileri de
   - **LİSANS: hesap ücretsiz planda (10.000 kredi/ay). Ücretsiz planda üretilen ses TİCARİ AMAÇLA KULLANILAMAZ ve ücretli plana geçilse bile o ses ticari kullanılamaz.** İşletme hesabında yayınlanacak her ses, ücretli plan açıkken üretilmiş olmalı. Yayından önce `account_get_usage` ile `tier` değerine bak; `free` ise ElevenLabs sesli videoyu planlama, kullanıcıya söyle. Kaynak: elevenlabs.io/docs/help-center/legal/can-i-publish-the-content-i-generate-on-the-platform
   - Her üretim kredi harcar (varsayılan 2 çekim; 260 karakter ≈ 520 kredi). Aynı metni yeniden üretme; deneme için tek video yeter.
   - Deneme: `taslak/ders/anahtar-agzi-eleven.senaryo.json` (yalnız dinleme için; yayınlanmaz).
+- **PLANA ALINDI (3 Aralık 2026, 20:46).** Kullanıcı: "Bu videoları halihazırdaki gelecek planına al, araya sokmadan sonrakilere."
+  - Beş video `queue.json → reels_bil` listesinin başında, bitmiş halde (`medya`: `posts/ek/…`). Planlı hiçbir gönderi değişmedi; Aralık ve Ocak'ın planlı üç ek videosu yerinde.
+  - **Pazartesi 10:00 Reels yerine sırayla çıkarlar** (o haftalar için yeni "Bil bakalım" üretme): 4 Ocak "M10'a kaç anahtar?" · 11 Ocak "Pul pul değildir" (anlatımlı) · 18 Ocak "M8 kılavuza kaç matkap?" · 25 Ocak "M8 × 40 · 8.8 ne demek?" (anlatımlı) · 1 Şubat "8.8 ne demek?". Liste boşalınca Pazartesi yine "Bil bakalım"a döner.
+  - `hafta.py` `medya` yazan Reels öğesini yeniden üretmez; dosyayı `out/<HAFTA>/` klasörüne kopyalar ve gönderiyi `"hazir": true` yazar. Sonrası öbür gönderilerle aynı (`planla.py kopyala`, `json`, `durum`).
+  - **Onay yine şart:** 3 Ocak'tan itibaren Pazar mesajında haftanın Pazartesi videosu olarak göster ve videoyu gönder. Kullanıcı istemezse o hafta "Bil bakalım" üret; öğe listede kalır.
+  - **Ses kuralı:** `posts/ek/` altındaki dosyalar eski sesle (Supertonic; yayınlanabilir). Kullanıcı yeni sesi (ElevenLabs) istiyor. Her Pazar, sıradaki videoyu göstermeden önce `account_get_usage` çağır:
+    - `tier` ücretliyse: öğedeki `yeni_ses.senaryo` dosyasındaki metinle sesi **o planla yeniden üret** (`hazir_ses.metin`), `hazir.py` ile böl, videoyu yeniden kur, `posts/ek/` altındaki dosyanın yerine koy, kullanıcıya yeni sesli hali göster. Ücretsiz planda üretilmiş eski kayıtları (`work/ses/eleven/`) kullanma.
+    - `tier` hâlâ `free` ise: eski sesli dosyayı göster ve "yeni ses için ücretli plan gerekiyor" de; hangisiyle çıkacağına kullanıcı karar verir.
+    - Yeniden kurarken stok kesit depoda yoksa `sahneler` içindeki sayfadan aynı kesiti indir; kullanıcının depo çekimi (3601, 3602) yoksa o sahneyi stok bir kesitle değiştir.
 - Sıradaki fikirler: dübel-matkap-vida eşleşmesi (üretici tablosuyla doğrulanamadı; doğrulanmadan yapma), diş adımı (normal / ince), A2/A4, somun çeşitleri ve DIN numaraları kaydırmalılarının videosu.
 
 ### Adımlar
