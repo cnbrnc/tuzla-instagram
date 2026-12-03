@@ -1,0 +1,80 @@
+{
+ "id": "ders-anahtar-agzi",
+ "taslak": "3 Aralık 2026: seslendirmeli kısa ders (Hangi cıvataya hangi anahtar?); onay bekliyor",
+ "tag": "USTA BİLGİSİ",
+ "ses_adi": "st6",
+ "hiz": 1.2,
+ "birim": "mm",
+ "soru": {
+  "yazi": [
+   "M10'A KAÇ",
+   "ANAHTAR?"
+  ],
+  "ses": "Onluk cıvataya kaç anahtar girer?"
+ },
+ "secenek": {
+  "a": "17",
+  "b": "16",
+  "ses": "On yedi mi, on altı mı?",
+  "beklenen": "17 mi 16 mı?"
+ },
+ "hukum": {
+  "yazi": "İKİSİ DE DOĞRU",
+  "ses": "İkisi de doğru."
+ },
+ "aciklama": [
+  {
+   "a": "ESKİ · DIN 933",
+   "b": "17",
+   "ses": "Eski cıvatada on yedi numara.",
+   "beklenen": "Eski cıvatada 17 numara."
+  },
+  {
+   "a": "YENİ · ISO 4017",
+   "b": "16",
+   "ses": "Yeni cıvatada on altı numara.",
+   "beklenen": "Yeni cıvatada 16 numara."
+  }
+ ],
+ "tablo": [
+  {
+   "a": "M6",
+   "b": "10",
+   "ses": "Altılık cıvataya on anahtar."
+  },
+  {
+   "a": "M8",
+   "b": "13",
+   "ses": "Sekizlik cıvataya on üç anahtar.",
+   "beklenen": "8'lik cıvataya 13 anahtar."
+  },
+  {
+   "a": "M12",
+   "b": "19",
+   "ses": "On ikilik cıvataya on dokuz anahtar.",
+   "beklenen": "12'lik cıvataya 19 anahtar."
+  }
+ ],
+ "kapanis": {
+  "yazi": "Kaydet, lazım olur",
+  "ses": "Kaydet, lazım olur."
+ },
+ "search_code": "DIN 933",
+ "sahneler": [
+  {
+   "file": "work/stok/pexels-8447827.mp4",
+   "url": "https://videos.pexels.com/video-files/8447827/",
+   "start": 5.4,
+   "x": 0.58,
+   "sure": 6.0
+  },
+  {
+   "file": "work/dukkan/d-3601.mp4",
+   "start": 0.3,
+   "hiz": 0.7
+  }
+ ],
+ "kaynak": "Anahtar ağzı ölçüleri: TorqBolt 'ISO vs DIN across flats' tablosu: M6 10, M8 13, M10 17 (DIN) / 16 (ISO), M12 19 (DIN) / 18 (ISO) (3 Aralık 2026'da doğrulandı). Videodaki M12 değeri DIN ölçüsüdür; açıklamada ISO farkı yazıyor. Ses yapay (Supertonic st6), yazıya dökülerek denetlendi.",
+ "kaynak_video": "Pexels 8447827 (cıvata alan el), kullanıcının kendi depo çekimi (3601).",
+ "caption": "M10 cıvataya kaç anahtar girer: 17 mi, 16 mı? İkisi de doğru olabilir. 🔧\n\nEski DIN 933 cıvatada 17, yeni ISO 4017 cıvatada 16 mm. Aynı fark M12 (19 / 18), M14 (22 / 21) ve M22'de (32 / 34) de var. M6 10, M8 13, M16 24 mm.\n\n💾 Kaydet, tezgâhta lazım olur.\n📤 Ustana gönder.\n➕ Takip et: her hafta yeni usta bilgisi.\n🔎 Sitede “DIN 933” arat\n🛒 tuzlahirdavat.com.tr\n✉️ Sipariş: satis5@tuzlacivata.com.tr\n📞 0542 189 02 69\n\n#cıvata #anahtarölçüsü #bağlantıelemanları #usta #tuzlahırdavat"
+}

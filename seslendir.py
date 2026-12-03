@@ -80,6 +80,39 @@ def seslendir(ses, metin, cikti, hiz=1.0):
     return float(r.stdout.strip())
 
 
+def seslendir_denetimli(ses, metin, cikti, hiz=1.0, deneme=6, beklenen=None):
+    """Yapay ses her üretimde biraz farklı okur. En çok 'deneme' kez üretir, her birini dinle.py ile yazıya döker,
+    metne (ya da 'beklenen' yazıya; sayılar yazıya rakamla dökülür) en yakın olanı bırakır.
+    Döndürür: (süre, duyulan yazı, birebir tuttu mu)."""
+    import shutil
+    import dinle
+
+    def uzaklik(a, b):
+        onceki = list(range(len(b) + 1))
+        for i, x in enumerate(a, 1):
+            simdi = [i]
+            for j, y in enumerate(b, 1):
+                simdi.append(min(onceki[j] + 1, simdi[j - 1] + 1, onceki[j - 1] + (x != y)))
+            onceki = simdi
+        return onceki[-1]
+
+    hedef = dinle.sade(beklenen or metin)
+    en_iyi = None
+    gecici = cikti + ".deneme.wav"
+    for _ in range(deneme):
+        sure = seslendir(ses, metin, gecici, hiz)
+        duyulan = dinle.dinle(gecici)
+        u = uzaklik(dinle.sade(duyulan), hedef)
+        if en_iyi is None or u < en_iyi[0]:
+            en_iyi = (u, sure, duyulan)
+            shutil.copy(gecici, cikti)
+        if u == 0:
+            break
+    if os.path.exists(gecici):
+        os.remove(gecici)
+    return en_iyi[1], en_iyi[2], en_iyi[0] == 0
+
+
 if __name__ == "__main__":
     a = sys.argv[1:]
     if len(a) < 3:

@@ -11,8 +11,8 @@ h1.disp{font-size:210px;line-height:.86;max-width:968px}
 {% endblock %}
 {% block content %}
 <div class="body">
-{% if icon %}<div>{{ icon|safe }}</div>{% endif %}
-<h1 class="disp" data-fit data-fit-lines="2">{{ headline[0] }}{% if headline|length > 1 %}<br>{{ headline[1] }}{% endif %}</h1>
+{% if icon %}<div class="ikon">{{ icon|safe }}</div>{% endif %}
+<h1 class="disp" data-fit data-fit-lines="2"><span class="s1">{{ headline[0] }}</span>{% if headline|length > 1 %}<br><span class="s2">{{ headline[1] }}</span>{% endif %}</h1>
 <p class="lead">{{ lead }}</p>
 <div class="cards">
 {% for c in cards %}<div class="card"><span class="lab">{{ c.label }}</span><span class="ct">{{ c.title }}</span><span class="cs">{{ c.sub }}</span></div>{% endfor %}

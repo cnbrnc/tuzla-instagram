@@ -606,10 +606,31 @@ Kullanıcı: "Planlara dokunma, geleceğe kalsın." · "Görsel paylaşımlarım
 
 - **Aralık planına dokunma.** Planlı gönderilerin görseli ve videosu değiştirilmez (stok yüzünden yedekle değiştirme kuralı sürer). "Müşteri ne istiyor?" 2-4. bölüm `queue.json → ek_tarif` içinde bekler; yerlerine kullanıcı 3 Ocak'ta karar verir.
 - **Görünüş v2 (görseller):** `templates/base.html` içinde, gönderide `"gorunum": "v2"` olunca açılır. `render.py` tarihi 2027-01-01 ve sonrası olan gönderilerde, elden geçmiş şablonlar için (`urun`, `slide_kapak`, `slide_liste`, `slide_madde`, `slide_cta`, `kampanya`, `bilgi`, `karsilastirma`) kendiliğinden açar. `toplu` şablonu henüz uyarlanmadı; kullanmadan önce v2 ile bir deneme çizip bak. Eski görünüşe dönmek için gönderiye `"gorunum": "eski"` yaz.
-  - Dil: videolardaki sinematik görünüş. Koyu lacivert zemin ve spot ışığı, ince teknik ızgara, üstte sarı-siyah şerit, yarı saydam kartlar, panele oturan ürün fotoğrafı (beyaz zemin `multiply` ile kaybolur), daha büyük yazı. Son slayt sarı kalır.
+  - Dil: videolardaki sinematik görünüş. Koyu lacivert zemin ve spot ışığı, ince teknik ızgara, üstte sarı-siyah şerit, yarı saydam kartlar, panele oturan ürün fotoğrafı (beyaz zemin `multiply` ile kaybolur), daha büyük yazı. Son slayt da koyudur (aşağıdaki "kaydettiren içerik" bölümüne bak).
   - Ürün fotoğrafı beyaz zeminli değilse (koyu ya da renkli zemin) `multiply` bozar: o gönderide önizlemeye bak, gerekirse `"gorunum": "eski"` kullan.
 - **Yeni kapanış ekranı (videolar):** `templates/reel_taban.html`. Ortalanmış düzen: logo, "SİTEDE ARAT" ve harf harf yazılan arama çubuğu (`search_code`), ürün kartı (varsa), site, e-posta ve telefon rozetleri, altta "Takip et · @tuzla_civata_hirdavat". `search_code` aranacak kod değil slogansa gönderiye `"kapanis_tur": "slogan"` yaz (`tarif.py` ve `liste.py` kendisi yazar): arama çubuğu yerine büyük yazı çıkar. Eski ürün Reels'i (`reel.html`) kendi kapanışını kullanır; yeni videolarda o tür kullanılmıyor.
 - 3 Ocak 2027 onay mesajında yeni görünüşlü görselleri ve yeni kapanışlı videoları göster; kullanıcı beğenmezse söyler.
+
+### 3 Aralık 2026 (akşam): sarı ekran, kaydettiren içerik, sesli kısa ders
+
+Kullanıcı: "Şu sarı ekranı da daha profesyonel bir hale getir." · "Adam gördü mü resme ya da videoya odaklanıp kalması lazım." · "Öyle güzel bilgiler verelim ki insanlar bizi kaydetsinler." · "Çok niş, kullanışlı bilgiler." · "İnternetten bak, oradaki bilgileri kullanarak yeni görseller ve videolar yap."
+
+- **Sarı son slayt ve sarı kampanya kartı kalktı (v2).** `#post.v2.t-yellow` artık koyu lacivert, alttan sarı ışık. Son slaytta iki büyük kutu: "Kaydet" ve "Ustana gönder" (simgeli), altında cam iletişim kartı. Başlık "Sitede arat" ile başlıyorsa kod arama çubuğu içinde gösterilir (`slide_cta.html`). Kampanya kartı aynı dilde (`kampanya.html`).
+- **Yeni şablon `slide_tablo`:** kaydedilecek tablo sayfası. Alanlar: `kicker`, `headline`, `cols` (iki sütun başlığı), `birim`, `rows` [{`a`, `b`, `ek`, `vurgu`}], `not_`. Örnek: `taslak/gorunum-v2/anahtar-agzi.json` ("Hangi cıvataya hangi anahtar?", 5 sayfa; onay bekliyor).
+- **Yeni video türü `reel_ders` (sesli kısa ders):** `python3 ders.py <senaryo.json> <hafta.json>` sonra `reel.py`. Kurgu: ilk karede soru → iki seçenek → "İKİSİ DE DOĞRU" damgası → açıklama satırları → küçük tablo → "Kaydet, lazım olur" → kapanış. Yazı ve ses aynı anda gelir; zamanlar seslerin süresinden hesaplanır. Örnek: `taslak/ders/anahtar-agzi.senaryo.json` ("M10'a kaç anahtar?", 23 sn; onay bekliyor).
+  - Ses: Supertonic `st6`. `seslendir.seslendir_denetimli` her satırı en çok 6 kez üretir, `dinle.py` ile yazıya döker, en yakınını bırakır. Çıktıda "BAK" yazan satırı oku: yalnız yazım farkıysa (civata/cıvata, rakam) sorun yok; sözcük kaymışsa cümleyi değiştir.
+  - Yapay ses "Em on", "DIN", "ISO" gibi kısaltmaları ve cümle sonundaki tek sayıyı bozuyor. Usta ağzıyla yaz: "onluk cıvata", "altılık cıvataya on anahtar", "eski cıvatada on yedi numara". Kısaltma ekranda yazsın, ses söylemesin.
+- **Ses tepe sınırı:** `reel.py → ses_duzeyi_duzelt` kazançtan sonra sınırlayıcı uygular (tepe −1,5 dB'yi geçmez). Önceden +1,4 dB'ye çıkabiliyordu.
+- **İçerik kuralları (araştırmadan; 3 Aralık 2026):**
+  1. Reels'te sıralamayı izlenme süresi, beğeni ve **gönderme** (DM ile paylaşma) belirliyor; takip etmeyene ulaşmada gönderme en güçlüsü. Her bilgi içeriği "kaydet" ve "ustana gönder" diye biter.
+  2. İlk karede soru ya da iddia yazılı olur; ilk yarım saniyede hareket olur. Logoyla, selamla açılmaz.
+  3. Bilgi içeriği **bakılacak tablo** gibi olmalı (anahtar ağzı, matkap çapı, tork, dübel-matkap eşleşmesi): insan tezgâhta lazım olur diye kaydeder.
+  4. Kaydırmalıda ilk sayfa kanca, her sayfa tek fikir, son sayfa çağrı; ölçü 1080×1350.
+  5. Açıklamanın ilk cümlesi aranan sözcükleri taşır ("M10 cıvataya kaç anahtar girer"); etiket 5'te kalır.
+  6. Başkasının videosunu yeniden paylaşmak erişimi düşürür; her şey özgün üretilir.
+  - Kaynaklar: socialpilot.co/blog/instagram-reels-algorithm, metricool.com/instagram-carousels. Ölçüler: torqbolt.com (ISO vs DIN across flats).
+- **Sıradaki tablo fikirleri (yapılmadı):** kılavuz için matkap çapı (M6 → 5,0; M8 → 6,8; M10 → 8,5), dübel-matkap-vida eşleşmesi, paslanmaz A2/A4 nerede, somun-rondela DIN numaraları, cıvata kalite damgası (8.8 / 10.9 / A2-70). Her değeri yayından önce kaynakla doğrula.
+- Hiçbiri planlanmadı ("planlara dokunma"). 3 Ocak 2027 onay mesajında göster.
 
 ### Adımlar
 1. **Karne:** 3. adımdaki karneyi çıkar ve `state.json` dosyasına ekle.
@@ -679,7 +700,7 @@ Kullanıcı: "Planlara dokunma, geleceğe kalsın." · "Görsel paylaşımlarım
 - `planla.py`: Dosyaları kopyalar, Metricool isteklerini hazırlar, durumu kaydeder.
   - Önceden planlanmış haftalar için `stok`, `yedek` ve `yakala` komutları da onda.
 - `fetch_product.py`, `pick_products.py`, `tools_svg.py`: Ürün verisi, ürün adayları, cıvata çizimleri.
-- `templates/`: `urun`, `slide_liste`, `slide_kapak`, `slide_madde`, `slide_cta`, `reel`, `reel_taban`, `reel_bil`, `reel_yd`, `reel_tanitim`, `reel_fragman`, `reel_oyun`, `kampanya`, `toplu`, `bilgi`, `karsilastirma`.
+- `templates/`: `urun`, `slide_liste`, `slide_kapak`, `slide_madde`, `slide_cta`, `reel`, `reel_taban`, `reel_bil`, `reel_yd`, `reel_tanitim`, `reel_fragman`, `reel_oyun`, `kampanya`, `toplu`, `bilgi`, `karsilastirma`, `slide_tablo`, `reel_tarif`, `reel_liste`, `reel_ders`.
 - `queue.json`: İçerik kuyruğu. `state.json`: Geçmiş, karne ve ayarlar.
 - `weeks/`: Haftalık gönderi tanımları. `weeks/yedek.json`: Önceden planlanmış haftaların onaylı yedekleri.
 - `posts/`: Onaylanmış dosyalar. `posts/ek/`: sırasını bekleyen onaylı ek fragmanlar.

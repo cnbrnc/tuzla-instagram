@@ -54,7 +54,7 @@ REEL_STYLE_DEFAULT = "max-width:860px;max-height:640px;width:auto;height:auto"
 # Yeni türlerin sesi ses_tur.py ile üretilir; zamanlaması reel_bil.html ve reel_yd.html ile aynıdır.
 SOUNDS = {k: os.path.join(ROOT, "assets", "reel-ses-%s.wav" % k)
           for k in ("enerjik", "atolye", "derin", "efekt", "bil", "yd", "bil-sin", "yd-sin")}
-DEFAULT_SOUND = {"reel": "enerjik", "reel_bil": "bil", "reel_yd": "yd", "reel_tanitim": "yd", "reel_fragman": "yd", "reel_oyun": "yd", "reel_tarif": "yd", "reel_liste": "yd"}
+DEFAULT_SOUND = {"reel": "enerjik", "reel_bil": "bil", "reel_yd": "yd", "reel_tanitim": "yd", "reel_fragman": "yd", "reel_oyun": "yd", "reel_tarif": "yd", "reel_liste": "yd", "reel_ders": "yd"}
 PRO_TUR = {"reel_bil": "bil", "reel_yd": "yd", "reel_tanitim": "urun", "reel_fragman": "fragman", "reel_oyun": "urun"}      # ses_pro.py'deki zaman çizelgesi
 
 
@@ -96,7 +96,7 @@ def ses_duzeyi_duzelt(mp4, hedef=-14.0):
     fark = hedef - float(olcum[-1])
     if abs(fark) > 0.7:
         gecici = mp4 + ".ses.mp4"
-        subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", mp4, "-c:v", "copy", "-af", "volume=%.2fdB" % fark,
+        subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", mp4, "-c:v", "copy", "-af", "volume=%.2fdB,alimiter=limit=0.84:level=disabled:attack=2:release=40" % fark,
                         "-c:a", "aac", "-b:a", "192k", "-ar", "44100", gecici], check=True)
         os.replace(gecici, mp4)
         print("ses düzeyi düzeltildi: %+.1f dB" % fark)
@@ -136,7 +136,11 @@ def main():
             ctx.update(post)
             bg = post.get("bg_video") if post.get("stil") == "sinematik" and tpl != "reel" else None
             # Fragman: birden çok sahne art arda kesilir; her biri {"file", "start", "x", "pan", "hiz", "sure"}
-            sahneler = post.get("sahneler") if tpl in ("reel_fragman", "reel_tarif", "reel_liste") else None
+            sahneler = post.get("sahneler") if tpl in ("reel_fragman", "reel_tarif", "reel_liste", "reel_ders") else None
+            if tpl == "reel_ders":            # seslendirmeli kısa ders (ders.py hazırlar): zemin gerçek görüntü
+                if not sahneler:
+                    raise SystemExit("HATA: reel_ders için sahneler (zemin görüntüsü) gerekir: %s" % post["id"])
+                bg = sahneler[0]
             if tpl == "reel_liste":           # sıralama listesi (liste.py hazırlar): zemin gerçek görüntü
                 if not sahneler:
                     raise SystemExit("HATA: reel_liste için sahneler (zemin görüntüsü) gerekir: %s" % post["id"])

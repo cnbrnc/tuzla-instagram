@@ -1,0 +1,114 @@
+{
+ "hafta": "taslak",
+ "taslak": "3 Aralık 2026: seslendirmeli kısa ders (Hangi cıvataya hangi anahtar?); onay bekliyor",
+ "posts": [
+  {
+   "id": "ders-anahtar-agzi",
+   "key": "ders-anahtar-agzi",
+   "format": "reel",
+   "template": "reel_ders",
+   "stil": "sinematik",
+   "group": "bilgi",
+   "kanca_kalibi": "soru-secenek",
+   "tag": "USTA BİLGİSİ",
+   "soru": {
+    "yazi": [
+     "M10'A KAÇ",
+     "ANAHTAR?"
+    ],
+    "ses": "Onluk cıvataya kaç anahtar girer?",
+    "t0": 0.12,
+    "t1": 2.34
+   },
+   "secenek": {
+    "a": "17",
+    "b": "16",
+    "ses": "On yedi mi, on altı mı?",
+    "beklenen": "17 mi 16 mı?",
+    "t0": 2.49,
+    "t1": 4.102
+   },
+   "hukum": {
+    "yazi": "İKİSİ DE DOĞRU",
+    "ses": "İkisi de doğru.",
+    "t0": 4.552,
+    "t1": 5.931
+   },
+   "aciklama": [
+    {
+     "a": "ESKİ · DIN 933",
+     "b": "17",
+     "ses": "Eski cıvatada on yedi numara.",
+     "beklenen": "Eski cıvatada 17 numara.",
+     "t0": 6.401,
+     "t1": 8.473
+    },
+    {
+     "a": "YENİ · ISO 4017",
+     "b": "16",
+     "ses": "Yeni cıvatada on altı numara.",
+     "beklenen": "Yeni cıvatada 16 numara.",
+     "t0": 8.593,
+     "t1": 10.64
+    }
+   ],
+   "tablo": [
+    {
+     "a": "M6",
+     "b": "10",
+     "ses": "Altılık cıvataya on anahtar.",
+     "t0": 10.94,
+     "t1": 12.965
+    },
+    {
+     "a": "M8",
+     "b": "13",
+     "ses": "Sekizlik cıvataya on üç anahtar.",
+     "beklenen": "8'lik cıvataya 13 anahtar.",
+     "t0": 13.065,
+     "t1": 15.403
+    },
+    {
+     "a": "M12",
+     "b": "19",
+     "ses": "On ikilik cıvataya on dokuz anahtar.",
+     "beklenen": "12'lik cıvataya 19 anahtar.",
+     "t0": 15.503,
+     "t1": 18.094
+    }
+   ],
+   "birim": "mm",
+   "kapanis": {
+    "yazi": "Kaydet, lazım olur",
+    "ses": "Kaydet, lazım olur.",
+    "t0": 18.394,
+    "t1": 19.949
+   },
+   "uzat": 13.75,
+   "kart": 20.499,
+   "bg_gecis": 999,
+   "sahneler": [
+    {
+     "file": "work/stok/pexels-8447827.mp4",
+     "url": "https://videos.pexels.com/video-files/8447827/",
+     "start": 5.4,
+     "x": 0.58,
+     "sure": 6.0
+    },
+    {
+     "file": "work/dukkan/d-3601.mp4",
+     "start": 0.3,
+     "hiz": 0.7
+    }
+   ],
+   "ses_dosya": "work/ses/tts/ders-anahtar-agzi/karisim.wav",
+   "seslendirme": "yapay",
+   "search_code": "DIN 933",
+   "kapanis_k": "SİTEDE ARAT",
+   "kapak_ms": 1500,
+   "caption": "M10 cıvataya kaç anahtar girer: 17 mi, 16 mı? İkisi de doğru olabilir. 🔧\n\nEski DIN 933 cıvatada 17, yeni ISO 4017 cıvatada 16 mm. Aynı fark M12 (19 / 18), M14 (22 / 21) ve M22'de (32 / 34) de var. M6 10, M8 13, M16 24 mm.\n\n💾 Kaydet, tezgâhta lazım olur.\n📤 Ustana gönder.\n➕ Takip et: her hafta yeni usta bilgisi.\n🔎 Sitede “DIN 933” arat\n🛒 tuzlahirdavat.com.tr\n✉️ Sipariş: satis5@tuzlacivata.com.tr\n📞 0542 189 02 69\n\n#cıvata #anahtarölçüsü #bağlantıelemanları #usta #tuzlahırdavat",
+   "kaynak": "Anahtar ağzı ölçüleri: TorqBolt 'ISO vs DIN across flats' tablosu: M6 10, M8 13, M10 17 (DIN) / 16 (ISO), M12 19 (DIN) / 18 (ISO) (3 Aralık 2026'da doğrulandı). Videodaki M12 değeri DIN ölçüsüdür; açıklamada ISO farkı yazıyor. Ses yapay (Supertonic st6), yazıya dökülerek denetlendi.",
+   "kaynak_video": "Pexels 8447827 (cıvata alan el), kullanıcının kendi depo çekimi (3601)."
+  }
+ ]
+}

@@ -1,0 +1,144 @@
+{
+ "hafta": "taslak",
+ "taslak": "3 Aralık 2026: yeni görünüşle kaydedilecek tablo kaydırmalısı (anahtar ağzı); onay bekliyor",
+ "posts": [
+  {
+   "id": "ornek-anahtar-agzi",
+   "key": "ipucu-anahtar-agzi",
+   "group": "baglanti",
+   "format": "carousel",
+   "theme": "dark",
+   "gorunum": "v2",
+   "date": "2027-01-01",
+   "slides": [
+    {
+     "template": "slide_kapak",
+     "kicker": "USTA İPUCU · ANAHTAR ÖLÇÜSÜ",
+     "headline": [
+      "Hangi cıvataya",
+      "hangi anahtar?"
+     ],
+     "lead": "M5'ten M24'e anahtar ağzı ölçüleri. Kaydet, tezgâhta lazım olur.",
+     "illustration_file": "assets/civata-cizim.svg"
+    },
+    {
+     "template": "slide_tablo",
+     "kicker": "ALTI KÖŞE BAŞLI CIVATA",
+     "headline": [
+      "M5 – M12"
+     ],
+     "cols": [
+      "CIVATA",
+      "ANAHTAR"
+     ],
+     "birim": "mm",
+     "rows": [
+      {
+       "a": "M5",
+       "b": "8"
+      },
+      {
+       "a": "M6",
+       "b": "10"
+      },
+      {
+       "a": "M8",
+       "b": "13"
+      },
+      {
+       "a": "M10",
+       "b": "17",
+       "ek": "ISO cıvatada<br>16",
+       "vurgu": true
+      },
+      {
+       "a": "M12",
+       "b": "19",
+       "ek": "ISO cıvatada<br>18",
+       "vurgu": true
+      }
+     ]
+    },
+    {
+     "template": "slide_tablo",
+     "kicker": "ALTI KÖŞE BAŞLI CIVATA",
+     "headline": [
+      "M14 – M24"
+     ],
+     "cols": [
+      "CIVATA",
+      "ANAHTAR"
+     ],
+     "birim": "mm",
+     "rows": [
+      {
+       "a": "M14",
+       "b": "22",
+       "ek": "ISO cıvatada<br>21",
+       "vurgu": true
+      },
+      {
+       "a": "M16",
+       "b": "24"
+      },
+      {
+       "a": "M20",
+       "b": "30"
+      },
+      {
+       "a": "M22",
+       "b": "32",
+       "ek": "ISO cıvatada<br>34",
+       "vurgu": true
+      },
+      {
+       "a": "M24",
+       "b": "36"
+      }
+     ]
+    },
+    {
+     "template": "slide_madde",
+     "code": "M10",
+     "headline": [
+      "17 mi,",
+      "16 mı?"
+     ],
+     "text": "Eski DIN 933 cıvatada M10'a 17 anahtar girer. Yeni ISO 4017 cıvatada 16. Fark dört ölçüde var: M10, M12, M14 ve M22.",
+     "big": "DIN 17 · ISO 16",
+     "tip": "Emin değilsen cıvatanın başını kumpasla ölç.",
+     "tip_label": "USTA NOTU"
+    },
+    {
+     "template": "slide_cta",
+     "theme": "yellow",
+     "kicker": "KAYDET · GÖNDER",
+     "headline": [
+      "Kaydet,",
+      "lazım olur."
+     ],
+     "lead": "Altı köşe başlı cıvatalar M3'ten M48'e sitemizde.",
+     "actions": [
+      "Kaydet",
+      "Ustana gönder"
+     ],
+     "card": {
+      "label": "SİPARİŞ VE TEKLİF",
+      "l1": "tuzlahirdavat.com.tr",
+      "l2": "satis5@tuzlacivata.com.tr",
+      "l3": "0542 189 02 69"
+     }
+    }
+   ],
+   "alt": [
+    "Hangi cıvataya hangi anahtar",
+    "M5'ten M12'ye anahtar ağzı tablosu",
+    "M14'ten M24'e anahtar ağzı tablosu",
+    "Neden iki ölçü var: DIN ve ISO farkı",
+    "Kaydet, gönder, sipariş bilgileri"
+   ],
+   "kaynak": "Anahtar ağzı ölçüleri: TorqBolt 'ISO vs DIN across flats' tablosu (DIN 931/933 ile ISO 4014/4017): M5 8, M6 10, M8 13, M10 17/16, M12 19/18, M14 22/21, M16 24, M20 30, M22 32/34, M24 36 (3 Aralık 2026'da doğrulandı).",
+   "caption": "Hangi cıvataya hangi anahtar? Altı köşe başlı cıvata anahtar ağzı ölçüleri, M5'ten M24'e: M5 8 · M6 10 · M8 13 · M10 17 · M12 19 · M14 22 · M16 24 · M20 30 · M22 32 · M24 36 mm. 🔧\n\nDikkat: yeni ISO 4017 cıvatalarda M10 16, M12 18, M14 21, M22 34 mm'dir.\n\n💾 Kaydet, tezgâhta lazım olur.\n📤 Ustana gönder.\n➕ Takip et: her hafta yeni usta bilgisi.\n🛒 tuzlahirdavat.com.tr\n✉️ Sipariş: satis5@tuzlacivata.com.tr\n📞 0542 189 02 69\n\n#cıvata #anahtarölçüsü #bağlantıelemanları #usta #tuzlahırdavat"
+  }
+ ]
+}

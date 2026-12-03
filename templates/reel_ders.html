@@ -1,0 +1,50 @@
+{% extends "reel_taban.html" %}
+{# "15 saniyede usta bilgisi": seslendirmeli kısa ders (ders.py hazırlar). Zemin gerçek görüntü.
+   Sıra: soru (ilk karede) → iki seçenek → hüküm damgası → açıklama satırları → tablo satırları → "Kaydet".
+   Zamanlar seslerin süresinden gelir (t0, t1); elle değiştirme. #}
+{% block style %}
+@keyframes gor{from{opacity:0}to{opacity:1}}
+@keyframes yok{to{opacity:0}}
+@keyframes gir{0%{opacity:0;transform:translateY(40px) scale(.94)}60%{opacity:1;transform:translateY(-5px) scale(1.01)}100%{opacity:1;transform:none}}
+@keyframes sagdan{from{opacity:0;transform:translateX(60px)}to{opacity:1;transform:none}}
+@keyframes damga{0%{opacity:0;transform:rotate(-7deg) scale(2.3)}70%{opacity:1;transform:rotate(-7deg) scale(.94)}100%{opacity:1;transform:rotate(-7deg) scale(1)}}
+@keyframes nabiz2{0%,100%{transform:scale(1)}50%{transform:scale(1.07)}}
+.sin .kamera{animation:none}
+.sin .perde{background:linear-gradient(180deg,rgba(3,6,13,.9) 0%,rgba(3,6,13,.68) 28%,rgba(3,6,13,.62) 66%,rgba(3,6,13,.9) 100%)}
+.son{animation:yok .2s ease-in {{ kart - 0.1 }}s forwards}
+.soru{position:absolute;left:60px;right:150px;top:270px;font-size:132px;line-height:.93;color:var(--accent);text-shadow:0 6px 40px rgba(0,0,0,.85)}
+@keyframes sol{to{opacity:.28}}
+@keyframes vur{0%,100%{transform:none;border-color:rgba(255,255,255,.3)}45%{transform:scale(1.06);border-color:var(--accent)}}
+.sec{position:absolute;left:60px;right:150px;top:640px;display:flex;gap:26px;animation:sol .18s ease-out {{ hukum.t0 }}s forwards,yok .2s ease-in {{ hukum.t1 + 0.25 }}s forwards}
+.sec .s{flex:1;height:420px;border-radius:40px;background:rgba(8,14,28,.8);border:3px solid rgba(255,255,255,.3);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;opacity:0;box-shadow:0 30px 80px rgba(0,0,0,.5)}
+.sec .s b{font-size:250px;line-height:.9;color:#fff}
+.sec .s span{font-weight:700;font-size:40px;color:var(--mist)}
+.sec .s:nth-child(1){animation:gir .3s cubic-bezier(.2,.8,.2,1) .7s both,vur .4s ease-in-out {{ secenek.t0 }}s}
+.sec .s:nth-child(2){animation:gir .3s cubic-bezier(.2,.8,.2,1) 1.25s both,vur .4s ease-in-out {{ secenek.t0 + (secenek.t1 - secenek.t0) * 0.5 }}s}
+.huk{position:absolute;left:60px;right:150px;top:800px;display:flex;justify-content:center}
+.huk b{display:inline-block;border:10px solid #16A34A;color:#16A34A;background:rgba(255,255,255,.97);border-radius:26px;padding:10px 36px;font-size:112px;line-height:1;letter-spacing:.02em;opacity:0;box-shadow:0 26px 70px rgba(0,0,0,.6);animation:damga .32s cubic-bezier(.2,.9,.3,1) {{ hukum.t0 }}s both,yok .2s ease-in {{ hukum.t1 + 0.25 }}s forwards}
+.rows{position:absolute;left:60px;right:150px;top:620px;display:flex;flex-direction:column;gap:18px}
+.row{height:138px;display:flex;align-items:center;gap:22px;border-radius:28px;padding:0 30px 0 20px;background:rgba(8,14,28,.82);border:2px solid rgba(255,255,255,.2);opacity:0;box-shadow:0 22px 60px rgba(0,0,0,.45)}
+.row .a{flex:none;min-width:190px;height:98px;padding:0 22px;box-sizing:border-box;border-radius:20px;background:var(--accent);color:#14171C;display:flex;align-items:center;justify-content:center;font-size:74px;line-height:1;white-space:nowrap}
+.row .nok{flex:1;border-bottom:4px dotted rgba(255,255,255,.32);transform:translateY(10px)}
+.row .b{flex:none;font-size:108px;line-height:1;color:#fff;white-space:nowrap}
+.row .b small{font-family:'DM Sans',Arial,sans-serif;font-weight:700;font-size:36px;color:var(--mist);margin-left:10px}
+.row.ac{border-color:var(--accent);background:rgba(40,32,6,.86)}
+.row.ac .a{font-size:58px;min-width:300px}
+{% for r in aciklama + tablo %}.r{{ loop.index }}{animation:sagdan .28s cubic-bezier(.2,.8,.2,1) {{ r.t0 }}s both}
+{% endfor %}
+.kay{position:absolute;left:60px;right:150px;top:{{ 620 + (aciklama|length + tablo|length) * 156 + 14 }}px;display:flex;justify-content:center}
+.kay span{display:inline-flex;align-items:center;gap:18px;height:104px;padding:0 44px;border-radius:52px;background:var(--accent);color:#14171C;font-weight:700;font-size:52px;opacity:0;box-shadow:0 0 0 8px rgba(255,198,41,.25),0 24px 60px rgba(0,0,0,.5);animation:gir .3s cubic-bezier(.2,.8,.2,1) {{ kapanis.t0 }}s both,nabiz2 .6s ease-in-out {{ kapanis.t0 + 0.3 }}s 2}
+.kay svg{width:54px;height:54px}
+{% endblock %}
+{% block sahne %}
+<div class="soru disp son">{% for l in soru.yazi %}{{ l }}{% if not loop.last %}<br>{% endif %}{% endfor %}</div>
+<div class="sec"><div class="s"><b class="disp">{{ secenek.a }}</b>{% if birim %}<span>{{ birim }}</span>{% endif %}</div><div class="s"><b class="disp">{{ secenek.b }}</b>{% if birim %}<span>{{ birim }}</span>{% endif %}</div></div>
+<div class="huk"><b class="disp">{{ hukum.yazi }}</b></div>
+<div class="rows son">
+{% for r in aciklama %}<div class="row ac r{{ loop.index }}"><span class="a disp">{{ r.a }}</span><span class="nok"></span><span class="b disp">{{ r.b }}{% if birim %}<small>{{ birim }}</small>{% endif %}</span></div>
+{% endfor %}{% for r in tablo %}<div class="row r{{ loop.index + aciklama|length }}"><span class="a disp">{{ r.a }}</span><span class="nok"></span><span class="b disp">{{ r.b }}{% if birim %}<small>{{ birim }}</small>{% endif %}</span></div>
+{% endfor %}
+</div>
+<div class="kay son"><span><svg viewBox="0 0 24 24" fill="none" stroke="#14171C" stroke-width="2.6" stroke-linejoin="round"><path d="M6 3.5h12v17l-6-4.5-6 4.5z"/></svg>{{ kapanis.yazi }}</span></div>
+{% endblock %}

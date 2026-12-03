@@ -16,7 +16,10 @@ h1.disp{font-size:132px;line-height:.9;max-width:968px}
 {% block content %}
 <div class="body">
 <span class="kicker">{{ kicker }}</span>
-<h1 class="disp" data-fit data-fit-lines="2">{% for l in headline %}{{ l }}{% if not loop.last %}<br>{% endif %}{% endfor %}</h1>
+{% if gorunum == 'v2' and headline|length > 1 and headline[0].lower().startswith('sitede arat') %}{# v2: "Sitede arat: KOD" başlığı arama çubuğu olarak çizilir (videoların kapanışıyla aynı) #}
+<h1 class="disp">Sitede arat</h1>
+<div class="sara"><svg viewBox="0 0 24 24" fill="none" stroke="#193D73" stroke-width="2.6" stroke-linecap="round"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5L21 21"/></svg><b>{{ headline[1] }}</b><span class="git"><svg viewBox="0 0 24 24" fill="none" stroke="#14171C" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></div>
+{% else %}<h1 class="disp" data-fit data-fit-lines="2">{% for l in headline %}<span class="s{{ loop.index }}">{{ l }}</span>{% if not loop.last %}<br>{% endif %}{% endfor %}</h1>{% endif %}
 {% if lead %}<p class="lead">{{ lead }}</p>{% endif %}
 <div class="acts">{% for a in actions %}<span class="act">{{ a }}</span>{% endfor %}</div>
 <div class="card"><span class="lab">{{ card.label }}</span><span class="l1">{{ card.l1 }}</span><span class="l2">{{ card.l2 }}</span><span class="l3">{{ card.l3 }}</span></div>

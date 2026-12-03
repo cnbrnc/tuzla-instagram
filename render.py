@@ -16,7 +16,7 @@ ROOT = os.path.dirname(os.path.abspath(__file__))
 CHROME = "/usr/bin/google-chrome"
 
 
-V2_SABLONLAR = ("urun", "slide_kapak", "slide_liste", "slide_madde", "slide_cta", "kampanya", "bilgi", "karsilastirma")
+V2_SABLONLAR = ("urun", "slide_kapak", "slide_liste", "slide_madde", "slide_cta", "kampanya", "bilgi", "karsilastirma", "slide_tablo")
 
 
 def build_html(env, post):
