@@ -229,21 +229,58 @@
    "ek": true,
    "metricool_id": 441547329,
    "medya": "posts/ek/a4-tersane-l400.mp4"
+  },
+  {
+   "date": "2026-12-07T10:00:00",
+   "id": "2026-12-07-grangos-somun-sikma",
+   "type": "reel",
+   "key": "grangos-somun-sikma",
+   "group": "akulu",
+   "url": "https://tuzlahirdavat.com.tr/20v-2ah--cift-akulu-somun-sikma-12-360nm-grangos-gcw20-f2",
+   "metricool": "https://app.metricool.com/planner/calendar?blogId=7877690&openWithPostUuid=-2434990649305119681"
+  },
+  {
+   "date": "2026-12-09T10:00:00",
+   "id": "2026-12-09-bil-a2-a4",
+   "type": "reel",
+   "key": "bil-a2-a4",
+   "group": "baglanti",
+   "url": "",
+   "metricool": "https://app.metricool.com/planner/calendar?blogId=7877690&openWithPostUuid=-7056792636614620738"
+  },
+  {
+   "date": "2026-12-10T10:00:00",
+   "id": "2026-12-10-ipucu-pul-cesitleri",
+   "type": "carousel",
+   "key": "ipucu-pul-cesitleri",
+   "group": "baglanti",
+   "url": "",
+   "metricool": "https://app.metricool.com/planner/calendar?blogId=7877690&openWithPostUuid=-3750297479487798541"
+  },
+  {
+   "date": "2026-12-11T10:00:00",
+   "id": "2026-12-11-bosch-sicak-hava",
+   "type": "reel",
+   "key": "bosch-sicak-hava",
+   "group": "isi",
+   "url": "https://tuzlahirdavat.com.tr/ghg-20-63-sicak-hava-tabancasi-bosch-06012a6200",
+   "metricool": "https://app.metricool.com/planner/calendar?blogId=7877690&openWithPostUuid=-570407006500403085"
   }
  ],
  "planned_weeks": [
   "2026-11-09",
   "2026-11-16",
   "2026-11-23",
-  "2026-11-30"
+  "2026-11-30",
+  "2026-12-07"
  ],
  "recent_groups": [
-  "kimyasal",
-  "helikoil",
-  "baglanti",
-  "paslanmaz",
   "kilavuz/matkap",
-  "isitma"
+  "isitma",
+  "akulu",
+  "baglanti",
+  "baglanti",
+  "isi"
  ],
  "last_product_theme": "dark",
  "last_tekli_week": "2026-11-09",
@@ -438,6 +475,98 @@
     }
    ],
    "not": "7 gönderinin hepsi yayınlandı (Metricool: PUBLISHED), iki hikaye de yayınlandı ama hikaye ölçümleri yine boş geldi. Takipçi 1.501 → 1.499 (1 kazanılan, 2 kaybedilen; 28-29 Kasım takipçi verisi henüz yok). Erişim toplamı 583 (29 Kasım hariç). En iyi: oyun temalı Usta Modu (137 erişim, ort. izlenme 3,4 sn, geçme %79). Fragman Rayno: geçme %81, ort. 3,3 sn. Ürün Reels'i CRC en zayıf (geçme %91, 2,1 sn). Kaydırmalılar 33 ve 56. Kaydetme, paylaşım ve yorum 0. 29 Kasım deneme Reels'inin ölçümü henüz gelmedi."
+  },
+  {
+   "hafta": "2026-11-30",
+   "takipci": 1505,
+   "yeni_takipci": 3,
+   "kaybedilen": 1,
+   "erisim": 1833,
+   "etkilesen": 20,
+   "en_iyi": {
+    "id": "2026-12-05-musteri-ne-istiyor-1",
+    "erisim": 1277,
+    "kaydetme": 2,
+    "paylasim": 0
+   },
+   "reels": [
+    {
+     "id": "2026-11-30-volkel-helikoil",
+     "tur": "bil",
+     "erisim": 155,
+     "izlenme": 203,
+     "kaydetme": 0,
+     "paylasim": 0,
+     "yorum": 0,
+     "izlenme_3sn_orani": 35.0,
+     "gecme_orani": 65.0,
+     "ort_izlenme": 4.587,
+     "kanca_kalibi": "hangisi"
+    },
+    {
+     "id": "2026-12-01-paslanmaz-din933",
+     "tur": "fragman",
+     "erisim": 147,
+     "izlenme": 175,
+     "kaydetme": 0,
+     "paylasim": 0,
+     "yorum": 0,
+     "izlenme_3sn_orani": 36.1,
+     "gecme_orani": 63.9,
+     "ort_izlenme": 4.325,
+     "kanca_kalibi": "fragman"
+    },
+    {
+     "id": "2026-12-02-bil-miknatis",
+     "tur": "bil",
+     "erisim": 108,
+     "izlenme": 133,
+     "kaydetme": 0,
+     "paylasim": 0,
+     "yorum": 0,
+     "izlenme_3sn_orani": 31.2,
+     "gecme_orani": 68.8,
+     "ort_izlenme": 3.383,
+     "kanca_kalibi": "efsane",
+     "deneme_reels": true
+    },
+    {
+     "id": "2026-12-04-crommac-isitici",
+     "tur": "yd",
+     "erisim": 218,
+     "izlenme": 279,
+     "kaydetme": 0,
+     "paylasim": 0,
+     "yorum": 0,
+     "izlenme_3sn_orani": 32.6,
+     "gecme_orani": 67.4,
+     "ort_izlenme": 4.255,
+     "kanca_kalibi": "ima",
+     "cift": "yanlis-dogru"
+    },
+    {
+     "id": "2026-12-05-musteri-ne-istiyor-1",
+     "tur": "tarif",
+     "erisim": 1277,
+     "izlenme": 1612,
+     "kaydetme": 2,
+     "paylasim": 0,
+     "yorum": 1,
+     "izlenme_3sn_orani": 56.8,
+     "gecme_orani": 43.2,
+     "ort_izlenme": 10.746,
+     "kanca_kalibi": "musteri-tarifi"
+    }
+   ],
+   "kaydirmali": [
+    {
+     "id": "2026-12-03-ipucu-kilavuz-on-delik",
+     "erisim": 50,
+     "kaydetme": 1,
+     "paylasim": 0
+    }
+   ],
+   "not": "6 gönderinin hepsi yayınlandı (Metricool: PUBLISHED); 2 Aralık deneme Reels'i (TRIAL_REEL) yayınlandı, erişim 108. Takipçi 1.499 → 1.505 (3 kazanılan, 1 kaybedilen; 5-6 Aralık takipçi verisi henüz yok). Haftalık erişim 1.833 (Kasım haftalarının ~3 katı); bunun 1.046'sı 5 Aralık. En iyi: seslendirmeli 'Müşteri ne istiyor?' 1. bölüm: 1.277 erişim, 1.612 izlenme, ort. izlenme 10,7 sn, 3 sn üstü izlenme %56,8, 2 kaydetme, 1 yorum; şimdiye kadarki en iyi gönderi. Diğer Reels'ler 108-218 erişim, ort. izlenme 3,4-4,6 sn. Kılavuz kaydırmalısı 50 erişim, 1 kaydetme."
   }
  ],
  "notes": [
@@ -487,9 +616,10 @@
   "2026-12-03 (gece): Kullanıcı: \"Videoların devamını yap. Kaydırmalı gönderileri de böyle videoya çevirsen? Anlatmalı.\" YAPILAN: (1) Usta bilgisi 2 ve 3. bölüm: \"M8 kılavuza kaç matkap?\" (23 sn), \"8.8 ne demek?\" (26 sn); taslak/ders/. (2) Yeni tür reel_anlat (anlat.py): kaydırmalının slaytlarını sesli anlatımla videoya çevirir; örnekler \"M8 × 40 · 8.8 ne demek?\" ve \"Pul pul değildir\" (taslak/anlat/). Değerler doğrulanmış kaydırmalılardan alındı; ses yapay (st6), yazıya dökülerek denetlendi, kulakla dinlenmedi. Dübel bölümü üretici tablosu doğrulanamadığı için yapılmadı. HİÇBİRİ PLANLANMADI (Aralık 20 ile dolu; \"planlara dokunma\"). Onay bekleyen sesli videolar: usta bilgisi 1-3, anlatımlı 2, Müşteri ne istiyor? 2-4, En çok duyulan 5 cümle. 3 Ocak 2027'de sor: anlatımlı videolar hangi sıklıkta çıksın, kaydırmalının yerine mi yanına mı.",
   "2026-12-03 (gece, 2): Kullanıcı ElevenLabs eklentisini kurdu: \"Sesleri oradan, güzel tonlamalı yap bakalım.\" Hesap ÜCRETSİZ planda (tier=free, 10.000 kredi/ay). Deneme: \"M10'a kaç anahtar?\" anlatımı tek parça üretildi (eleven_v4, ses Orcun Togan; 2 çekim, 522 kredi), yazıya dökülerek denetlendi, videoya oturtuldu (19 sn) ve kullanıcıya gönderildi. ÖNEMLİ: ücretsiz planda üretilen ses ticari kullanılamaz (ElevenLabs yardım sayfası); bu deneme YAYINLANMAZ. Kullanıcı sesi beğenir ve ücretli plana geçerse bütün sesli videolar (usta bilgisi 1-3, anlatımlı 2, sonrakiler) ücretli plan açıkken yeniden üretilir. Karar kullanıcıda; cevabı bekleniyor.",
   "2026-12-03 (gece, 3): Kullanıcı: \"Kılavuz, pul videosu vesaire, onlara da yeni sesleri entegre et; tonlaması düzgün olsun.\" Dört video ElevenLabs sesiyle yeniden yapıldı (Orcun Togan, eleven_v4; duygu yönergeli tek parça anlatım): usta bilgisi 2 (kılavuz), 3 (8.8), anlatımlı cıvata okuma, anlatımlı pul (iki okumanın temiz yarıları birleştirildi). Harcanan: 2.848 kredi (hesapta bu ay toplam ~4.000 / 10.000). hazir.py eklendi; anlat.py hazır kaydı destekliyor. HESAP HÂLÂ ÜCRETSİZ PLANDA: bu seslerle YAYINLANMAZ; ücretli plana geçilince sesler yeniden üretilecek (kullanıcıya iki kez söylendi). Yazıya dökümde iki sözcük şüpheli: kılavuz videosunda \"diş adımını\", pul videosunda \"tırtıllı\"; kullanıcı dinleyip söyleyecek. Hiçbiri planlanmadı.",
-  "2026-12-03 (20:46): Kullanıcı: \"Bu videoları halihazırdaki gelecek planına al, araya sokmadan sonrakilere.\" Beş sesli video queue.json → reels_bil listesine bitmiş halde kondu (posts/ek/usta-*.mp4, anlat-*.mp4): Pazartesi 10:00 Reels yerine sırayla 4, 11, 18, 25 Ocak ve 1 Şubat 2027. Planlı gönderilere dokunulmadı; Metricool'a bir şey planlanmadı (o haftalar Pazar onayıyla planlanır). Depodaki dosyalar eski sesli (yayınlanabilir). Yeni ses (ElevenLabs) ücretsiz planla üretildiği için yayınlanamaz; her Pazar tier'a bak: ücretliyse sesi yeniden üret ve dosyayı değiştir, değilse kullanıcıya sor (ROBOT.md: PLANA ALINDI)."
+  "2026-12-03 (20:46): Kullanıcı: \"Bu videoları halihazırdaki gelecek planına al, araya sokmadan sonrakilere.\" Beş sesli video queue.json → reels_bil listesine bitmiş halde kondu (posts/ek/usta-*.mp4, anlat-*.mp4): Pazartesi 10:00 Reels yerine sırayla 4, 11, 18, 25 Ocak ve 1 Şubat 2027. Planlı gönderilere dokunulmadı; Metricool'a bir şey planlanmadı (o haftalar Pazar onayıyla planlanır). Depodaki dosyalar eski sesli (yayınlanabilir). Yeni ses (ElevenLabs) ücretsiz planla üretildiği için yayınlanamaz; her Pazar tier'a bak: ücretliyse sesi yeniden üret ve dosyayı değiştir, değilse kullanıcıya sor (ROBOT.md: PLANA ALINDI).",
+  "2026-12-06: 30 Kasım haftası denetlendi; 2 Aralık deneme Reels'i yayınlandı. 'Müşteri ne istiyor?' 1. bölüm 1.277 erişimle en iyi gönderi; 3 Ocak 2027 onay mesajında ek_tarif bölümlerinin (2-4) yeri sorulurken bu sonuç da gösterilsin."
  ],
- "ses_sirasi": 8,
+ "ses_sirasi": 11,
  "kullanilan_yedekler": [],
  "hikaye_denemesi": {
   "haftalar": [
