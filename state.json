@@ -338,6 +338,43 @@
       "group": "kaldirma",
       "url": "https://tuzlahirdavat.com.tr/1ton-5mt-caraskal-koseli-grangos",
       "metricool": "https://app.metricool.com/planner/calendar?blogId=7877690&openWithPostUuid=3298595060733857328"
+    },
+    {
+      "date": "2026-12-28T10:00:00",
+      "id": "2026-12-28-yedek-metrik-inc",
+      "type": "carousel",
+      "key": "yedek-metrik-inc",
+      "group": "baglanti",
+      "url": "",
+      "metricool": "https://app.metricool.com/planner/calendar?blogId=7877690&openWithPostUuid=-437729016984418568"
+    },
+    {
+      "date": "2026-12-30T10:00:00",
+      "id": "2026-12-30-bil-a2-70",
+      "type": "reel",
+      "key": "bil-a2-70",
+      "group": "paslanmaz",
+      "url": "",
+      "metricool": "https://app.metricool.com/planner/calendar?blogId=7877690&openWithPostUuid=-2991203559137260549",
+      "fikir": "bil-a2-70"
+    },
+    {
+      "date": "2026-12-31T10:00:00",
+      "id": "2026-12-31-yeniyil-2027",
+      "type": "tekli",
+      "key": "yeniyil-2027",
+      "group": "",
+      "url": "",
+      "metricool": "https://app.metricool.com/planner/calendar?blogId=7877690&openWithPostUuid=-7142574277940394389"
+    },
+    {
+      "date": "2027-01-01T10:00:00",
+      "id": "2027-01-01-klpro-lazer-metre",
+      "type": "reel",
+      "key": "klpro-lazer-metre",
+      "group": "olcu",
+      "url": "https://tuzlahirdavat.com.tr/kllzm80-80mt-profesyonel-lazer-metre-klpro",
+      "metricool": "https://app.metricool.com/planner/calendar?blogId=7877690&openWithPostUuid=-1392825388320929417"
     }
   ],
   "planned_weeks": [
@@ -347,18 +384,19 @@
     "2026-11-30",
     "2026-12-07",
     "2026-12-14",
-    "2026-12-21"
+    "2026-12-21",
+    "2026-12-28"
   ],
   "recent_groups": [
-    "baglanti",
-    "baglanti",
-    "testere",
     "panc",
     "baglanti",
-    "kaldirma"
+    "kaldirma",
+    "baglanti",
+    "paslanmaz",
+    "olcu"
   ],
   "last_product_theme": "dark",
-  "last_tekli_week": "2026-12-21",
+  "last_tekli_week": "2026-12-28",
   "facebook_bagli": false,
   "karne": [
     {
@@ -642,6 +680,207 @@
         }
       ],
       "not": "6 gönderinin hepsi yayınlandı (Metricool: PUBLISHED); 2 Aralık deneme Reels'i (TRIAL_REEL) yayınlandı, erişim 108. Takipçi 1.499 → 1.505 (3 kazanılan, 1 kaybedilen; 5-6 Aralık takipçi verisi henüz yok). Haftalık erişim 1.833 (Kasım haftalarının ~3 katı); bunun 1.046'sı 5 Aralık. En iyi: seslendirmeli 'Müşteri ne istiyor?' 1. bölüm: 1.277 erişim, 1.612 izlenme, ort. izlenme 10,7 sn, 3 sn üstü izlenme %56,8, 2 kaydetme, 1 yorum; şimdiye kadarki en iyi gönderi. Diğer Reels'ler 108-218 erişim, ort. izlenme 3,4-4,6 sn. Kılavuz kaydırmalısı 50 erişim, 1 kaydetme."
+    },
+    {
+      "hafta": "2026-12-07",
+      "takipci": 1509,
+      "yeni_takipci": 6,
+      "kaybedilen": 3,
+      "erisim": 2773,
+      "etkilesen": 20,
+      "reels": [
+        {
+          "id": "2026-12-07-grangos-somun-sikma",
+          "tur": "bil",
+          "erisim": 1514,
+          "izlenme": 1941,
+          "kaydetme": 3,
+          "paylasim": 0,
+          "yorum": 0,
+          "izlenme_3sn_orani": 41.5,
+          "gecme_orani": 58.5,
+          "ort_izlenme": 4.802,
+          "kanca_kalibi": "hangisi"
+        },
+        {
+          "id": "2026-12-09-bil-a2-a4",
+          "tur": "bil",
+          "erisim": 141,
+          "izlenme": 157,
+          "kaydetme": 1,
+          "paylasim": 0,
+          "yorum": 0,
+          "izlenme_3sn_orani": 30.9,
+          "gecme_orani": 69.1,
+          "ort_izlenme": 3.027,
+          "kanca_kalibi": "hangisi",
+          "deneme": true
+        },
+        {
+          "id": "2026-12-11-bosch-sicak-hava",
+          "tur": "yd",
+          "erisim": 1145,
+          "izlenme": 1400,
+          "kaydetme": 0,
+          "paylasim": 0,
+          "yorum": 0,
+          "izlenme_3sn_orani": 45.9,
+          "gecme_orani": 54.1,
+          "ort_izlenme": 4.897,
+          "kanca_kalibi": "ima",
+          "cift": "yanlis-dogru"
+        }
+      ],
+      "kaydirmali": [
+        {
+          "id": "2026-12-10-ipucu-pul-cesitleri",
+          "erisim": 90,
+          "kaydetme": 2,
+          "paylasim": 0,
+          "yeni_takip": 0
+        }
+      ],
+      "en_iyi": {
+        "id": "2026-12-07-grangos-somun-sikma",
+        "erisim": 1514,
+        "kaydetme": 3,
+        "paylasim": 0
+      },
+      "not": "Kayıt 27 Aralık çalışmasında geriye dönük yazıldı (13 ve 20 Aralık çalışmaları kaçmıştı). Bütün gönderiler yayınlandı. Grangos somun sıkma Bil bakalım 1.514 erişim, Bosch sıcak hava Yanlış/doğru 1.145 erişim; ikisi de takipçi dışına yayıldı. Deneme Reels'i A2/A4 141. Pul kaydırmalısı 90 erişim, 2 kaydetme."
+    },
+    {
+      "hafta": "2026-12-14",
+      "takipci": 1511,
+      "yeni_takipci": 0,
+      "kaybedilen": 1,
+      "erisim": 700,
+      "etkilesen": 8,
+      "reels": [
+        {
+          "id": "2026-12-14-fusion-boru-kaynak",
+          "tur": "bil",
+          "erisim": 162,
+          "izlenme": 220,
+          "kaydetme": 0,
+          "paylasim": 0,
+          "yorum": 0,
+          "izlenme_3sn_orani": 26.2,
+          "gecme_orani": 73.8,
+          "ort_izlenme": 3.648,
+          "kanca_kalibi": "kac"
+        },
+        {
+          "id": "2026-12-16-bil-m8-516",
+          "tur": "bil",
+          "erisim": 180,
+          "izlenme": 220,
+          "kaydetme": 0,
+          "paylasim": 1,
+          "yorum": 0,
+          "izlenme_3sn_orani": 24.2,
+          "gecme_orani": 75.8,
+          "ort_izlenme": 3.189,
+          "kanca_kalibi": "hangisi",
+          "deneme": true
+        },
+        {
+          "id": "2026-12-18-bosch-dekupaj",
+          "tur": "yd",
+          "erisim": 139,
+          "izlenme": 172,
+          "kaydetme": 0,
+          "paylasim": 0,
+          "yorum": 0,
+          "izlenme_3sn_orani": 13.9,
+          "gecme_orani": 86.1,
+          "ort_izlenme": 2.304,
+          "kanca_kalibi": "ima",
+          "cift": "yanlis-dogru"
+        }
+      ],
+      "kaydirmali": [
+        {
+          "id": "2026-12-17-ipucu-somun-cesitleri",
+          "erisim": 70,
+          "kaydetme": 1,
+          "paylasim": 0,
+          "yeni_takip": 0
+        }
+      ],
+      "en_iyi": {
+        "id": "2026-12-16-bil-m8-516",
+        "erisim": 180,
+        "kaydetme": 0,
+        "paylasim": 1
+      },
+      "not": "Kayıt 27 Aralık çalışmasında geriye dönük yazıldı. Bütün gönderiler yayınlandı. Erişim düşük hafta: Reels'ler 139-180 arası. Dekupaj Yanlış/doğru'da ilk 3 sn geçme %86 ama ort. izlenme 2,3 sn. Somun kaydırmalısı 70 erişim, 1 kaydetme."
+    },
+    {
+      "hafta": "2026-12-21",
+      "takipci": 1509,
+      "yeni_takipci": 3,
+      "kaybedilen": 3,
+      "erisim": 549,
+      "etkilesen": 5,
+      "reels": [
+        {
+          "id": "2026-12-21-bosch-panc-67",
+          "tur": "bil",
+          "erisim": 424,
+          "izlenme": 561,
+          "kaydetme": 1,
+          "paylasim": 0,
+          "yorum": 0,
+          "izlenme_3sn_orani": 39.0,
+          "gecme_orani": 61.0,
+          "ort_izlenme": 4.436,
+          "kanca_kalibi": "hangisi"
+        },
+        {
+          "id": "2026-12-23-bil-imbus-alyan",
+          "tur": "bil",
+          "erisim": 53,
+          "izlenme": 57,
+          "kaydetme": 0,
+          "paylasim": 0,
+          "yorum": 0,
+          "izlenme_3sn_orani": 30.8,
+          "gecme_orani": 69.2,
+          "ort_izlenme": 3.273,
+          "kanca_kalibi": "kac",
+          "deneme": true
+        },
+        {
+          "id": "2026-12-25-grangos-caraskal",
+          "tur": "yd",
+          "erisim": 128,
+          "izlenme": 147,
+          "kaydetme": 0,
+          "paylasim": 0,
+          "yorum": 0,
+          "izlenme_3sn_orani": 24.2,
+          "gecme_orani": 75.8,
+          "ort_izlenme": 2.63,
+          "kanca_kalibi": "ima",
+          "cift": "yanlis-dogru"
+        }
+      ],
+      "kaydirmali": [
+        {
+          "id": "2026-12-24-kampanya-kargo",
+          "erisim": 44,
+          "kaydetme": 0,
+          "paylasim": 0,
+          "yeni_takip": 0
+        }
+      ],
+      "en_iyi": {
+        "id": "2026-12-21-bosch-panc-67",
+        "erisim": 424,
+        "kaydetme": 1,
+        "paylasim": 0
+      },
+      "not": "Bütün gönderiler yayınlandı (24 Aralık kampanya kartı dahil, eşikler sitede aynıydı). Panç Bil bakalım 424 erişim, ort. 4,4 sn. Deneme Reels'i imbus 53 ile en zayıf. 26-27 Aralık hesap verisi henüz eksik."
     }
   ],
   "notes": [
@@ -692,10 +931,14 @@
     "2026-12-03 (gece, 2): Kullanıcı ElevenLabs eklentisini kurdu: \"Sesleri oradan, güzel tonlamalı yap bakalım.\" Hesap ÜCRETSİZ planda (tier=free, 10.000 kredi/ay). Deneme: \"M10'a kaç anahtar?\" anlatımı tek parça üretildi (eleven_v4, ses Orcun Togan; 2 çekim, 522 kredi), yazıya dökülerek denetlendi, videoya oturtuldu (19 sn) ve kullanıcıya gönderildi. ÖNEMLİ: ücretsiz planda üretilen ses ticari kullanılamaz (ElevenLabs yardım sayfası); bu deneme YAYINLANMAZ. Kullanıcı sesi beğenir ve ücretli plana geçerse bütün sesli videolar (usta bilgisi 1-3, anlatımlı 2, sonrakiler) ücretli plan açıkken yeniden üretilir. Karar kullanıcıda; cevabı bekleniyor.",
     "2026-12-03 (gece, 3): Kullanıcı: \"Kılavuz, pul videosu vesaire, onlara da yeni sesleri entegre et; tonlaması düzgün olsun.\" Dört video ElevenLabs sesiyle yeniden yapıldı (Orcun Togan, eleven_v4; duygu yönergeli tek parça anlatım): usta bilgisi 2 (kılavuz), 3 (8.8), anlatımlı cıvata okuma, anlatımlı pul (iki okumanın temiz yarıları birleştirildi). Harcanan: 2.848 kredi (hesapta bu ay toplam ~4.000 / 10.000). hazir.py eklendi; anlat.py hazır kaydı destekliyor. HESAP HÂLÂ ÜCRETSİZ PLANDA: bu seslerle YAYINLANMAZ; ücretli plana geçilince sesler yeniden üretilecek (kullanıcıya iki kez söylendi). Yazıya dökümde iki sözcük şüpheli: kılavuz videosunda \"diş adımını\", pul videosunda \"tırtıllı\"; kullanıcı dinleyip söyleyecek. Hiçbiri planlanmadı.",
     "2026-12-03 (20:46): Kullanıcı: \"Bu videoları halihazırdaki gelecek planına al, araya sokmadan sonrakilere.\" Beş sesli video queue.json → reels_bil listesine bitmiş halde kondu (posts/ek/usta-*.mp4, anlat-*.mp4): Pazartesi 10:00 Reels yerine sırayla 4, 11, 18, 25 Ocak ve 1 Şubat 2027. Planlı gönderilere dokunulmadı; Metricool'a bir şey planlanmadı (o haftalar Pazar onayıyla planlanır). Depodaki dosyalar eski sesli (yayınlanabilir). Yeni ses (ElevenLabs) ücretsiz planla üretildiği için yayınlanamaz; her Pazar tier'a bak: ücretliyse sesi yeniden üret ve dosyayı değiştir, değilse kullanıcıya sor (ROBOT.md: PLANA ALINDI).",
-    "2026-12-06: 30 Kasım haftası denetlendi; 2 Aralık deneme Reels'i yayınlandı. 'Müşteri ne istiyor?' 1. bölüm 1.277 erişimle en iyi gönderi; 3 Ocak 2027 onay mesajında ek_tarif bölümlerinin (2-4) yeri sorulurken bu sonuç da gösterilsin."
+    "2026-12-06: 30 Kasım haftası denetlendi; 2 Aralık deneme Reels'i yayınlandı. 'Müşteri ne istiyor?' 1. bölüm 1.277 erişimle en iyi gönderi; 3 Ocak 2027 onay mesajında ek_tarif bölümlerinin (2-4) yeri sorulurken bu sonuç da gösterilsin.",
+    "2026-12-28: varta-f30r yerine yedek gönderi yedek-metrik-inc planlandı (VARTA F30R sitede stokta değil (OutOfStock), 27 Aralık denetimi).",
+    "2026-12-27: 28 Aralık haftası denetlendi. VARTA F30R sitede stokta değil; 28 Aralık 10:00 Reels'i onaylı yedek 'Metrik mi inç mi' kaydırmalısıyla değiştirildi (Metricool'da doğrulandı). Kalan yedek: yedek-matkap-ucu. 13 ve 20 Aralık çalışmaları kaçmıştı: 'planla.py yakala' ile 14 ve 21 Aralık haftaları işlendi, 7/14/21 Aralık karneleri geriye dönük yazıldı. 7-25 Aralık arasındaki bütün gönderiler yayınlandı."
   ],
-  "ses_sirasi": 17,
-  "kullanilan_yedekler": [],
+  "ses_sirasi": 19,
+  "kullanilan_yedekler": [
+    "yedek-metrik-inc"
+  ],
   "hikaye_denemesi": {
     "haftalar": [
       "2026-11-16",
@@ -720,6 +963,10 @@
     {
       "id": "bil-imbus-alyan",
       "hafta": "2026-12-21"
+    },
+    {
+      "id": "bil-a2-70",
+      "hafta": "2026-12-28"
     }
   ],
   "deneme_reels": {
