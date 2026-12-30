@@ -192,7 +192,8 @@
   "baslangic": "2027-01-04",
   "pazartesi": "reels_bil",
   "cuma": "reels_yd",
-  "stil": "sinematik"
+  "stil": "sinematik",
+  "carsamba": "ek_sahne"
  },
  "reels_bil": [
   {
@@ -821,122 +822,114 @@
  ],
  "ek_sahne": [
   {
-   "key": "tezgahta-on-ucluk-civata",
+   "key": "usta-cirak-anahtara-boru",
    "format": "reel",
    "template": "reel_sahne",
    "stil": "sinematik",
-   "group": "senaryo",
+   "group": "el-aleti",
    "kanca_kalibi": "senaryo",
-   "tag": "TEZGÂHTA",
-   "dizi": "TEZGÂHTA",
+   "tag": "USTA İLE ÇIRAK",
+   "dizi": "USTA İLE ÇIRAK",
    "kanca": [
-    "“USTA, 13'LÜK",
-    "CIVATA VER.”"
+    "ANAHTARA BORU",
+    "TAKINCA NE OLUR?"
    ],
    "replikler": [
     {
-     "kim": "m",
-     "ad": "MÜŞTERİ",
+     "kim": "c",
+     "ad": "ÇIRAK",
      "taraf": "sol",
-     "yazi": "Usta, bana 13'lük cıvata ver.",
+     "yazi": "Usta, somun açılmıyordu. Anahtarın sapına boru geçirdim!",
+     "yazi_html": "Usta, somun açılmıyordu. Anahtarın sapına <mark>boru</mark> geçirdim!",
      "t0": 0.25,
-     "t1": 2.387,
-     "kay": 2.607,
-     "sil": 6.777
+     "t1": 4.409,
+     "kay": 4.629,
+     "sil": 7.379
     },
     {
-     "kim": "h",
-     "ad": "HIRDAVATÇI",
+     "kim": "u",
+     "ad": "USTA",
      "taraf": "sag",
-     "yazi": "13'lük mü? Anahtarı mı 13, cıvatası mı?",
-     "t0": 2.607,
-     "t1": 6.557,
-     "kay": 6.777,
-     "sil": 9.615
+     "yazi": "Çıkar o boruyu oğlum, çabuk çıkar.",
+     "yazi_html": "Çıkar o boruyu oğlum, çabuk çıkar.",
+     "t0": 4.629,
+     "t1": 7.159,
+     "kay": 7.379,
+     "sil": 10.504
     },
     {
-     "kim": "m",
-     "ad": "MÜŞTERİ",
+     "kim": "c",
+     "ad": "ÇIRAK",
      "taraf": "sol",
-     "yazi": "Ne fark eder, 13 anahtar giriyor işte.",
-     "t0": 6.777,
-     "t1": 9.395,
-     "kay": 9.615,
-     "sil": 14.553
+     "yazi": "Niye usta? Kol uzayınca rahat açılıyor.",
+     "yazi_html": "Niye usta? Kol uzayınca rahat açılıyor.",
+     "t0": 7.379,
+     "t1": 10.284,
+     "kay": 10.504,
+     "sil": 15.814
     },
     {
-     "kim": "h",
-     "ad": "HIRDAVATÇI",
+     "kim": "u",
+     "ad": "USTA",
      "taraf": "sag",
-     "yazi": "O zaman senin cıvata 8'lik abi. Anahtar 13, cıvata 8.",
-     "t0": 9.615,
-     "t1": 14.333,
-     "kay": 14.553,
-     "sil": 17.193
+     "yazi": "Kol 3 katına çıkarsa güç de 3 katına çıkar. Anahtar bunu kaldırmaz.",
+     "yazi_html": "Kol <mark>3 katına</mark> çıkarsa güç de 3 katına çıkar. Anahtar bunu kaldırmaz.",
+     "t0": 10.504,
+     "t1": 15.594,
+     "kay": 15.814,
+     "sil": 18.086
     },
     {
-     "kim": "m",
-     "ad": "MÜŞTERİ",
+     "kim": "c",
+     "ad": "ÇIRAK",
      "taraf": "sol",
-     "yazi": "Yirmi yıldır 13'lük diyorum ben buna!",
-     "t0": 14.553,
-     "t1": 16.973,
-     "kay": 17.193,
-     "sil": 20.42
+     "yazi": "Kırılır mı yani usta?",
+     "yazi_html": "Kırılır mı yani usta?",
+     "t0": 15.814,
+     "t1": 17.866,
+     "kay": 18.086,
+     "sil": 24.326
     },
     {
-     "kim": "h",
-     "ad": "HIRDAVATÇI",
+     "kim": "u",
+     "ad": "USTA",
      "taraf": "sag",
-     "yazi": "Sen yine öyle de abi. Biz anlarız.",
-     "t0": 17.193,
-     "t1": 19.9,
-     "kay": 20.42,
-     "sil": 20.42
+     "yazi": "Anahtar kırılabilir, cıvata kopabilir. Önce pas sökücü sık, bekle.",
+     "yazi_html": "Anahtar kırılabilir, cıvata kopabilir. Önce <mark>pas sökücü</mark> sık, bekle.",
+     "t0": 18.086,
+     "t1": 23.806,
+     "kay": 24.326,
+     "sil": 24.326
     }
    ],
    "ders": {
     "kicker": "USTA NOTU",
     "baslik": [
-     "ANAHTARLA DEĞİL,",
-     "ÇAPLA İSTE"
+     "ANAHTARA",
+     "BORU TAKILMAZ"
     ],
-    "satirlar": [
-     {
-      "a": "M6",
-      "b": "10"
-     },
-     {
-      "a": "M8",
-      "b": "13"
-     },
-     {
-      "a": "M10",
-      "b": "17"
-     },
-     {
-      "a": "M12",
-      "b": "19"
-     }
+    "maddeler": [
+     "Kol 3 katı, tork 3 katı",
+     "Anahtar kırılabilir, cıvata kopabilir",
+     "Önce pas sökücü: sık, bekle, çevir"
     ],
-    "birim": "mm anahtar",
-    "not": "DIN 933 altı köşe başlı cıvata",
-    "kim": "h",
-    "yazi": "Kaydet, lazım olur",
-    "ses": "Kaydet, lazım olur.",
-    "s0": 20.42,
-    "t0": 22.2,
-    "t1": 23.823
+    "kim": "u",
+    "yazi": "Kaydet, çırağına gönder",
+    "ses": "Kaydet, çırağına gönder.",
+    "s0": 24.326,
+    "t0": 25.786,
+    "t1": 27.687
    },
-   "uzat": 17.77,
-   "kart": 24.523,
-   "bg_gecis": 20.32,
+   "uzat": 21.64,
+   "kart": 28.387,
+   "bg_gecis": 24.226,
    "sahneler": [
     {
-     "file": "work/dukkan/d-3601.mp4",
-     "start": 0.2,
-     "hiz": 0.45,
-     "sure": 11.0
+     "file": "work/stok/pexels-9373200.mp4",
+     "url": "https://www.pexels.com/download/video/9373200/",
+     "start": 2,
+     "x": 0.6,
+     "sure": 10.0
     },
     {
      "file": "work/dukkan/d-3592.mp4",
@@ -946,17 +939,276 @@
    ],
    "seslendirme": "yapay (Supertonic; bedava, yayınlanabilir)",
    "kapanis_tur": "slogan",
+   "kapanis_k": "KOL 3 KATI",
+   "search_code": "TORK 3 KATI",
+   "kapak_ms": 900,
+   "caption": "Anahtarın sapına boru takınca ne olur? Kol 3 katına çıkar, tork da 3 katına. ⚠️\n\nAnahtar bu yük için yapılmadı: anahtar kırılabilir, cıvata kopabilir. Sıkışmış somuna önce pas sökücü sık, bekle, sonra çevir.\n\n💾 Kaydet, lazım olur.\n📤 Çırağına gönder.\n➕ Takip et: her hafta yeni usta hikâyesi.\n🔎 Sitede “pas sökücü” arat\n🛒 tuzlahirdavat.com.tr\n✉️ Sipariş: satis5@tuzlacivata.com.tr\n📞 0542 189 02 69\n\n#elaletleri #anahtar #usta #sanayi #tuzlahırdavat",
+   "kaynak": "İzeltaş Katalog 2026 'Emniyetli ve doğru el aleti kullanım kuralları': boru gibi uzatmalarla anahtarın tork gücü aşılmaz; tork = kuvvet × kol. Pas sökücü: sık, bekle, çevir (WD-40, EngineerFix).",
+   "kaynak_video": "Pexels 9373200 (lokmayla sıkılan cıvata), kullanıcının dükkân çekimi (3592).",
+   "senaryo_kaynagi": "claude/harita-sevkiyat-videosu.md (kurgu kataloğu), kurgu 32 (Anahtara boru) ve 53 (Pas sökücü); bilgiler katalogdaki 'Doğrulanan bilgiler' bölümünden.",
+   "medya": "posts/ek/usta-cirak-anahtara-boru",
+   "taslak": "taslak/sahne/k32-boru.json",
+   "senaryo": "taslak/sahne/k32-boru.senaryo.json",
+   "not": "31 Aralık 2026: kullanıcı \"En iyisi neyse karar ver ve uygula\" dedi; bu video yayına alındı (bedava ses, Çarşamba 10:00, normal Reels). Bitmiş video; yeniden üretilmez."
+  },
+  {
+   "key": "tezgahta-kablo-makarasi",
+   "format": "reel",
+   "template": "reel_sahne",
+   "stil": "sinematik",
+   "group": "elektrik",
+   "kanca_kalibi": "senaryo",
+   "tag": "TEZGÂHTA",
+   "dizi": "TEZGÂHTA",
+   "kanca": [
+    "“MAKARA ISINIP",
+    "ATIYOR, BOZUK!”"
+   ],
+   "replikler": [
+    {
+     "kim": "m",
+     "ad": "MÜŞTERİ",
+     "taraf": "sol",
+     "yazi": "Usta, bu kablo makarası bozuk. Isınıp atıyor.",
+     "yazi_html": "Usta, bu kablo makarası <mark>bozuk</mark>. Isınıp atıyor.",
+     "t0": 0.25,
+     "t1": 3.603,
+     "kay": 3.823,
+     "sil": 6.176
+    },
+    {
+     "kim": "h",
+     "ad": "HIRDAVATÇI",
+     "taraf": "sag",
+     "yazi": "Ucunda ne çalıştırıyorsun abi?",
+     "yazi_html": "Ucunda ne çalıştırıyorsun abi?",
+     "t0": 3.823,
+     "t1": 5.956,
+     "kay": 6.176,
+     "sil": 9.386
+    },
+    {
+     "kim": "m",
+     "ad": "MÜŞTERİ",
+     "taraf": "sol",
+     "yazi": "Spiral çalıştırıyorum. 2.000 watt.",
+     "yazi_html": "Spiral çalıştırıyorum. <mark>2.000 watt</mark>.",
+     "t0": 6.176,
+     "t1": 9.166,
+     "kay": 9.386,
+     "sil": 12.266
+    },
+    {
+     "kim": "h",
+     "ad": "HIRDAVATÇI",
+     "taraf": "sag",
+     "yazi": "Kablo makarada sarılı mı duruyor abi?",
+     "yazi_html": "Kablo makarada <mark>sarılı</mark> mı duruyor abi?",
+     "t0": 9.386,
+     "t1": 12.046,
+     "kay": 12.266,
+     "sil": 15.456
+    },
+    {
+     "kim": "m",
+     "ad": "MÜŞTERİ",
+     "taraf": "sol",
+     "yazi": "Sarılı tabii. Yere mi yayacağım koca kabloyu?",
+     "yazi_html": "Sarılı tabii. Yere mi yayacağım koca kabloyu?",
+     "t0": 12.266,
+     "t1": 15.236,
+     "kay": 15.456,
+     "sil": 20.114
+    },
+    {
+     "kim": "h",
+     "ad": "HIRDAVATÇI",
+     "taraf": "sag",
+     "yazi": "Yayacaksın abi. Sarılı kablo ısıyı atamaz, termik atar.",
+     "yazi_html": "Yayacaksın abi. Sarılı kablo ısıyı atamaz, <mark>termik atar</mark>.",
+     "t0": 15.456,
+     "t1": 19.594,
+     "kay": 20.114,
+     "sil": 20.114
+    }
+   ],
+   "ders": {
+    "kicker": "USTA NOTU",
+    "baslik": [
+     "GÜÇLÜ ALETTE",
+     "MAKARAYI TAM AÇ"
+    ],
+    "maddeler": [
+     "Sarılı kablo ısınır",
+     "1.500 W üstü: kabloyu tamamen aç",
+     "Sınır makaranın etiketinde yazar"
+    ],
+    "kim": "h",
+    "yazi": "Kaydet, lazım olur",
+    "ses": "Kaydet, lazım olur.",
+    "s0": 20.114,
+    "t0": 21.574,
+    "t1": 23.197
+   },
+   "uzat": 17.15,
+   "kart": 23.897,
+   "bg_gecis": 20.014,
+   "sahneler": [
+    {
+     "file": "work/dukkan/d-3594.mp4",
+     "start": 0.3,
+     "hiz": 0.5,
+     "sure": 11.0
+    },
+    {
+     "file": "work/dukkan/d-3601.mp4",
+     "start": 0.2,
+     "hiz": 0.45
+    }
+   ],
+   "seslendirme": "yapay (Supertonic; bedava, yayınlanabilir)",
+   "kapanis_tur": "slogan",
    "kapanis_k": "SEN TARİF ET",
    "search_code": "BİZ BULURUZ",
    "kapak_ms": 900,
-   "caption": "“Usta, 13'lük cıvata ver.” 13 anahtar giren cıvata aslında M8'dir. 🔩\n\nCıvata anahtar ağzıyla değil, çapıyla istenir: M6 → 10, M8 → 13, M10 → 17, M12 → 19 mm anahtar (DIN 933).\n\nSen yine tarif et, biz buluruz.\n\n💾 Kaydet, lazım olur.\n📤 “13'lük” diyen ustana gönder.\n➕ Takip et: her hafta tezgâhtan yeni hikâye.\n🛒 tuzlahirdavat.com.tr\n✉️ Sipariş: satis5@tuzlacivata.com.tr\n📞 0542 189 02 69\n\n#cıvata #hırdavat #usta #sanayi #tuzlahırdavat",
-   "kaynak": "Anahtar ağzı (DIN 933): M6 10, M8 13, M10 17, M12 19 mm (TorqBolt ve Fastenal DIN 933 föyü; 3 Aralık 2026'da doğrulandı).",
-   "kaynak_video": "Kullanıcının kendi dükkân çekimleri (3601 tezgâh, 3592 el aletleri duvarı).",
-   "senaryo_kaynagi": "claude/senaryolu-videolar.md, senaryo 5 (kullanıcı ElevenLabs denemesini beğenmişti); bu sürüm bedava sesle.",
-   "medya": "posts/ek/tezgahta-on-ucluk-civata",
-   "taslak": "taslak/sahne/on-ucluk-civata.json",
-   "senaryo": "taslak/sahne/on-ucluk-civata.senaryo.json",
-   "not": "30 Aralık 2026: kullanıcı gönderilen videolar için \"Bunlar onaylı\" dedi. Planlı gönderilere dokunulmadı; sıradaki boş güne girer, Pazar onay mesajında gösterilir. Anahtar ağzı tablosu 4 Ocak 2027 'M10'a kaç anahtar?' videosuyla aynı: en erken 1 Şubat 2027 haftasında yayınla."
+   "caption": "“Makara ısınıp atıyor, bozuk!” Bozuk değil: kablo sarılı duruyor. 🔌\n\nSarılı kablo ısıyı atamaz. Spiral gibi güçlü aletlerde (1.500 W üstü) makarayı tamamen aç. Sınır, makaranın etiketinde sarılı ve açık hâl için ayrı ayrı yazar.\n\n💾 Kaydet, lazım olur.\n📤 Şantiyedeki arkadaşına gönder.\n🔎 Sitede “makaralı kablo” arat\n🛒 tuzlahirdavat.com.tr\n✉️ Sipariş: satis5@tuzlacivata.com.tr\n📞 0542 189 02 69\n\n#kablomakarası #elektrik #şantiye #hırdavat #tuzlahırdavat",
+   "kaynak": "Brennenstuhl 'Why you should always unwind a cable reel completely': sarılı kabloda ısı zor dağılır; 1.500 W üstü alet yalnız tamamen açılmış kabloyla; termik koruma yaklaşık 65 °C'ta keser; etikette sarılı ve açık hâl için ayrı sınır yazar.",
+   "kaynak_video": "Kullanıcının kendi dükkân çekimleri (3594, 3601).",
+   "senaryo_kaynagi": "claude/harita-sevkiyat-videosu.md (kurgu kataloğu), kurgu 68 (Kablo makarası); bilgiler katalogdaki 'Doğrulanan bilgiler' bölümünden.",
+   "medya": "posts/ek/tezgahta-kablo-makarasi",
+   "taslak": "taslak/sahne/k68-makara.json",
+   "senaryo": "taslak/sahne/k68-makara.senaryo.json",
+   "not": "31 Aralık 2026: kullanıcı \"En iyisi neyse karar ver ve uygula\" dedi; bu video yayına alındı (bedava ses, Çarşamba 10:00, normal Reels). Bitmiş video; yeniden üretilmez."
+  },
+  {
+   "key": "usta-cirak-alti-kose-lokma",
+   "format": "reel",
+   "template": "reel_sahne",
+   "stil": "sinematik",
+   "group": "el-aleti",
+   "kanca_kalibi": "senaryo",
+   "tag": "USTA İLE ÇIRAK",
+   "dizi": "USTA İLE ÇIRAK",
+   "kanca": [
+    "SOMUNUN KÖŞESİ",
+    "YUVARLANDI. NEDEN?"
+   ],
+   "replikler": [
+    {
+     "kim": "c",
+     "ad": "ÇIRAK",
+     "taraf": "sol",
+     "yazi": "Usta, somunun köşeleri yuvarlandı. Lokma boşa dönüyor!",
+     "yazi_html": "Usta, somunun köşeleri <mark>yuvarlandı</mark>. Lokma boşa dönüyor!",
+     "t0": 0.25,
+     "t1": 4.308,
+     "kay": 4.528,
+     "sil": 7.913
+    },
+    {
+     "kim": "u",
+     "ad": "USTA",
+     "taraf": "sag",
+     "yazi": "Hangi lokmayı taktın oğlum, göster bakayım.",
+     "yazi_html": "Hangi lokmayı taktın oğlum, göster bakayım.",
+     "t0": 4.528,
+     "t1": 7.693,
+     "kay": 7.913,
+     "sil": 11.5
+    },
+    {
+     "kim": "c",
+     "ad": "ÇIRAK",
+     "taraf": "sol",
+     "yazi": "12 köşe taktım usta. Kolay oturuyor diye.",
+     "yazi_html": "<mark>12 köşe</mark> taktım usta. Kolay oturuyor diye.",
+     "t0": 7.913,
+     "t1": 11.28,
+     "kay": 11.5,
+     "sil": 16.471
+    },
+    {
+     "kim": "u",
+     "ad": "USTA",
+     "taraf": "sag",
+     "yazi": "Sıkışmış somuna 12 köşe takılmaz. Köşeden tutar, köşeyi yer.",
+     "yazi_html": "Sıkışmış somuna 12 köşe takılmaz. Köşeden tutar, köşeyi yer.",
+     "t0": 11.5,
+     "t1": 16.251,
+     "kay": 16.471,
+     "sil": 18.876
+    },
+    {
+     "kim": "c",
+     "ad": "ÇIRAK",
+     "taraf": "sol",
+     "yazi": "Peki hangisini takacaktım usta?",
+     "yazi_html": "Peki hangisini takacaktım usta?",
+     "t0": 16.471,
+     "t1": 18.656,
+     "kay": 18.876,
+     "sil": 22.966
+    },
+    {
+     "kim": "u",
+     "ad": "USTA",
+     "taraf": "sag",
+     "yazi": "6 köşe lokma. Somunu düz yüzünden kavrar.",
+     "yazi_html": "<mark>6 köşe</mark> lokma. Somunu düz yüzünden kavrar.",
+     "t0": 18.876,
+     "t1": 22.446,
+     "kay": 22.966,
+     "sil": 22.966
+    }
+   ],
+   "ders": {
+    "kicker": "USTA NOTU",
+    "baslik": [
+     "SIKIŞMIŞ SOMUNA",
+     "6 KÖŞE LOKMA"
+    ],
+    "maddeler": [
+     "6 köşe: düz yüzden tutar",
+     "12 köşe: dar yerde kolay oturur",
+     "Sıkışmış, paslı somunda 6 köşe"
+    ],
+    "kim": "u",
+    "yazi": "Kaydet, çırağına gönder",
+    "ses": "Kaydet, çırağına gönder.",
+    "s0": 22.966,
+    "t0": 24.426,
+    "t1": 26.327
+   },
+   "uzat": 20.28,
+   "kart": 27.027,
+   "bg_gecis": 22.866,
+   "sahneler": [
+    {
+     "file": "work/stok/pexels-9373200.mp4",
+     "url": "https://www.pexels.com/download/video/9373200/",
+     "start": 9,
+     "x": 0.62,
+     "sure": 10.0
+    },
+    {
+     "file": "work/dukkan/d-3596.mp4",
+     "start": 0.2,
+     "hiz": 0.4
+    }
+   ],
+   "seslendirme": "yapay (Supertonic; bedava, yayınlanabilir)",
+   "kapanis_tur": "slogan",
+   "kapanis_k": "SIKIŞMIŞ SOMUNA",
+   "search_code": "6 KÖŞE LOKMA",
+   "kapak_ms": 900,
+   "caption": "Somunun köşeleri yuvarlandı, lokma boşa dönüyor. Neden? 12 köşe lokma sıkışmış somunu köşesinden tutar. 🔩\n\n6 köşe lokma somunu düz yüzünden kavrar; sıkışmış ve paslı somunda onu kullan. 12 köşe dar yerde kolay oturur, işi o.\n\n💾 Kaydet, lazım olur.\n📤 Çırağına gönder.\n➕ Takip et: her hafta yeni usta hikâyesi.\n🔎 Sitede “lokma” arat\n🛒 tuzlahirdavat.com.tr\n✉️ Sipariş: satis5@tuzlacivata.com.tr\n📞 0542 189 02 69\n\n#lokmatakımı #elaletleri #otoservis #usta #tuzlahırdavat",
+   "kaynak": "6 köşe lokma somunun düz yüzeylerinden, 12 köşe köşelerine yakın yerden tutar (Misumi); 12 köşe sıkışmış bağlantıda köşeleri yuvarlayabilir (Family Handyman, Hagerty); dar yerde daha kolay oturur (Tekton); sıkışmış ve paslı cıvatada 6 köşe önerilir (Olsa Tools).",
+   "kaynak_video": "Pexels 9373200 (lokmayla sıkılan cıvata), kullanıcının dükkân çekimi (3596).",
+   "senaryo_kaynagi": "claude/harita-sevkiyat-videosu.md (kurgu kataloğu), kurgu 73 (6 köşe mi, 12 köşe mi); bilgiler katalogdaki 'Doğrulanan bilgiler' bölümünden.",
+   "medya": "posts/ek/usta-cirak-alti-kose-lokma",
+   "taslak": "taslak/sahne/k73-lokma.json",
+   "senaryo": "taslak/sahne/k73-lokma.senaryo.json",
+   "not": "31 Aralık 2026: kullanıcı \"En iyisi neyse karar ver ve uygula\" dedi; bu video yayına alındı (bedava ses, Çarşamba 10:00, normal Reels). Bitmiş video; yeniden üretilmez."
   },
   {
    "key": "usta-cirak-yarida-kaldi",
@@ -1092,6 +1344,809 @@
    "taslak": "taslak/sahne/yarida-kaldi.json",
    "senaryo": "taslak/sahne/yarida-kaldi.senaryo.json",
    "not": "30 Aralık 2026: kullanıcı gönderilen videolar için \"Bunlar onaylı\" dedi. Planlı gönderilere dokunulmadı; sıradaki boş güne girer, Pazar onay mesajında gösterilir."
+  },
+  {
+   "key": "tezgahta-metrenin-ucu",
+   "format": "reel",
+   "template": "reel_sahne",
+   "stil": "sinematik",
+   "group": "olcu",
+   "kanca_kalibi": "senaryo",
+   "tag": "TEZGÂHTA",
+   "dizi": "TEZGÂHTA",
+   "kanca": [
+    "“BU METRE BOZUK,",
+    "UCU OYNUYOR!”"
+   ],
+   "replikler": [
+    {
+     "kim": "m",
+     "ad": "MÜŞTERİ",
+     "taraf": "sol",
+     "yazi": "Usta, bu metre bozuk çıktı. Ucu oynuyor, değiştir şunu.",
+     "yazi_html": "Usta, bu metre <mark>bozuk</mark> çıktı. Ucu oynuyor, değiştir şunu.",
+     "t0": 0.25,
+     "t1": 3.887,
+     "kay": 4.107,
+     "sil": 7.634
+    },
+    {
+     "kim": "h",
+     "ad": "HIRDAVATÇI",
+     "taraf": "sag",
+     "yazi": "Dur abi, bozuk değil o. O uç bilerek oynar.",
+     "yazi_html": "Dur abi, bozuk değil o. O uç <mark>bilerek</mark> oynar.",
+     "t0": 4.107,
+     "t1": 7.414,
+     "kay": 7.634,
+     "sil": 10.802
+    },
+    {
+     "kim": "m",
+     "ad": "MÜŞTERİ",
+     "taraf": "sol",
+     "yazi": "Bilerek mi? Sallanan metreyle ölçü mü alınır?",
+     "yazi_html": "Bilerek mi? Sallanan metreyle ölçü mü alınır?",
+     "t0": 7.634,
+     "t1": 10.582,
+     "kay": 10.802,
+     "sil": 15.892
+    },
+    {
+     "kim": "h",
+     "ad": "HIRDAVATÇI",
+     "taraf": "sag",
+     "yazi": "Kalınlığı kadar oynar abi. Çekince dışarı kayar, dayayınca içeri girer.",
+     "yazi_html": "Kalınlığı kadar oynar abi. Çekince dışarı kayar, dayayınca <mark>içeri girer</mark>.",
+     "t0": 10.802,
+     "t1": 15.672,
+     "kay": 15.892,
+     "sil": 19.22
+    },
+    {
+     "kim": "m",
+     "ad": "MÜŞTERİ",
+     "taraf": "sol",
+     "yazi": "Eyvah. Ben dün perçinini çakıp sabitledim!",
+     "yazi_html": "Eyvah. Ben dün perçinini çakıp sabitledim!",
+     "t0": 15.892,
+     "t1": 19.0,
+     "kay": 19.22,
+     "sil": 22.59
+    },
+    {
+     "kim": "h",
+     "ad": "HIRDAVATÇI",
+     "taraf": "sag",
+     "yazi": "O zaman sana yeni metre lazım abi.",
+     "yazi_html": "O zaman sana <mark>yeni metre</mark> lazım abi.",
+     "t0": 19.22,
+     "t1": 22.07,
+     "kay": 22.59,
+     "sil": 22.59
+    }
+   ],
+   "ders": {
+    "kicker": "USTA NOTU",
+    "baslik": [
+     "METRENİN UCU",
+     "SIFIRI AYARLAR"
+    ],
+    "maddeler": [
+     "Uç kendi kalınlığı kadar oynar",
+     "Çekince dışarı, dayayınca içeri",
+     "Perçinini sıkma, sabitleme"
+    ],
+    "kim": "h",
+    "yazi": "Kaydet, lazım olur",
+    "ses": "Kaydet, lazım olur.",
+    "s0": 22.59,
+    "t0": 24.05,
+    "t1": 25.673
+   },
+   "uzat": 19.62,
+   "kart": 26.373,
+   "bg_gecis": 22.49,
+   "sahneler": [
+    {
+     "file": "work/dukkan/d-3601.mp4",
+     "start": 0.2,
+     "hiz": 0.45,
+     "sure": 11.0
+    },
+    {
+     "file": "work/dukkan/d-3592.mp4",
+     "start": 0.3,
+     "hiz": 0.55
+    }
+   ],
+   "seslendirme": "yapay (Supertonic; bedava, yayınlanabilir)",
+   "kapanis_tur": "slogan",
+   "kapanis_k": "SEN TARİF ET",
+   "search_code": "BİZ BULURUZ",
+   "kapak_ms": 900,
+   "caption": "“Bu metre bozuk, ucu oynuyor!” Bozuk değil: şerit metrenin ucu bilerek oynar. 📏\n\nUç kendi kalınlığı kadar kayar. Çekerek ölçerken dışarı çıkar, dayayarak ölçerken içeri girer; iki durumda da ölçü doğru çıkar. Perçinini sıkıp sabitleme.\n\n💾 Kaydet, lazım olur.\n📤 Metresini “tamir eden” ustaya gönder.\n➕ Takip et: her hafta tezgâhtan yeni hikâye.\n🔎 Sitede “şerit metre” arat\n🛒 tuzlahirdavat.com.tr\n✉️ Sipariş: satis5@tuzlacivata.com.tr\n📞 0542 189 02 69\n\n#şeritmetre #ölçüaletleri #usta #hırdavat #tuzlahırdavat",
+   "kaynak": "Kanca kendi kalınlığı kadar oynar; dıştan ve içten ölçüde ölçü doğru çıkar (Stanley açıklaması, This Old House, Pro Tool Reviews). 'Sabitleme' öğüdü bu anlatımdan çıkarım.",
+   "kaynak_video": "Kullanıcının kendi dükkân çekimleri (3601, 3592).",
+   "senaryo_kaynagi": "claude/harita-sevkiyat-videosu.md (kurgu kataloğu), kurgu 35 (Metrenin ucu); bilgiler katalogdaki 'Doğrulanan bilgiler' bölümünden.",
+   "medya": "posts/ek/tezgahta-metrenin-ucu",
+   "taslak": "taslak/sahne/k35-metre.json",
+   "senaryo": "taslak/sahne/k35-metre.senaryo.json",
+   "not": "31 Aralık 2026: kullanıcı \"En iyisi neyse karar ver ve uygula\" dedi; bu video yayına alındı (bedava ses, Çarşamba 10:00, normal Reels). Bitmiş video; yeniden üretilmez. 1 Ocak 2027 lazer metre Reels'iyle arasında en az 4 hafta olsun.",
+   "en_erken": "2027-01-29"
+  },
+  {
+   "key": "usta-cirak-klik-dedi",
+   "format": "reel",
+   "template": "reel_sahne",
+   "stil": "sinematik",
+   "group": "el-aleti",
+   "kanca_kalibi": "senaryo",
+   "tag": "USTA İLE ÇIRAK",
+   "dizi": "USTA İLE ÇIRAK",
+   "kanca": [
+    "TORK ANAHTARI",
+    "KLİK DEDİ. DEVAM MI?"
+   ],
+   "replikler": [
+    {
+     "kim": "c",
+     "ad": "ÇIRAK",
+     "taraf": "sol",
+     "yazi": "Usta, tork anahtarı klik dedi. Garanti olsun diye bir daha asıldım.",
+     "yazi_html": "Usta, tork anahtarı <mark>klik</mark> dedi. Garanti olsun diye bir daha asıldım.",
+     "t0": 0.25,
+     "t1": 4.944,
+     "kay": 5.164,
+     "sil": 8.853
+    },
+    {
+     "kim": "u",
+     "ad": "USTA",
+     "taraf": "sag",
+     "yazi": "Asılmayacaksın oğlum. Klik, bırak demek.",
+     "yazi_html": "Asılmayacaksın oğlum. Klik, <mark>bırak</mark> demek.",
+     "t0": 5.164,
+     "t1": 8.633,
+     "kay": 8.853,
+     "sil": 11.506
+    },
+    {
+     "kim": "c",
+     "ad": "ÇIRAK",
+     "taraf": "sol",
+     "yazi": "Biraz fazla sıksam ne olur usta?",
+     "yazi_html": "Biraz fazla sıksam ne olur usta?",
+     "t0": 8.853,
+     "t1": 11.286,
+     "kay": 11.506,
+     "sil": 16.033
+    },
+    {
+     "kim": "u",
+     "ad": "USTA",
+     "taraf": "sag",
+     "yazi": "Fazlası fazladır oğlum. O ayar boşuna yapılmadı.",
+     "yazi_html": "Fazlası fazladır oğlum. O ayar boşuna yapılmadı.",
+     "t0": 11.506,
+     "t1": 15.813,
+     "kay": 16.033,
+     "sil": 19.943
+    },
+    {
+     "kim": "c",
+     "ad": "ÇIRAK",
+     "taraf": "sol",
+     "yazi": "Tamam usta. İş bitti, anahtarı çantaya atıyorum.",
+     "yazi_html": "Tamam usta. İş bitti, anahtarı çantaya atıyorum.",
+     "t0": 16.033,
+     "t1": 19.723,
+     "kay": 19.943,
+     "sil": 24.32
+    },
+    {
+     "kim": "u",
+     "ad": "USTA",
+     "taraf": "sag",
+     "yazi": "Dur. Önce ayarını en düşüğe al, yay yorulmasın.",
+     "yazi_html": "Dur. Önce ayarını <mark>en düşüğe</mark> al, yay yorulmasın.",
+     "t0": 19.943,
+     "t1": 23.8,
+     "kay": 24.32,
+     "sil": 24.32
+    }
+   ],
+   "ders": {
+    "kicker": "USTA NOTU",
+    "baslik": [
+     "KLİK DUYDUN MU,",
+     "BIRAK"
+    ],
+    "maddeler": [
+     "Klikten sonra çekme",
+     "İş bitince en düşük ayara al",
+     "Sıfıra değil, ölçeğin en altına"
+    ],
+    "kim": "u",
+    "yazi": "Kaydet, çırağına gönder",
+    "ses": "Kaydet, çırağına gönder.",
+    "s0": 24.32,
+    "t0": 25.78,
+    "t1": 27.681
+   },
+   "uzat": 21.63,
+   "kart": 28.381,
+   "bg_gecis": 24.22,
+   "sahneler": [
+    {
+     "file": "work/dukkan/d-3592.mp4",
+     "start": 0.3,
+     "hiz": 0.5,
+     "sure": 11.0
+    },
+    {
+     "file": "work/stok/pexels-9373200.mp4",
+     "url": "https://www.pexels.com/download/video/9373200/",
+     "start": 20,
+     "x": 0.6
+    }
+   ],
+   "seslendirme": "yapay (Supertonic; bedava, yayınlanabilir)",
+   "kapanis_tur": "slogan",
+   "kapanis_k": "KLİK DUYDUN MU",
+   "search_code": "BIRAK",
+   "kapak_ms": 900,
+   "caption": "Tork anahtarı klik dedi. Devam mı? Hayır: klik, bırak demek. 🔧\n\nKlikten sonra asılırsan cıvatayı ayarından fazla sıkarsın. İş bitince anahtarı ölçeğinin en düşük değerine al; içindeki yay yorulmasın.\n\n💾 Kaydet, lazım olur.\n📤 Çırağına gönder.\n➕ Takip et: her hafta yeni usta hikâyesi.\n🔎 Sitede “tork anahtarı” arat\n🛒 tuzlahirdavat.com.tr\n✉️ Sipariş: satis5@tuzlacivata.com.tr\n📞 0542 189 02 69\n\n#torkanahtarı #elaletleri #otoservis #usta #tuzlahırdavat",
+   "kaynak": "Klik, çekmeyi bırakma işaretidir; klikten sonra çekmek fazla sıkar (Tekton, Park Tool). Kullanılmadığında ölçeğin en düşük değerine alınır, sıfıra değil (Park Tool, Tekton, Lowe's).",
+   "kaynak_video": "Kullanıcının dükkân çekimi (3592), Pexels 9373200.",
+   "senaryo_kaynagi": "claude/harita-sevkiyat-videosu.md (kurgu kataloğu), kurgu 80 (Tork anahtarı klik dedi); bilgiler katalogdaki 'Doğrulanan bilgiler' bölümünden.",
+   "medya": "posts/ek/usta-cirak-klik-dedi",
+   "taslak": "taslak/sahne/k80-klik.json",
+   "senaryo": "taslak/sahne/k80-klik.senaryo.json",
+   "not": "31 Aralık 2026: kullanıcı \"En iyisi neyse karar ver ve uygula\" dedi; bu video yayına alındı (bedava ses, Çarşamba 10:00, normal Reels). Bitmiş video; yeniden üretilmez."
+  },
+  {
+   "key": "tezgahta-on-ucluk-civata",
+   "format": "reel",
+   "template": "reel_sahne",
+   "stil": "sinematik",
+   "group": "senaryo",
+   "kanca_kalibi": "senaryo",
+   "tag": "TEZGÂHTA",
+   "dizi": "TEZGÂHTA",
+   "kanca": [
+    "“USTA, 13'LÜK",
+    "CIVATA VER.”"
+   ],
+   "replikler": [
+    {
+     "kim": "m",
+     "ad": "MÜŞTERİ",
+     "taraf": "sol",
+     "yazi": "Usta, bana 13'lük cıvata ver.",
+     "t0": 0.25,
+     "t1": 2.387,
+     "kay": 2.607,
+     "sil": 6.777
+    },
+    {
+     "kim": "h",
+     "ad": "HIRDAVATÇI",
+     "taraf": "sag",
+     "yazi": "13'lük mü? Anahtarı mı 13, cıvatası mı?",
+     "t0": 2.607,
+     "t1": 6.557,
+     "kay": 6.777,
+     "sil": 9.615
+    },
+    {
+     "kim": "m",
+     "ad": "MÜŞTERİ",
+     "taraf": "sol",
+     "yazi": "Ne fark eder, 13 anahtar giriyor işte.",
+     "t0": 6.777,
+     "t1": 9.395,
+     "kay": 9.615,
+     "sil": 14.553
+    },
+    {
+     "kim": "h",
+     "ad": "HIRDAVATÇI",
+     "taraf": "sag",
+     "yazi": "O zaman senin cıvata 8'lik abi. Anahtar 13, cıvata 8.",
+     "t0": 9.615,
+     "t1": 14.333,
+     "kay": 14.553,
+     "sil": 17.193
+    },
+    {
+     "kim": "m",
+     "ad": "MÜŞTERİ",
+     "taraf": "sol",
+     "yazi": "Yirmi yıldır 13'lük diyorum ben buna!",
+     "t0": 14.553,
+     "t1": 16.973,
+     "kay": 17.193,
+     "sil": 20.42
+    },
+    {
+     "kim": "h",
+     "ad": "HIRDAVATÇI",
+     "taraf": "sag",
+     "yazi": "Sen yine öyle de abi. Biz anlarız.",
+     "t0": 17.193,
+     "t1": 19.9,
+     "kay": 20.42,
+     "sil": 20.42
+    }
+   ],
+   "ders": {
+    "kicker": "USTA NOTU",
+    "baslik": [
+     "ANAHTARLA DEĞİL,",
+     "ÇAPLA İSTE"
+    ],
+    "satirlar": [
+     {
+      "a": "M6",
+      "b": "10"
+     },
+     {
+      "a": "M8",
+      "b": "13"
+     },
+     {
+      "a": "M10",
+      "b": "17"
+     },
+     {
+      "a": "M12",
+      "b": "19"
+     }
+    ],
+    "birim": "mm anahtar",
+    "not": "DIN 933 altı köşe başlı cıvata",
+    "kim": "h",
+    "yazi": "Kaydet, lazım olur",
+    "ses": "Kaydet, lazım olur.",
+    "s0": 20.42,
+    "t0": 22.2,
+    "t1": 23.823
+   },
+   "uzat": 17.77,
+   "kart": 24.523,
+   "bg_gecis": 20.32,
+   "sahneler": [
+    {
+     "file": "work/dukkan/d-3601.mp4",
+     "start": 0.2,
+     "hiz": 0.45,
+     "sure": 11.0
+    },
+    {
+     "file": "work/dukkan/d-3592.mp4",
+     "start": 0.3,
+     "hiz": 0.55
+    }
+   ],
+   "seslendirme": "yapay (Supertonic; bedava, yayınlanabilir)",
+   "kapanis_tur": "slogan",
+   "kapanis_k": "SEN TARİF ET",
+   "search_code": "BİZ BULURUZ",
+   "kapak_ms": 900,
+   "caption": "“Usta, 13'lük cıvata ver.” 13 anahtar giren cıvata aslında M8'dir. 🔩\n\nCıvata anahtar ağzıyla değil, çapıyla istenir: M6 → 10, M8 → 13, M10 → 17, M12 → 19 mm anahtar (DIN 933).\n\nSen yine tarif et, biz buluruz.\n\n💾 Kaydet, lazım olur.\n📤 “13'lük” diyen ustana gönder.\n➕ Takip et: her hafta tezgâhtan yeni hikâye.\n🛒 tuzlahirdavat.com.tr\n✉️ Sipariş: satis5@tuzlacivata.com.tr\n📞 0542 189 02 69\n\n#cıvata #hırdavat #usta #sanayi #tuzlahırdavat",
+   "kaynak": "Anahtar ağzı (DIN 933): M6 10, M8 13, M10 17, M12 19 mm (TorqBolt ve Fastenal DIN 933 föyü; 3 Aralık 2026'da doğrulandı).",
+   "kaynak_video": "Kullanıcının kendi dükkân çekimleri (3601 tezgâh, 3592 el aletleri duvarı).",
+   "senaryo_kaynagi": "claude/senaryolu-videolar.md, senaryo 5 (kullanıcı ElevenLabs denemesini beğenmişti); bu sürüm bedava sesle.",
+   "medya": "posts/ek/tezgahta-on-ucluk-civata",
+   "taslak": "taslak/sahne/on-ucluk-civata.json",
+   "senaryo": "taslak/sahne/on-ucluk-civata.senaryo.json",
+   "not": "30 Aralık 2026: kullanıcı gönderilen videolar için \"Bunlar onaylı\" dedi. Planlı gönderilere dokunulmadı; sıradaki boş güne girer, Pazar onay mesajında gösterilir. Anahtar ağzı tablosu 4 Ocak 2027 'M10'a kaç anahtar?' videosuyla aynı: en erken 1 Şubat 2027 haftasında yayınla.",
+   "en_erken": "2027-02-01"
+  },
+  {
+   "key": "usta-cirak-cit",
+   "format": "reel",
+   "template": "reel_sahne",
+   "stil": "sinematik",
+   "group": "senaryo",
+   "kanca_kalibi": "senaryo",
+   "tag": "USTA İLE ÇIRAK",
+   "dizi": "USTA İLE ÇIRAK",
+   "kanca": [
+    "ÇIT.",
+    "KILAVUZ İÇERİDE KALDI."
+   ],
+   "replikler": [
+    {
+     "kim": "c",
+     "ad": "ÇIRAK",
+     "taraf": "sol",
+     "yazi": "Usta duymadı inşallah...",
+     "yazi_html": "Usta duymadı inşallah...",
+     "t0": 1.15,
+     "t1": 3.355,
+     "kay": 3.575,
+     "sil": 5.496
+    },
+    {
+     "kim": "u",
+     "ad": "USTA",
+     "taraf": "sag",
+     "yazi": "Duydum oğlum, duydum.",
+     "yazi_html": "Duydum oğlum, duydum.",
+     "t0": 3.575,
+     "t1": 5.276,
+     "kay": 5.496,
+     "sil": 7.848
+    },
+    {
+     "kim": "u",
+     "ad": "USTA",
+     "taraf": "sag",
+     "yazi": "Tek seferde mi çektin?",
+     "yazi_html": "Tek seferde mi çektin?",
+     "t0": 5.496,
+     "t1": 7.628,
+     "kay": 7.848,
+     "sil": 9.859
+    },
+    {
+     "kim": "c",
+     "ad": "ÇIRAK",
+     "taraf": "sol",
+     "yazi": "Hızlı biter dedim...",
+     "yazi_html": "Hızlı biter dedim...",
+     "t0": 7.848,
+     "t1": 9.639,
+     "kay": 9.859,
+     "sil": 14.245
+    },
+    {
+     "kim": "u",
+     "ad": "USTA",
+     "taraf": "sag",
+     "yazi": "Yarım tur ileri, çeyrek tur geri. Talaşı kır, yağını ver.",
+     "yazi_html": "Yarım tur ileri, çeyrek tur geri. Talaşı kır, yağını ver.",
+     "t0": 9.859,
+     "t1": 14.025,
+     "kay": 14.245,
+     "sil": 16.728
+    },
+    {
+     "kim": "c",
+     "ad": "ÇIRAK",
+     "taraf": "sol",
+     "yazi": "Peki deliği kaçla delecektim?",
+     "yazi_html": "Peki deliği kaçla delecektim?",
+     "t0": 14.245,
+     "t1": 16.508,
+     "kay": 16.728,
+     "sil": 20.608
+    },
+    {
+     "kim": "u",
+     "ad": "USTA",
+     "taraf": "sag",
+     "yazi": "8'lik kılavuza 6,8 matkap.",
+     "yazi_html": "8'lik kılavuza 6,8 matkap.",
+     "t0": 16.728,
+     "t1": 20.088,
+     "kay": 20.608,
+     "sil": 20.608
+    }
+   ],
+   "ders": {
+    "kicker": "USTA NOTU",
+    "baslik": [
+     "KILAVUZ",
+     "KIRILMASIN DİYE"
+    ],
+    "maddeler": [
+     "M8 kılavuza 6,8 mm matkap",
+     "Yarım tur ileri, çeyrek tur geri",
+     "Kesme yağı kullan"
+    ],
+    "kim": "u",
+    "yazi": "Kaydet, lazım olur",
+    "ses": "Kaydet, lazım olur.",
+    "s0": 20.608,
+    "t0": 22.068,
+    "t1": 23.754
+   },
+   "uzat": 17.7,
+   "kart": 24.454,
+   "bg_gecis": 20.508,
+   "sahneler": [
+    {
+     "file": "work/stok/pexels-8926451.mp4",
+     "url": "https://www.pexels.com/download/video/8926451/",
+     "start": 1.0,
+     "x": 0.5,
+     "sure": 9.0
+    },
+    {
+     "file": "work/stok/pexels-29913842.mp4",
+     "url": "https://www.pexels.com/download/video/29913842/",
+     "start": 1.0,
+     "x": 0.5
+    }
+   ],
+   "seslendirme": "yapay (Supertonic; bedava, yayınlanabilir)",
+   "kapanis_tur": "slogan",
+   "kapanis_k": "YARIM TUR İLERİ",
+   "search_code": "ÇEYREK TUR GERİ",
+   "kapak_ms": 900,
+   "caption": "Çıt. Kılavuz içeride kaldı. Neden kırılır, nasıl kırılmaz? 🔧\n\nTek seferde çekme: yarım tur ileri, çeyrek tur geri; talaşı kır, yağını ver. M8 kılavuzdan önce 6,8 mm matkapla del.\n\n💾 Kaydet, lazım olur.\n📤 Çırağına gönder.\n➕ Takip et: her hafta yeni usta hikâyesi.\n🔎 Sitede “kılavuz” arat\n🛒 tuzlahirdavat.com.tr\n✉️ Sipariş: satis5@tuzlacivata.com.tr\n📞 0542 189 02 69\n\n#kılavuz #torna #usta #imalat #tuzlahırdavat",
+   "kaynak": "Dağarcık yd-kilavuz-kirma (geri çevirmek talaşı kırar; Sheldon Brown, ToolGuyd); M8 kılavuz ön deliği 6,8 mm (doğrulandı).",
+   "kaynak_video": "Pexels 8926451 (metale giren matkap), Pexels 29913842 (metal delme).",
+   "senaryo_kaynagi": "claude/senaryolu-videolar.md, senaryo 3.",
+   "medya": "posts/ek/usta-cirak-cit",
+   "taslak": "taslak/sahne/cit.json",
+   "senaryo": "taslak/sahne/cit.senaryo.json",
+   "not": "31 Aralık 2026: kullanıcı \"En iyisi neyse karar ver ve uygula\" dedi; bu video yayına alındı (bedava ses, Çarşamba 10:00, normal Reels). Bitmiş video; yeniden üretilmez. 18 Ocak 2027 kılavuz matkabı dersiyle arasında en az 4 hafta olsun.",
+   "en_erken": "2027-02-15"
+  },
+  {
+   "key": "tezgahta-denizin-dibinde",
+   "format": "reel",
+   "template": "reel_sahne",
+   "stil": "sinematik",
+   "group": "senaryo",
+   "kanca_kalibi": "senaryo",
+   "tag": "TEZGÂHTA",
+   "dizi": "TEZGÂHTA",
+   "kanca": [
+    "“PASLANMAZ OLSUN",
+    "YETER.” YETER Mİ?"
+   ],
+   "replikler": [
+    {
+     "kim": "a",
+     "ad": "MÜŞTERİ",
+     "taraf": "sol",
+     "yazi": "Yazlığın balkonuna korkuluk yaptırıyoruz. Paslanmaz cıvata lazım.",
+     "yazi_html": "Yazlığın balkonuna korkuluk yaptırıyoruz. Paslanmaz cıvata lazım.",
+     "t0": 0.25,
+     "t1": 5.192,
+     "kay": 5.412,
+     "sil": 7.648
+    },
+    {
+     "kim": "h",
+     "ad": "HIRDAVATÇI",
+     "taraf": "sag",
+     "yazi": "Yazlık nerede abla?",
+     "yazi_html": "Yazlık nerede abla?",
+     "t0": 5.412,
+     "t1": 7.428,
+     "kay": 7.648,
+     "sil": 11.325
+    },
+    {
+     "kim": "a",
+     "ad": "MÜŞTERİ",
+     "taraf": "sol",
+     "yazi": "Denizin dibinde. Balkondan olta atıyoruz!",
+     "yazi_html": "Denizin dibinde. Balkondan olta atıyoruz!",
+     "t0": 7.648,
+     "t1": 11.105,
+     "kay": 11.325,
+     "sil": 15.493
+    },
+    {
+     "kim": "h",
+     "ad": "HIRDAVATÇI",
+     "taraf": "sag",
+     "yazi": "O zaman A4 vereyim. Deniz kenarı A4 ister.",
+     "yazi_html": "O zaman A4 vereyim. Deniz kenarı A4 ister.",
+     "t0": 11.325,
+     "t1": 15.273,
+     "kay": 15.493,
+     "sil": 18.354
+    },
+    {
+     "kim": "a",
+     "ad": "MÜŞTERİ",
+     "taraf": "sol",
+     "yazi": "Normal paslanmaz olmaz mı?",
+     "yazi_html": "Normal paslanmaz olmaz mı?",
+     "t0": 15.493,
+     "t1": 18.134,
+     "kay": 18.354,
+     "sil": 24.05
+    },
+    {
+     "kim": "h",
+     "ad": "HIRDAVATÇI",
+     "taraf": "sag",
+     "yazi": "Normali A2 abla. A4'te molibden var, tuzlu suya daha dayanıklı.",
+     "yazi_html": "Normali A2 abla. A4'te molibden var, tuzlu suya daha dayanıklı.",
+     "t0": 18.354,
+     "t1": 23.53,
+     "kay": 24.05,
+     "sil": 24.05
+    }
+   ],
+   "ders": {
+    "kicker": "USTA NOTU",
+    "baslik": [
+     "PASLANMAZ:",
+     "NEREDE HANGİSİ?"
+    ],
+    "maddeler": [
+     "A2: genel kullanım",
+     "A4: deniz kenarı",
+     "A4'te molibden var"
+    ],
+    "yazi": "Kaydet, lazım olur",
+    "ses": "Kaydet, lazım olur.",
+    "kim": "h",
+    "s0": 24.05,
+    "t0": 25.51,
+    "t1": 27.133
+   },
+   "uzat": 21.08,
+   "kart": 27.833,
+   "bg_gecis": 23.95,
+   "sahneler": [
+    {
+     "file": "work/dukkan/d-3601.mp4",
+     "start": 0.2,
+     "hiz": 0.45,
+     "sure": 11.0
+    },
+    {
+     "file": "work/dukkan/d-3593.mp4",
+     "start": 0.3,
+     "hiz": 0.5
+    }
+   ],
+   "seslendirme": "yapay (Supertonic; bedava, yayınlanabilir)",
+   "kapanis_tur": "slogan",
+   "kapanis_k": "SEN TARİF ET",
+   "search_code": "BİZ BULURUZ",
+   "kapak_ms": 900,
+   "caption": "“Paslanmaz olsun yeter.” Deniz kenarında yeter mi? ⚓\n\nNormal paslanmaz A2'dir. Deniz kenarında A4 (316) kullanılır: içindeki molibden tuzlu suya daha dayanıklıdır.\n\nSen tarif et, biz buluruz.\n\n💾 Kaydet, lazım olur.\n📤 Yazlığı olan arkadaşına gönder.\n🔎 Sitede “A4-316” arat\n🛒 tuzlahirdavat.com.tr\n✉️ Sipariş: satis5@tuzlacivata.com.tr\n📞 0542 189 02 69\n\n#paslanmazcıvata #a4 #inox #yazlık #tuzlahırdavat",
+   "kaynak": "ISO 3506: A2 = 304 sınıfı, A4 = 316 sınıfı (molibdenli); klorürlü ortamda A4 önerilir (9 Aralık 'Deniz kenarına hangisi?' videosunun kaynağı).",
+   "kaynak_video": "Kullanıcının kendi dükkân çekimleri (3601 tezgâh, 3593 el aletleri).",
+   "senaryo_kaynagi": "claude/senaryolu-videolar.md, senaryo 6.",
+   "medya": "posts/ek/tezgahta-denizin-dibinde",
+   "taslak": "taslak/sahne/denizin-dibinde.json",
+   "senaryo": "taslak/sahne/denizin-dibinde.senaryo.json",
+   "not": "31 Aralık 2026: kullanıcı \"En iyisi neyse karar ver ve uygula\" dedi; bu video yayına alındı (bedava ses, Çarşamba 10:00, normal Reels). Bitmiş video; yeniden üretilmez. 19 Ocak 2027 A4 tersane filmiyle arasında en az 4 hafta olsun.",
+   "en_erken": "2027-02-16"
+  },
+  {
+   "key": "tezgahta-paslanmaz-delinmiyor",
+   "format": "reel",
+   "template": "reel_sahne",
+   "stil": "sinematik",
+   "group": "matkap",
+   "kanca_kalibi": "senaryo",
+   "tag": "TEZGÂHTA",
+   "dizi": "TEZGÂHTA",
+   "kanca": [
+    "“ÜÇ UÇ YAKTIM,",
+    "PASLANMAZ DELİNMİYOR!”"
+   ],
+   "replikler": [
+    {
+     "kim": "m",
+     "ad": "MÜŞTERİ",
+     "taraf": "sol",
+     "yazi": "Usta, üç tane uç yaktım. Bu paslanmaz delinmiyor!",
+     "yazi_html": "Usta, <mark>üç tane uç</mark> yaktım. Bu paslanmaz delinmiyor!",
+     "t0": 0.25,
+     "t1": 3.801,
+     "kay": 4.021,
+     "sil": 7.018
+    },
+    {
+     "kim": "h",
+     "ad": "HIRDAVATÇI",
+     "taraf": "sag",
+     "yazi": "Hangi uçla deliyorsun abi?",
+     "yazi_html": "Hangi uçla deliyorsun abi?",
+     "t0": 4.021,
+     "t1": 6.798,
+     "kay": 7.018,
+     "sil": 10.541
+    },
+    {
+     "kim": "m",
+     "ad": "MÜŞTERİ",
+     "taraf": "sol",
+     "yazi": "Siyah uç kullandım. Bir de şu altın renklisini.",
+     "yazi_html": "Siyah uç kullandım. Bir de şu <mark>altın</mark> renklisini.",
+     "t0": 7.018,
+     "t1": 10.321,
+     "kay": 10.541,
+     "sil": 15.599
+    },
+    {
+     "kim": "h",
+     "ad": "HIRDAVATÇI",
+     "taraf": "sag",
+     "yazi": "Altın rengi kaplama abi, aşınınca gider. Paslanmaza kobalt uç lazım.",
+     "yazi_html": "Altın rengi kaplama abi, aşınınca gider. Paslanmaza <mark>kobalt</mark> uç lazım.",
+     "t0": 10.541,
+     "t1": 15.379,
+     "kay": 15.599,
+     "sil": 17.704
+    },
+    {
+     "kim": "m",
+     "ad": "MÜŞTERİ",
+     "taraf": "sol",
+     "yazi": "Kobalt neden deliyor peki?",
+     "yazi_html": "Kobalt neden deliyor peki?",
+     "t0": 15.599,
+     "t1": 17.484,
+     "kay": 17.704,
+     "sil": 22.757
+    },
+    {
+     "kim": "h",
+     "ad": "HIRDAVATÇI",
+     "taraf": "sag",
+     "yazi": "Kobalt kaplama değil, çeliğin kendisi. Düşük devir, bol kesme yağı.",
+     "yazi_html": "Kobalt kaplama değil, çeliğin kendisi. <mark>Düşük devir</mark>, bol kesme yağı.",
+     "t0": 17.704,
+     "t1": 22.237,
+     "kay": 22.757,
+     "sil": 22.757
+    }
+   ],
+   "ders": {
+    "kicker": "USTA NOTU",
+    "baslik": [
+     "PASLANMAZA",
+     "KOBALT UÇ"
+    ],
+    "maddeler": [
+     "Siyah: yüzey işlemi, genel iş",
+     "Altın: kaplama, aşınınca gider",
+     "Kobalt: alaşım, paslanmazı deler"
+    ],
+    "not": "Düşük devir ve kesme yağıyla çalış.",
+    "kim": "h",
+    "yazi": "Kaydet, lazım olur",
+    "ses": "Kaydet, lazım olur.",
+    "s0": 22.757,
+    "t0": 24.217,
+    "t1": 25.84
+   },
+   "uzat": 19.79,
+   "kart": 26.54,
+   "bg_gecis": 22.657,
+   "sahneler": [
+    {
+     "file": "work/dukkan/d-3601.mp4",
+     "start": 0.2,
+     "hiz": 0.45,
+     "sure": 11.0
+    },
+    {
+     "file": "work/dukkan/d-3596.mp4",
+     "start": 0.2,
+     "hiz": 0.4
+    }
+   ],
+   "seslendirme": "yapay (Supertonic; bedava, yayınlanabilir)",
+   "kapanis_tur": "slogan",
+   "kapanis_k": "SEN TARİF ET",
+   "search_code": "BİZ BULURUZ",
+   "kapak_ms": 900,
+   "caption": "“Üç uç yaktım, paslanmaz delinmiyor!” Çünkü paslanmaza kobalt uç lazım. 🔩\n\nSiyah uç yüzey işlemlidir, altın renk kaplamadır ve aşınınca gider. Kobalt ise kaplama değil, çeliğin kendisidir. Düşük devirde, kesme yağıyla del.\n\n💾 Kaydet, lazım olur.\n📤 Paslanmaz delen ustana gönder.\n🔎 Sitede “kobaltlı matkap ucu” arat\n🛒 tuzlahirdavat.com.tr\n✉️ Sipariş: satis5@tuzlacivata.com.tr\n📞 0542 189 02 69\n\n#matkapucu #paslanmaz #inox #imalat #tuzlahırdavat",
+   "kaynak": "Siyah oksit yüzey işlemidir; altın renk TiN kaplamadır, bilenince ve aşınınca kesici yüzeyden gider; kobalt kaplama değil alaşımdır (%5–8), paslanmaz ve sert çelik için önerilir (Fine Homebuilding, Pro Tool Reviews, Kennametal). Paslanmazda kobalt uç önerilir, devir normalden düşük tutulur (MSC 'Drilling stainless steel'); bol kesme sıvısı ısıyı alır (MSC 'Drilling, milling, turning and tapping in stainless steel').",
+   "kaynak_video": "Kullanıcının kendi dükkân çekimleri (3601, 3596).",
+   "senaryo_kaynagi": "claude/harita-sevkiyat-videosu.md (kurgu kataloğu), kurgu 63 (Siyah, altın, kobalt); bilgiler katalogdaki 'Doğrulanan bilgiler' bölümünden.",
+   "medya": "posts/ek/tezgahta-paslanmaz-delinmiyor",
+   "taslak": "taslak/sahne/k63-kobalt.json",
+   "senaryo": "taslak/sahne/k63-kobalt.senaryo.json",
+   "not": "31 Aralık 2026: kullanıcı \"En iyisi neyse karar ver ve uygula\" dedi; bu video yayına alındı (bedava ses, Çarşamba 10:00, normal Reels). Bitmiş video; yeniden üretilmez. 8 Şubat 2027 'Paslanmaza hangi uç açısı?' videosuyla arasında en az 4 hafta olsun.",
+   "en_erken": "2027-03-08"
   }
  ]
 }

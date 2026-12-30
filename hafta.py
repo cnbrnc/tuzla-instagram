@@ -10,7 +10,8 @@ Kullanım:
 
 Slotlar (hepsi 10:00):
   Pazartesi  reels[0]           (Reels videosu)
-  Çarşamba   urun_carousel[0]   (ürün kaydırmalısı, 3 slayt)
+  Çarşamba   urun_carousel[0]   (ürün kaydırmalısı, 3 slayt); 4 Ocak 2027'den itibaren ek_sahne listesinde uygun
+             öğe varsa senaryolu kısa film (reels_slotlari.carsamba; öğedeki "en_erken" tarihine bakılır)
   Perşembe   ipucu_carousel[0]  (Usta İpucu kaydırmalısı) ya da --tekli ile tekli[0]
   Cuma       reels[1]           (Reels videosu)
 
@@ -96,7 +97,12 @@ def main():
         pzt_list, cuma_list = rs["pazartesi"], rs["cuma"]
     else:
         pzt_list = cuma_list = "reels"
-    need = {"urun_carousel": 1}
+    # Çarşamba: "reels_slotlari.carsamba" listesinde (ek_sahne: onaylı, bitmiş senaryolu kısa filmler) o güne uygun
+    # öğe varsa o çıkar; yoksa ürün kaydırmalısı. "en_erken" alanı olan öğe o tarihten önce kullanılmaz.
+    carsamba = (monday + dt.timedelta(days=2)).isoformat()
+    crs_list = rs.get("carsamba") if rs and hafta >= rs.get("baslangic", "9999") else None
+    crs_item = next((it for it in q.get(crs_list, []) if it.get("en_erken", "") <= carsamba), None) if crs_list else None
+    need = {} if crs_item else {"urun_carousel": 1}
     if pzt_list == cuma_list:
         need[pzt_list] = 2
     else:
@@ -109,7 +115,7 @@ def main():
     day = lambda n: (monday + dt.timedelta(days=n)).isoformat()
     slots = [
         (day(0), "reel", q[pzt_list][0]),
-        (day(2), "carousel", q["urun_carousel"][0]),
+        (day(2), "reel", crs_item) if crs_item else (day(2), "carousel", q["urun_carousel"][0]),
         (day(3), "tekli" if tekli else "carousel", (q["tekli"] if tekli else q["ipucu_carousel"])[0]),
         (day(4), "reel", q[cuma_list][1 if pzt_list == cuma_list else 0]),
     ]

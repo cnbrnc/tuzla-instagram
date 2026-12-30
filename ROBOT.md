@@ -18,7 +18,7 @@ Depo herkese açıktır; buraya şifre, anahtar veya kişisel bilgi yazılmaz.
   | Gün | Biçim | Kuyruk listesi |
   |---|---|---|
   | Pazartesi | Reels: "Bil bakalım" (9 sn video) | `reels_bil` |
-  | Çarşamba | Ürün kaydırmalısı (3 slayt) | `urun_carousel` |
+  | Çarşamba | Senaryolu kısa film (sesli Reels, bitmiş ve onaylı); liste boşsa ürün kaydırmalısı (3 slayt) | `ek_sahne`, yedek `urun_carousel` |
   | Perşembe | Usta İpucu kaydırmalısı (5–8 slayt) | `ipucu_carousel` |
   | Cuma | Reels: "Yanlış / doğru" (9 sn video) | `reels_yd` |
 
@@ -439,7 +439,7 @@ Ne yapılacak:
   - Yeni türlerin ilk 4 haftası dolunca onay mesajının başına türlere göre kısa bir kıyas yaz. Hangi tür daha iyi tutuyorsa kullanıcıya söyle; karar onundur.
 
 ### 4. İçerik
-1. **Kuyruğu kontrol et:** `reels_bil` ve `reels_yd` listelerinde en az 1'er, `urun_carousel` listesinde en az 1, `ipucu_carousel` listesinde (tekli haftasıysa `tekli` listesinde) en az 1 öğe olmalı.
+1. **Kuyruğu kontrol et:** `reels_bil` ve `reels_yd` listelerinde en az 1'er, Çarşamba için `ek_sahne` listesinde o güne uygun öğe (yoksa `urun_carousel` listesinde en az 1), `ipucu_carousel` listesinde (tekli haftasıysa `tekli` listesinde) en az 1 öğe olmalı.
 2. **Eksikse yenisini yaz ve kuyruğa ekle.** Alan yapısı yukarıdaki gibi olur.
    - **"Bil bakalım" ve "Yanlış / doğru" Reels'i:** Önce `SENARYO.md` dosyasını oku; konu seçimi, kanca kalıpları, kurgular ve kontrol listesi orada.
      - `python3 fikir.py sec <HAFTA>` ile fikir dağarcığından aday al. Seçtiğin fikrin iskeletini `python3 fikir.py kuyruk <id>` ile yazdır, "YAZ" alanlarını doldur ve kuyruğa ekle.
@@ -584,7 +584,7 @@ Kullanıcı 23 Kasım 2026'da Aralık'ın 10 ürün Reels'inin yeni türlere çe
 - **Pazar çalışmasında (her önceden planlı haftada) şunu da yap:** Geçen haftanın deneme Reels'i yayınlandı mı bak (2. adımdaki gibi: tarihi geçmiş ama hâlâ planlı ya da hatalı görünüyorsa yayınlanmamıştır).
   - Yayınlandıysa bir şey yapma; karneye o haftanın yeni takipçi sayısını ve erişimini her zamanki gibi yaz, `notes` listesine "deneme Reels'i yayınlandı" diye ekle.
   - **Yayınlanmadıysa** (hata): Kalan Çarşamba deneme Reels'lerini normal Reels'e çevir. Her biri için `getScheduledPosts` ile o günü bul, `updateScheduledPost` ile aynı içeriği yalnız `instagramData` değişmiş olarak gönder: `{"type": "REEL", "showReelOnFeed": true}`. Haftanın dosyasında `metricool.tur` değerini `"REEL"` yap, `notes` listesine yaz. Böylece video en azından takipçilere gider.
-- **3 Ocak 2027 onay mesajında:** Deneme Reels'lerinin sonucunu yaz (Aralık'ta yeni takipçi ve haftalık erişim, Kasım'la kıyas) ve kullanıcıya sor: Çarşamba deneme Reels'i sürsün mü? `reels_bil` kuyruğundaki üç öğe bu iş için kullanıldı; Pazartesi için dağarcıktan yenisini yaz (`python3 fikir.py sec 2027-01-04`).
+- **3 Ocak 2027 onay mesajında:** Deneme Reels'lerinin sonucunu yaz (Aralık'ta yeni takipçi ve haftalık erişim, Kasım'la kıyas) (soru sorma: 31 Aralık 2026 kararıyla deneme Reels'i bitti, Çarşamba artık senaryolu kısa film; aşağıdaki KARAR). `reels_bil` kuyruğundaki üç öğe bu iş için kullanıldı; Pazartesi için dağarcıktan yenisini yaz (`python3 fikir.py sec 2027-01-04`).
 
 ### 28 Kasım 2026 akşamı: seslendirme ve mizah (kullanıcının yeni yönü)
 
@@ -693,12 +693,22 @@ Kullanıcı: "Videoların devamını yap. Ek olarak kaydırmalı gönderileri de
   - **ÇELİŞKİ, KARAR KULLANICIDA:** Kullanıcı hem "ücretli hiçbir şey olmayacak" hem "sesler ElevenLabs'ten olsun" dedi. ElevenLabs ücretsiz planın sesi ticari amaçla yayınlanamaz. Kullanıcı açıkça karar verene kadar ElevenLabs sesli hiçbir videoyu planlama. Yayınlanabilir seçenekler: (a) aynı videoların Supertonic sesli halleri (`taslak/sahne/on-ucluk-civata`, `yarida-kaldi`), (b) kullanıcının kendi ses kaydı, (c) ElevenLabs ücretli plan (o zaman sesler ücretli plan açıkken yeniden üretilir).
 - **30 Aralık 2026, 23:57: "Bunlar onaylı. Yeni kurgu yap. Projedeki kurgu robotundan çek kurguları. En az 6 video. Profesyonel hale getir. Seslendirmeye gerekirse ElevenLabs ile devam et."**
   - **Onay kaydı (planlı gönderilere dokunulmadı):** Yayınlanabilir dört video `posts/ek/` altına alındı ve kuyruğa girdi: `reels_bil` sonuna `bil-uc-acisi` (Paslanmaza hangi uç açısı?), `reels_yd` sonuna `yd-fayans-darbe` (Fayansı darbeli mi deliyorsun?), yeni liste **`ek_sahne`**: `tezgahta-on-ucluk-civata` (en erken 1 Şubat 2027 haftası; 4 Ocak videosuyla aynı tablo) ve `usta-cirak-yarida-kaldi`. Dördü de bedava sesli ya da sessiz; `medya` alanlı, yeniden üretilmez.
-  - **`ek_sahne` henüz bir güne bağlı değil.** 3 Ocak onay mesajında kullanıcıya sor: senaryolu kısa filmler hangi gün çıksın (öneri: Çarşamba deneme Reels'inin yerine, haftada bir). Cevap gelene kadar plana elle koyma.
+  - `ek_sahne` günü 31 Aralık'ta belli oldu: Çarşamba (aşağıdaki KARAR).
   - **Onaylı ama yayınlanamayan:** "Çıt" ve "Denizin dibinde" yalnız ElevenLabs sesli halleriyle onaylandı. Bedava sesli halleri üretildi ve gönderildi (`taslak/sahne/cit`, `denizin-dibinde`); kullanıcı bu halleri onaylarsa `ek_sahne`'ye girer.
   - **Altı yeni sesli kısa film (onay bekliyor; `taslak/sahne/k*.senaryo.json`):** kurgu kataloğundan (`claude/harita-sevkiyat-videosu.md`) seçildi, bilgiler katalogdaki doğrulanmış bölümden: k35 Metrenin ucu (Tezgâhta), k32 Anahtara boru (Usta ile çırak), k68 Kablo makarası (Tezgâhta), k80 Tork anahtarı klik dedi (Usta ile çırak), k73 6 köşe lokma (Usta ile çırak), k63 Paslanmaza kobalt uç (Tezgâhta). 26–31 sn, hepsi Supertonic sesli (yayınlanabilir). Yeniden üretim: `python3 sahne.py taslak/sahne/<ad>.senaryo.json taslak/sahne/<ad>.json && python3 reel.py taslak/sahne/<ad>.json out/yeni`.
   - **`reel_sahne` cilası:** konuşanın baş harfli rozeti, konuşurken oynayan ses çubukları, üstte ince ilerleme çizgisi, replik yazısında `*sözcük*` vurgusu.
   - **ElevenLabs:** Ücretsiz plan o gece "meşgul" dedi, yeni ses üretilemedi (kredi düşmedi; 742 kredi duruyor, 3 Ocak'ta yenilenir). Kural değişmedi: ücretsiz planın sesi yayınlanmaz. Kullanıcı tonlamalı ses istiyor ve "ücretli hiçbir şey olmayacak" diyor; yayın için seçenek hâlâ onda (bedava ses / kendi ses kaydı / ücretli plan).
   - **Ses tepe tuzağı:** `st2` (kadın müşteri) sesli videoda tepe 0 dBFS'e çıktı; ses −1,3 dB kısılıp sınırlayıcıyla yeniden kodlandı. Sesli video bitince tepeye bak (`ffmpeg -af ebur128=peak=true`).
+- **KARAR (31 Aralık 2026, 00:46): Kullanıcı "En iyisi neyse karar ver ve uygula" dedi.** Üç soru robota bırakıldı; kararlar şunlar, kullanıcıya yeniden SORMA:
+  1. **Yayın sesi: bedava ses (Supertonic).** "Ücretli hiçbir şey olmayacak" kararıyla uyan tek yol bu. ElevenLabs yalnız deneme içindir; ücretsiz planın sesi yayınlanmaz, o sesle video planlanmaz. Kullanıcı kendi sesini kaydedip gönderirse ilgili video o sesle yeniden kurulur (`hazir.py`).
+  2. **Sekiz videonun hepsi yayına alındı** (altı yeni kısa film ile Çıt ve Denizin dibinde'nin bedava sesli halleri). Bitmiş halde `posts/ek/` altında; `queue.json → ek_sahne` listesinde on video var.
+  3. **Senaryolu kısa filmler Çarşamba 10:00'da, haftada bir, normal Reels olarak çıkar** (deneme Reels'i değil). Çarşamba ürün kaydırmalısı ve deneme Reels'i bitti: Aralık'ta 42–180 kişide kaldılar; sesli ve esprili video iki kat uzun izleniyor. Ayın gönderi sayısı değişmez (Ocak: 16 + 1, 5 ve 19 Ocak = 19).
+  - **Nasıl işler:** `queue.json → reels_slotlari.carsamba = "ek_sahne"`. `hafta.py` Çarşamba günü listedeki ilk UYGUN öğeyi alır (`en_erken` tarihi o Çarşamba'dan sonraysa atlar); uygun öğe yoksa `urun_carousel`'e döner. Öğeler `medya` alanlıdır: video yeniden üretilmez.
+  - **Sıra (konu çakışmalarına göre):** 6 Ocak Anahtara boru · 13 Ocak Kablo makarası · 20 Ocak 6 köşe lokma · 27 Ocak Yarıda kaldı · 3 Şubat Metrenin ucu (1 Ocak lazer metre) · 10 Şubat Klik dedi · 17 Şubat 13'lük cıvata (4 Ocak anahtar ağzı) · 24 Şubat Çıt (18 Ocak kılavuz dersi) · 3 Mart Denizin dibinde (19 Ocak A4 filmi) · 10 Mart Paslanmaza kobalt uç (8 Şubat uç açısı). Parantezdeki videoyla arada en az 4 hafta var.
+  - **Onay kuralı sürüyor:** Haftanın gönderileri yine Pazar onay mesajıyla planlanır. Pazartesi ve Çarşamba videoları önceden onaylıdır; mesajda "onaylı, sırası geldi" diye göster, yeniden beğeni sorma.
+  - **31 Aralık'ta görülen:** Cuma sırasının başındaki `yd-kesme-taslama` ürünü stokta yok. 3 Ocak'ta hâlâ yoksa kural gereği atla; sıradaki `yd-fayans-darbe` bitmiş ve onaylı.
+  - **Liste bitmeden (Şubat ortası) yeni kısa film yaz:** kaynak `claude/senaryolu-videolar.md` (2, 4, 7) ve kurgu kataloğu (37 teflon, 57 kriko ve sehpa, 67 önce nokta, 85 zımpara sırası, 86 fayansa hangi çekiç, 64 paslanmaza paslanmaz fırça). Yeni yazılanlar onaydan geçer.
+  - **Hâlâ kullanıcıda:** "Müşteri ne istiyor?" 2–4. bölüm (`ek_tarif`) onaylanmadı; 3 Ocak mesajında sor.
   - ElevenLabs kredisi 30 Aralık'ta 9.258 / 10.000; 3 Ocak 2027 sabahı sıfırlanır. Yeni senaryo ("Bu sahte usta!", "Söktür onu", "İki tur girip kalıyor") seslendirmek için o günü bekle.
 - Sıradaki fikirler: dübel-matkap-vida eşleşmesi (üretici tablosuyla doğrulanamadı; doğrulanmadan yapma), diş adımı (normal / ince), A2/A4, somun çeşitleri ve DIN numaraları kaydırmalılarının videosu.
 
