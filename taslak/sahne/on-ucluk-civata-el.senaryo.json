@@ -1,0 +1,106 @@
+{
+ "id": "tezgahta-on-ucluk-civata-el",
+ "taslak": "30 Aralık 2026: Tezgâhta '13'lük cıvata', ElevenLabs sesleriyle (tonlamalı). ElevenLabs (eleven_v4), ÜCRETSİZ PLANLA üretildi: ticari kullanım hakkı yok; bu sesle YAYINLANMAZ (yayın için ücretli plan gerekir). Kayıtlar 3 Aralık 2026'da kurgu robotu sohbetinde üretildi (flow MMZxVBxx8iIHdei4XRUe).",
+ "dizi": "TEZGÂHTA",
+ "kanca": [
+  "“USTA, 13'LÜK",
+  "CIVATA VER.”"
+ ],
+ "karakterler": {
+  "m": {
+   "ad": "MÜŞTERİ",
+   "ses": "Cem (D1xRw7f8ZHedI7xJgfvz)",
+   "taraf": "sol"
+  },
+  "h": {
+   "ad": "HIRDAVATÇI",
+   "ses": "Hasan Yasin (tILIOdKERNNbBHVEXk7I)",
+   "taraf": "sag"
+  }
+ },
+ "replikler": [
+  {
+   "kim": "m",
+   "yazi": "Usta, 13'lük cıvata ver.",
+   "dosya": "work/ses/eleven/s5/klip/m-a-1.wav"
+  },
+  {
+   "kim": "h",
+   "yazi": "13'lük mü? Anahtarı mı 13, cıvatası mı?",
+   "dosya": "work/ses/eleven/s5/klip/h-a-1.wav"
+  },
+  {
+   "kim": "m",
+   "yazi": "Ne fark eder, 13 anahtar giriyor işte.",
+   "dosya": "work/ses/eleven/s5/klip/m-b-2.wav"
+  },
+  {
+   "kim": "h",
+   "yazi": "O zaman senin cıvata 8'lik abi. Anahtar 13, cıvata 8.",
+   "dosya": "work/ses/eleven/s5/klip/h-a-2.wav"
+  },
+  {
+   "kim": "m",
+   "yazi": "Yirmi yıldır 13'lük diyorum ben buna!",
+   "dosya": "work/ses/eleven/s5/klip/m-a-3.wav"
+  },
+  {
+   "kim": "h",
+   "yazi": "Sen yine öyle de abi. Biz anlarız.",
+   "dosya": "work/ses/eleven/s5/klip/h-a-3.wav"
+  }
+ ],
+ "ders": {
+  "kicker": "USTA NOTU",
+  "baslik": [
+   "ANAHTARLA DEĞİL,",
+   "ÇAPLA İSTE"
+  ],
+  "satirlar": [
+   {
+    "a": "M6",
+    "b": "10"
+   },
+   {
+    "a": "M8",
+    "b": "13"
+   },
+   {
+    "a": "M10",
+    "b": "17"
+   },
+   {
+    "a": "M12",
+    "b": "19"
+   }
+  ],
+  "birim": "mm anahtar",
+  "not": "DIN 933 altı köşe başlı cıvata",
+  "kim": "h",
+  "yazi": "Kaydet, lazım olur"
+ },
+ "kapanis": {
+  "ust": "SEN TARİF ET",
+  "alt": "BİZ BULURUZ",
+  "kim": "h",
+  "dosya": "work/ses/eleven/s5/klip/h-a-4.wav"
+ },
+ "sahneler": [
+  {
+   "file": "work/dukkan/d-3601.mp4",
+   "start": 0.2,
+   "hiz": 0.45,
+   "sure": 11.0
+  },
+  {
+   "file": "work/dukkan/d-3592.mp4",
+   "start": 0.3,
+   "hiz": 0.55
+  }
+ ],
+ "senaryo_kaynagi": "claude/senaryolu-videolar.md, senaryo 5 (kullanıcı ElevenLabs denemesini beğenmişti); bu sürüm bedava sesle.",
+ "kaynak": "Anahtar ağzı (DIN 933): M6 10, M8 13, M10 17, M12 19 mm (TorqBolt ve Fastenal DIN 933 föyü; 3 Aralık 2026'da doğrulandı).",
+ "kaynak_video": "Kullanıcının kendi dükkân çekimleri (3601 tezgâh, 3592 el aletleri duvarı).",
+ "caption": "“Usta, 13'lük cıvata ver.” 13 anahtar giren cıvata aslında M8'dir. 🔩\n\nCıvata anahtar ağzıyla değil, çapıyla istenir: M6 → 10, M8 → 13, M10 → 17, M12 → 19 mm anahtar (DIN 933).\n\nSen yine tarif et, biz buluruz.\n\n💾 Kaydet, lazım olur.\n📤 “13'lük” diyen ustana gönder.\n➕ Takip et: her hafta tezgâhtan yeni hikâye.\n🛒 tuzlahirdavat.com.tr\n✉️ Sipariş: satis5@tuzlacivata.com.tr\n📞 0542 189 02 69\n\n#cıvata #hırdavat #usta #sanayi #tuzlahırdavat",
+ "seslendirme": "elevenlabs-ucretsiz-plan"
+}

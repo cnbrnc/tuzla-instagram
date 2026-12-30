@@ -686,6 +686,12 @@ Kullanıcı: "Videoların devamını yap. Ek olarak kaydırmalı gönderileri de
 - **Bekleyen eski onaylar:** "Müşteri ne istiyor?" 2–4. bölüm (`ek_tarif`) hâlâ onay ve yer bekliyor; en güçlü tür bu, 3 Ocak'ta ilk sırada sor.
 - **Yeni çalışma alanı tuzağı (30 Aralık'ta yaşandı):** Barlow Condensed yazı tipi kurulu değilse başlıklar sessizce geniş bir yedekle çizilir. `fontlar.py` artık `reel.py` ve `render.py` başında yazı tipini `assets/fonts/` klasöründen kurar. Bir görselde başlık geniş ve yayvan görünüyorsa önce `fc-list | grep Barlow` bak.
 - `dinle.py` modeli yoksa kendisi indirir (GitHub, yaklaşık 640 MB). Stok kesit: `https://www.pexels.com/download/video/<numara>/` adresi doğrudan dosyaya yönlenir; `sahneler[].url` alanına bunu yaz.
+- **30 Aralık 2026, 23:31 (aynı gece, kararın devamı):** Kullanıcı: "Sesleri ElevenLabs'ten yap, tonlamalı olsun; kurgulardan yararlan, alternatif attır; tonlamalı olması önemli."
+  - Yeni kredi harcanmadı: kurgu robotunun 3 Aralık'ta ürettiği 16 okuma ElevenLabs akışından (`MMZxVBxx8iIHdei4XRUe`) indirildi, `hazir.parcala` ile repliklere bölündü, her replikte temiz okuma seçildi (`work/ses/eleven/s1, s3, s5, s6`; depoya girmez).
+  - `sahne.py` hazır klip destekliyor: replikte, derste ve kapanışta `"dosya"`. `"acilis": "cit"` başa kırılma sesi koyar.
+  - Dört tonlamalı video yapıldı ve gönderildi (`taslak/sahne/*-el.senaryo.json`): "13'lük cıvata", "Yarıda kaldı", "Çıt", "Denizin dibinde".
+  - **ÇELİŞKİ, KARAR KULLANICIDA:** Kullanıcı hem "ücretli hiçbir şey olmayacak" hem "sesler ElevenLabs'ten olsun" dedi. ElevenLabs ücretsiz planın sesi ticari amaçla yayınlanamaz. Kullanıcı açıkça karar verene kadar ElevenLabs sesli hiçbir videoyu planlama. Yayınlanabilir seçenekler: (a) aynı videoların Supertonic sesli halleri (`taslak/sahne/on-ucluk-civata`, `yarida-kaldi`), (b) kullanıcının kendi ses kaydı, (c) ElevenLabs ücretli plan (o zaman sesler ücretli plan açıkken yeniden üretilir).
+  - ElevenLabs kredisi 30 Aralık'ta 9.258 / 10.000; 3 Ocak 2027 sabahı sıfırlanır. Yeni senaryo ("Bu sahte usta!", "Söktür onu", "İki tur girip kalıyor") seslendirmek için o günü bekle.
 - Sıradaki fikirler: dübel-matkap-vida eşleşmesi (üretici tablosuyla doğrulanamadı; doğrulanmadan yapma), diş adımı (normal / ince), A2/A4, somun çeşitleri ve DIN numaraları kaydırmalılarının videosu.
 
 ### Adımlar

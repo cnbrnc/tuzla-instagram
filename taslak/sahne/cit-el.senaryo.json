@@ -1,0 +1,98 @@
+{
+ "id": "usta-cirak-cit-el",
+ "taslak": "30 Aralık 2026: Usta ile Çırak 'Çıt' (kurgu robotunun 3. senaryosu), ElevenLabs sesleriyle. ElevenLabs (eleven_v4), ÜCRETSİZ PLANLA üretildi: ticari kullanım hakkı yok; bu sesle YAYINLANMAZ (yayın için ücretli plan gerekir). Kayıtlar 3 Aralık 2026'da kurgu robotu sohbetinde üretildi (flow MMZxVBxx8iIHdei4XRUe).",
+ "seslendirme": "elevenlabs-ucretsiz-plan",
+ "dizi": "USTA İLE ÇIRAK",
+ "kanca": [
+  "ÇIT.",
+  "KILAVUZ İÇERİDE KALDI."
+ ],
+ "acilis": "cit",
+ "karakterler": {
+  "c": {
+   "ad": "ÇIRAK",
+   "ses": "Fatih Yıldırım (7VqWGAWwo2HMrylfKrcm)",
+   "taraf": "sol"
+  },
+  "u": {
+   "ad": "USTA",
+   "ses": "Seyfullah Kartal (mF7tIc9VLrznhGooGjaT)",
+   "taraf": "sag"
+  }
+ },
+ "replikler": [
+  {
+   "kim": "c",
+   "yazi": "Usta duymadı inşallah...",
+   "dosya": "work/ses/eleven/s3/klip/c-a-1.wav"
+  },
+  {
+   "kim": "u",
+   "yazi": "Duydum oğlum, duydum.",
+   "dosya": "work/ses/eleven/s3/klip/u-a-1.wav"
+  },
+  {
+   "kim": "u",
+   "yazi": "Tek seferde mi çektin?",
+   "dosya": "work/ses/eleven/s3/klip/u-a-2.wav"
+  },
+  {
+   "kim": "c",
+   "yazi": "Hızlı biter dedim...",
+   "dosya": "work/ses/eleven/s3/klip/c-b-2.wav"
+  },
+  {
+   "kim": "u",
+   "yazi": "Yarım tur ileri, çeyrek tur geri. Talaşı kır, yağını ver.",
+   "dosya": "work/ses/eleven/s3/klip/u-b-3.wav"
+  },
+  {
+   "kim": "c",
+   "yazi": "Peki deliği kaçla delecektim?",
+   "dosya": "work/ses/eleven/s3/klip/c-b-3.wav"
+  },
+  {
+   "kim": "u",
+   "yazi": "8'lik kılavuza 6,8 matkap.",
+   "dosya": "work/ses/eleven/s3/klip/u-b-4.wav"
+  }
+ ],
+ "ders": {
+  "kicker": "USTA NOTU",
+  "baslik": [
+   "KILAVUZ",
+   "KIRILMASIN DİYE"
+  ],
+  "maddeler": [
+   "M8 kılavuza 6,8 mm matkap",
+   "Yarım tur ileri, çeyrek tur geri",
+   "Kesme yağı kullan"
+  ],
+  "kim": "u",
+  "yazi": "Kaydet, lazım olur",
+  "dosya": "work/ses/eleven/s3/klip/u-a-5.wav"
+ },
+ "kapanis": {
+  "ust": "YARIM TUR İLERİ",
+  "alt": "ÇEYREK TUR GERİ"
+ },
+ "sahneler": [
+  {
+   "file": "work/stok/pexels-8926451.mp4",
+   "url": "https://www.pexels.com/download/video/8926451/",
+   "start": 1.0,
+   "x": 0.5,
+   "sure": 9.0
+  },
+  {
+   "file": "work/stok/pexels-29913842.mp4",
+   "url": "https://www.pexels.com/download/video/29913842/",
+   "start": 1.0,
+   "x": 0.5
+  }
+ ],
+ "senaryo_kaynagi": "claude/senaryolu-videolar.md, senaryo 3.",
+ "kaynak": "Dağarcık yd-kilavuz-kirma (geri çevirmek talaşı kırar; Sheldon Brown, ToolGuyd); M8 kılavuz ön deliği 6,8 mm (doğrulandı).",
+ "kaynak_video": "Pexels 8926451 (metale giren matkap), Pexels 29913842 (metal delme).",
+ "caption": "Çıt. Kılavuz içeride kaldı. Neden kırılır, nasıl kırılmaz? 🔧\n\nTek seferde çekme: yarım tur ileri, çeyrek tur geri; talaşı kır, yağını ver. M8 kılavuzdan önce 6,8 mm matkapla del.\n\n💾 Kaydet, lazım olur.\n📤 Çırağına gönder.\n➕ Takip et: her hafta yeni usta hikâyesi.\n🔎 Sitede “kılavuz” arat\n🛒 tuzlahirdavat.com.tr\n✉️ Sipariş: satis5@tuzlacivata.com.tr\n📞 0542 189 02 69\n\n#kılavuz #torna #usta #imalat #tuzlahırdavat"
+}

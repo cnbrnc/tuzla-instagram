@@ -1,0 +1,141 @@
+{
+ "hafta": "taslak",
+ "taslak": "30 Aralık 2026: Tezgâhta '13'lük cıvata', ElevenLabs sesleriyle (tonlamalı). ElevenLabs (eleven_v4), ÜCRETSİZ PLANLA üretildi: ticari kullanım hakkı yok; bu sesle YAYINLANMAZ (yayın için ücretli plan gerekir). Kayıtlar 3 Aralık 2026'da kurgu robotu sohbetinde üretildi (flow MMZxVBxx8iIHdei4XRUe).",
+ "posts": [
+  {
+   "id": "tezgahta-on-ucluk-civata-el",
+   "key": "tezgahta-on-ucluk-civata-el",
+   "format": "reel",
+   "template": "reel_sahne",
+   "stil": "sinematik",
+   "group": "senaryo",
+   "kanca_kalibi": "senaryo",
+   "tag": "TEZGÂHTA",
+   "dizi": "TEZGÂHTA",
+   "kanca": [
+    "“USTA, 13'LÜK",
+    "CIVATA VER.”"
+   ],
+   "replikler": [
+    {
+     "kim": "m",
+     "ad": "MÜŞTERİ",
+     "taraf": "sol",
+     "yazi": "Usta, 13'lük cıvata ver.",
+     "t0": 0.25,
+     "t1": 2.18,
+     "kay": 2.4,
+     "sil": 5.73
+    },
+    {
+     "kim": "h",
+     "ad": "HIRDAVATÇI",
+     "taraf": "sag",
+     "yazi": "13'lük mü? Anahtarı mı 13, cıvatası mı?",
+     "t0": 2.4,
+     "t1": 5.51,
+     "kay": 5.73,
+     "sil": 8.3
+    },
+    {
+     "kim": "m",
+     "ad": "MÜŞTERİ",
+     "taraf": "sol",
+     "yazi": "Ne fark eder, 13 anahtar giriyor işte.",
+     "t0": 5.73,
+     "t1": 8.08,
+     "kay": 8.3,
+     "sil": 13.14
+    },
+    {
+     "kim": "h",
+     "ad": "HIRDAVATÇI",
+     "taraf": "sag",
+     "yazi": "O zaman senin cıvata 8'lik abi. Anahtar 13, cıvata 8.",
+     "t0": 8.3,
+     "t1": 12.92,
+     "kay": 13.14,
+     "sil": 15.52
+    },
+    {
+     "kim": "m",
+     "ad": "MÜŞTERİ",
+     "taraf": "sol",
+     "yazi": "Yirmi yıldır 13'lük diyorum ben buna!",
+     "t0": 13.14,
+     "t1": 15.3,
+     "kay": 15.52,
+     "sil": 18.56
+    },
+    {
+     "kim": "h",
+     "ad": "HIRDAVATÇI",
+     "taraf": "sag",
+     "yazi": "Sen yine öyle de abi. Biz anlarız.",
+     "t0": 15.52,
+     "t1": 18.04,
+     "kay": 18.56,
+     "sil": 18.56
+    }
+   ],
+   "ders": {
+    "kicker": "USTA NOTU",
+    "baslik": [
+     "ANAHTARLA DEĞİL,",
+     "ÇAPLA İSTE"
+    ],
+    "satirlar": [
+     {
+      "a": "M6",
+      "b": "10"
+     },
+     {
+      "a": "M8",
+      "b": "13"
+     },
+     {
+      "a": "M10",
+      "b": "17"
+     },
+     {
+      "a": "M12",
+      "b": "19"
+     }
+    ],
+    "birim": "mm anahtar",
+    "not": "DIN 933 altı köşe başlı cıvata",
+    "kim": "h",
+    "yazi": "Kaydet, lazım olur",
+    "s0": 18.56,
+    "t0": 20.34,
+    "t1": 21.64
+   },
+   "uzat": 15.59,
+   "kart": 22.34,
+   "bg_gecis": 18.46,
+   "sahneler": [
+    {
+     "file": "work/dukkan/d-3601.mp4",
+     "start": 0.2,
+     "hiz": 0.45,
+     "sure": 11.0
+    },
+    {
+     "file": "work/dukkan/d-3592.mp4",
+     "start": 0.3,
+     "hiz": 0.55
+    }
+   ],
+   "ses_dosya": "work/ses/tts/tezgahta-on-ucluk-civata-el/karisim.wav",
+   "seslendirme": "elevenlabs-ucretsiz-plan",
+   "kapanis_tur": "slogan",
+   "kapanis_k": "SEN TARİF ET",
+   "search_code": "BİZ BULURUZ",
+   "kapak_ms": 900,
+   "caption": "“Usta, 13'lük cıvata ver.” 13 anahtar giren cıvata aslında M8'dir. 🔩\n\nCıvata anahtar ağzıyla değil, çapıyla istenir: M6 → 10, M8 → 13, M10 → 17, M12 → 19 mm anahtar (DIN 933).\n\nSen yine tarif et, biz buluruz.\n\n💾 Kaydet, lazım olur.\n📤 “13'lük” diyen ustana gönder.\n➕ Takip et: her hafta tezgâhtan yeni hikâye.\n🛒 tuzlahirdavat.com.tr\n✉️ Sipariş: satis5@tuzlacivata.com.tr\n📞 0542 189 02 69\n\n#cıvata #hırdavat #usta #sanayi #tuzlahırdavat",
+   "kaynak": "Anahtar ağzı (DIN 933): M6 10, M8 13, M10 17, M12 19 mm (TorqBolt ve Fastenal DIN 933 föyü; 3 Aralık 2026'da doğrulandı).",
+   "kaynak_video": "Kullanıcının kendi dükkân çekimleri (3601 tezgâh, 3592 el aletleri duvarı).",
+   "senaryo_kaynagi": "claude/senaryolu-videolar.md, senaryo 5 (kullanıcı ElevenLabs denemesini beğenmişti); bu sürüm bedava sesle."
+  }
+ ]
+}

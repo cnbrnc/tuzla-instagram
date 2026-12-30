@@ -7,6 +7,7 @@
 Sınırlar, cümle uzunluklarına göre beklenen yere en yakın ve en uzun sessizliklerden seçilir; her bölümün dökümünü oku, kayma varsa elle düzelt.
 """
 import json
+import os
 import re
 import subprocess
 import sys
@@ -77,3 +78,17 @@ if __name__ == "__main__":
         subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-ss", str(max(0, a - 0.05)), "-t", str(b - a + 0.1), "-i", wav, parca], check=True)
         print("  %5.2f-%5.2f | %s  →  %s" % (a, b, mt, dinle.dinle(parca)))
     print(json.dumps(bolumler))
+
+
+def parcala(mp3, metinler, klasor, on_ek):
+    """Kaydı adımlara böler ve her adımı ayrı wav olarak yazar (sahne.py'de replik "dosya" alanı için).
+    Döndürür: [(wav yolu, yazıya dökümü), ...]"""
+    wav, sure, bolumler, ss = bol(mp3, metinler)
+    os.makedirs(klasor, exist_ok=True)
+    sonuc = []
+    for i, (a, b) in enumerate(bolumler, 1):
+        yol = os.path.join(klasor, "%s%d.wav" % (on_ek, i))
+        subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-ss", str(max(0, a - 0.04)), "-t", str(b - a + 0.14), "-i", wav,
+                        "-af", "afade=t=in:d=0.02,areverse,afade=t=in:d=0.05,areverse", yol], check=True)
+        sonuc.append((yol, dinle.dinle(yol)))
+    return sonuc

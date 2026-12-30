@@ -14,6 +14,8 @@ Senaryo: {"id", "dizi", "kanca": [satırlar],
           "ders": {"baslik": [satırlar], "satirlar": [{"a", "b"}] ya da "maddeler": [..], "birim", "not", "kim", "yazi", "ses"},
           "kapanis": {"ust": "SEN TARİF ET", "alt": "BİZ BULURUZ", "kim", "ses"},
           "sahneler": [...], "caption", "kaynak"}
+Hazır kayıt (ör. ElevenLabs): replikte, derste ve kapanışta "dosya": "work/ses/.../klip.wav" verilirse o klip çalınır
+(python3 hazir.py ile bölünür; hazir.parcala klipleri yazar). "acilis": "cit" → başa kısa kırılma sesi koyar.
 Yazım kuralları: replik ekranda en çok 3 satır (yaklaşık 80 harf). Yapay ses çok kısa cümleyi ve kısaltmayı bozar:
 "Paslanmaz mı?" yerine "Dur bakayım. Paslanmaz mı o?", "M8" yerine "sekizlik" yaz; rakam ekranda kalsın.
 """
@@ -49,21 +51,33 @@ def main():
     pop, zil = ton([520, 780], 0.09, 0.02, 0.35), ton([1318.5, 1975.5, 2637], 0.7, 0.16, 0.4)
     olay, sayac = [], [0]
 
-    def konus(kim, metin, t, beklenen=None, efekt=None):
+    def konus(kim, metin, t, beklenen=None, efekt=None, hazir=None):
         sayac[0] += 1
-        dosya = os.path.join(d, "%02d.wav" % sayac[0])
         k = kar[kim]
-        sure, duyulan, tam = seslendir_denetimli(k["ses"], metin, dosya, float(k.get("hiz", 1.15)), beklenen=beklenen)
-        print("  %s %-10s %s  →  %s" % ("TAMAM " if tam else "BAK   ", k["ad"], metin, duyulan))
+        if hazir:                                  # hazır kayıttan kesilmiş replik (hazir.parcala); yeniden seslendirilmez
+            dosya = os.path.join(ROOT, hazir)
+            sure = len(oku(dosya)) / float(SR)
+            print("  HAZIR  %-10s %s  (%.2f sn)" % (k["ad"], metin, sure))
+        else:
+            dosya = os.path.join(d, "%02d.wav" % sayac[0])
+            sure, duyulan, tam = seslendir_denetimli(k["ses"], metin, dosya, float(k.get("hiz", 1.15)), beklenen=beklenen)
+            print("  %s %-10s %s  →  %s" % ("TAMAM " if tam else "BAK   ", k["ad"], metin, duyulan))
         if efekt:
             olay.append((t - 0.05, efekt, 1.0))
         olay.append((t, esitle(oku(dosya)), 1.0))
         return t + sure
 
     replikler, t = [], 0.25
+    if sen.get("acilis") == "cit":                 # açılışta kısa kırılma sesi (kodla üretilir), sonra kısa sessizlik
+        import random
+        rnd = random.Random(7)
+        cit = [(rnd.uniform(-1, 1) * math.exp(-i / (SR * 0.006)) + 0.6 * math.sin(2 * math.pi * 2600 * i / SR) * math.exp(-i / (SR * 0.02))) * 0.9
+               for i in range(int(SR * 0.12))]
+        olay.append((0.35, cit, 1.0))
+        t = 1.15
     for r in sen["replikler"]:
         t0 = t
-        t = konus(r["kim"], r.get("ses", r["yazi"]), t0, r.get("beklenen"), pop)
+        t = konus(r["kim"], r.get("ses", r["yazi"]), t0, r.get("beklenen"), pop, r.get("dosya"))
         k = kar[r["kim"]]
         replikler.append({"kim": r["kim"], "ad": k["ad"], "taraf": k.get("taraf", "sol"), "yazi": r["yazi"], "t0": round(t0, 3), "t1": round(t, 3)})
         t += float(r.get("bekle", 0.22))
@@ -74,7 +88,11 @@ def main():
     ders["s0"] = round(t + 0.3, 3)
     n = len(ders.get("satirlar") or ders.get("maddeler") or [])
     ders["t0"] = round(ders["s0"] + 0.5 + 0.32 * n, 3)
-    t = konus(ders.get("kim") or sen["replikler"][-1]["kim"], ders["ses"], ders["t0"], ders.get("beklenen"), zil)
+    if ders.get("ses") or ders.get("dosya"):
+        t = konus(ders.get("kim") or sen["replikler"][-1]["kim"], ders.get("ses", ders.get("yazi", "")), ders["t0"], ders.get("beklenen"), zil, ders.get("dosya"))
+    else:                                          # sessiz ders kartı: yalnız zil
+        olay.append((ders["t0"] - 0.05, zil, 1.0))
+        t = ders["t0"] + 1.3
     ders["t1"] = round(t, 3)
     for r in replikler:
         r["kay"] = r["kay"] if r["kay"] is not None else ders["s0"]
@@ -82,8 +100,8 @@ def main():
     kart = max(t + 0.7, ders["s0"] + 3.4)
     kap = sen["kapanis"]
     son = kart + 2.25
-    if kap.get("ses"):
-        bit = konus(kap.get("kim") or ders.get("kim") or sen["replikler"][-1]["kim"], kap["ses"], kart + 0.25, kap.get("beklenen"))
+    if kap.get("ses") or kap.get("dosya"):
+        bit = konus(kap.get("kim") or ders.get("kim") or sen["replikler"][-1]["kim"], kap.get("ses", ""), kart + 0.25, kap.get("beklenen"), None, kap.get("dosya"))
         son = max(son, bit + 0.35)
     uzat = round(kart - 6.75, 2)
     mix = [0.0] * int(SR * max(9.0 + uzat, son))
@@ -101,7 +119,7 @@ def main():
             "group": sen.get("group", "senaryo"), "kanca_kalibi": "senaryo", "tag": sen["dizi"], "dizi": sen["dizi"],
             "kanca": sen["kanca"], "replikler": replikler, "ders": ders, "uzat": uzat, "kart": round(kart, 3),
             "bg_gecis": round(ders["s0"] - 0.1, 3), "sahneler": sen["sahneler"],
-            "ses_dosya": os.path.relpath(ses, ROOT), "seslendirme": "yapay (Supertonic; bedava, yayınlanabilir)",
+            "ses_dosya": os.path.relpath(ses, ROOT), "seslendirme": sen.get("seslendirme", "yapay (Supertonic; bedava, yayınlanabilir)"),
             "kapanis_tur": "slogan", "kapanis_k": kap["ust"], "search_code": kap["alt"],
             "kapak_ms": int(sen.get("kapak_ms", 900)), "caption": sen["caption"], "kaynak": sen.get("kaynak", ""),
             "kaynak_video": sen.get("kaynak_video", ""), "senaryo_kaynagi": sen.get("senaryo_kaynagi", "")}

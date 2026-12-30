@@ -1,0 +1,139 @@
+{
+ "hafta": "taslak",
+ "taslak": "30 Aralık 2026: Usta ile Çırak 'Çıt' (kurgu robotunun 3. senaryosu), ElevenLabs sesleriyle. ElevenLabs (eleven_v4), ÜCRETSİZ PLANLA üretildi: ticari kullanım hakkı yok; bu sesle YAYINLANMAZ (yayın için ücretli plan gerekir). Kayıtlar 3 Aralık 2026'da kurgu robotu sohbetinde üretildi (flow MMZxVBxx8iIHdei4XRUe).",
+ "posts": [
+  {
+   "id": "usta-cirak-cit-el",
+   "key": "usta-cirak-cit-el",
+   "format": "reel",
+   "template": "reel_sahne",
+   "stil": "sinematik",
+   "group": "senaryo",
+   "kanca_kalibi": "senaryo",
+   "tag": "USTA İLE ÇIRAK",
+   "dizi": "USTA İLE ÇIRAK",
+   "kanca": [
+    "ÇIT.",
+    "KILAVUZ İÇERİDE KALDI."
+   ],
+   "replikler": [
+    {
+     "kim": "c",
+     "ad": "ÇIRAK",
+     "taraf": "sol",
+     "yazi": "Usta duymadı inşallah...",
+     "t0": 1.15,
+     "t1": 2.76,
+     "kay": 2.98,
+     "sil": 4.84
+    },
+    {
+     "kim": "u",
+     "ad": "USTA",
+     "taraf": "sag",
+     "yazi": "Duydum oğlum, duydum.",
+     "t0": 2.98,
+     "t1": 4.62,
+     "kay": 4.84,
+     "sil": 6.29
+    },
+    {
+     "kim": "u",
+     "ad": "USTA",
+     "taraf": "sag",
+     "yazi": "Tek seferde mi çektin?",
+     "t0": 4.84,
+     "t1": 6.07,
+     "kay": 6.29,
+     "sil": 8.53
+    },
+    {
+     "kim": "c",
+     "ad": "ÇIRAK",
+     "taraf": "sol",
+     "yazi": "Hızlı biter dedim...",
+     "t0": 6.29,
+     "t1": 8.31,
+     "kay": 8.53,
+     "sil": 12.96
+    },
+    {
+     "kim": "u",
+     "ad": "USTA",
+     "taraf": "sag",
+     "yazi": "Yarım tur ileri, çeyrek tur geri. Talaşı kır, yağını ver.",
+     "t0": 8.53,
+     "t1": 12.74,
+     "kay": 12.96,
+     "sil": 15.35
+    },
+    {
+     "kim": "c",
+     "ad": "ÇIRAK",
+     "taraf": "sol",
+     "yazi": "Peki deliği kaçla delecektim?",
+     "t0": 12.96,
+     "t1": 15.13,
+     "kay": 15.35,
+     "sil": 18.7
+    },
+    {
+     "kim": "u",
+     "ad": "USTA",
+     "taraf": "sag",
+     "yazi": "8'lik kılavuza 6,8 matkap.",
+     "t0": 15.35,
+     "t1": 18.18,
+     "kay": 18.7,
+     "sil": 18.7
+    }
+   ],
+   "ders": {
+    "kicker": "USTA NOTU",
+    "baslik": [
+     "KILAVUZ",
+     "KIRILMASIN DİYE"
+    ],
+    "maddeler": [
+     "M8 kılavuza 6,8 mm matkap",
+     "Yarım tur ileri, çeyrek tur geri",
+     "Kesme yağı kullan"
+    ],
+    "kim": "u",
+    "yazi": "Kaydet, lazım olur",
+    "dosya": "work/ses/eleven/s3/klip/u-a-5.wav",
+    "s0": 18.7,
+    "t0": 20.16,
+    "t1": 21.62
+   },
+   "uzat": 15.57,
+   "kart": 22.32,
+   "bg_gecis": 18.6,
+   "sahneler": [
+    {
+     "file": "work/stok/pexels-8926451.mp4",
+     "url": "https://www.pexels.com/download/video/8926451/",
+     "start": 1.0,
+     "x": 0.5,
+     "sure": 9.0
+    },
+    {
+     "file": "work/stok/pexels-29913842.mp4",
+     "url": "https://www.pexels.com/download/video/29913842/",
+     "start": 1.0,
+     "x": 0.5
+    }
+   ],
+   "ses_dosya": "work/ses/tts/usta-cirak-cit-el/karisim.wav",
+   "seslendirme": "elevenlabs-ucretsiz-plan",
+   "kapanis_tur": "slogan",
+   "kapanis_k": "YARIM TUR İLERİ",
+   "search_code": "ÇEYREK TUR GERİ",
+   "kapak_ms": 900,
+   "caption": "Çıt. Kılavuz içeride kaldı. Neden kırılır, nasıl kırılmaz? 🔧\n\nTek seferde çekme: yarım tur ileri, çeyrek tur geri; talaşı kır, yağını ver. M8 kılavuzdan önce 6,8 mm matkapla del.\n\n💾 Kaydet, lazım olur.\n📤 Çırağına gönder.\n➕ Takip et: her hafta yeni usta hikâyesi.\n🔎 Sitede “kılavuz” arat\n🛒 tuzlahirdavat.com.tr\n✉️ Sipariş: satis5@tuzlacivata.com.tr\n📞 0542 189 02 69\n\n#kılavuz #torna #usta #imalat #tuzlahırdavat",
+   "kaynak": "Dağarcık yd-kilavuz-kirma (geri çevirmek talaşı kırar; Sheldon Brown, ToolGuyd); M8 kılavuz ön deliği 6,8 mm (doğrulandı).",
+   "kaynak_video": "Pexels 8926451 (metale giren matkap), Pexels 29913842 (metal delme).",
+   "senaryo_kaynagi": "claude/senaryolu-videolar.md, senaryo 3."
+  }
+ ]
+}
