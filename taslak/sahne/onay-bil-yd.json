@@ -1,0 +1,97 @@
+{
+ "hafta": "taslak",
+ "taslak": "30 Aralık 2026: en çok tutan iki türden yeni videolar (Bil bakalım 'hangisi', Yanlış/doğru). Onay bekliyor.",
+ "posts": [
+  {
+   "id": "onay-bil-paslanmaz-uc",
+   "key": "bil-uc-acisi",
+   "fikir": "bil-uc-acisi",
+   "date": "2027-01-01",
+   "format": "reel",
+   "template": "reel_bil",
+   "tag": "BİL BAKALIM",
+   "group": "matkap",
+   "question_kicker": "PASLANMAZ DELME",
+   "question": [
+    "Paslanmaza",
+    "hangi uç açısı?"
+   ],
+   "options": [
+    {
+     "big": "118°"
+    },
+    {
+     "big": "135°"
+    }
+   ],
+   "answer": 1,
+   "answer_text": "Cevap: 135°",
+   "why": [
+    "135° uç kaymaz, daha az baskı ister",
+    "Kobaltlı uç, düşük devir, kesme yağı"
+   ],
+   "urun": {
+    "marka": "PTG",
+    "ad": "Kobaltlı matkap ucu 8 mm",
+    "ozellik": "DIN 338 · HSS-Co · altın seri"
+   },
+   "url": "https://tuzlahirdavat.com.tr/80mm-din338-rn-hss-co-matkap-ucu-volkel-p333850800",
+   "product_dir": "work/ptg-kobalt-8",
+   "search_code": "P333850800",
+   "bg_video": {
+    "file": "work/stok/pexels-29913842.mp4",
+    "url": "https://www.pexels.com/download/video/29913842/",
+    "start": 1.0,
+    "x": 0.5,
+    "pan": 0.02
+   },
+   "kaynak_video": "https://www.pexels.com/video/close-up-of-metal-drilling-process-in-workshop-29913842/ (Pexels lisansı)",
+   "kaynak": "British Stainless Steel Association (bssa.org.uk) delme önerileri; Thürmer matkap SSS (dağarcık bil-uc-acisi, 23 Kasım 2026'da doğrulandı). Not: ürünün adresinde 'Völkel' yazıyor, sayfadaki ad ve görsel PTG; kartta sayfadaki ad kullanıldı.",
+   "stil": "sinematik",
+   "muzik": "f",
+   "kanca_kalibi": "hangisi",
+   "caption": "Paslanmazı delerken hangi uç açısı: 118° mi, 135° mi? 🔩\n\nTahminini yoruma yaz. Cevap videonun sonunda.\n\nPTG altın seri kobaltlı matkap ucu, 8 mm (DIN 338, HSS-Co).\n\n💾 Kaydet, lazım olur.\n📤 Paslanmaz delen ustana gönder.\n🔎 Sitede “P333850800” arat\n🛒 tuzlahirdavat.com.tr\n✉️ Sipariş: satis5@tuzlacivata.com.tr\n📞 0542 189 02 69\n\n#matkapucu #paslanmaz #inox #imalat #tuzlahırdavat"
+  },
+  {
+   "id": "onay-yd-fayans-darbe",
+   "key": "yd-fayans-darbe",
+   "fikir": "yd-fayans-darbe",
+   "date": "2027-01-01",
+   "format": "reel",
+   "template": "reel_yd",
+   "tag": "USTA HATASI",
+   "group": "matkap",
+   "cift": "yanlis-dogru",
+   "hook_kicker": "SIK YAPILAN HATA",
+   "hook": [
+    "Fayansı",
+    "darbeli mi",
+    "deliyorsun?"
+   ],
+   "yanlis": {
+    "ne": "Fayansı darbe açıkken delmek",
+    "alt": "Titreşim fayansı çatlatır"
+   },
+   "dogru": {
+    "ne": "Darbeyi kapat, düşük devirde del",
+    "alt": "GFB cam-seramik ucu",
+    "product_dir": "work/gfb-cam-seramik-8"
+   },
+   "why_kicker": "Neden?",
+   "why": "Önce fayansı darbesiz geç; duvara gelince beton ucu tak ve darbeyi aç.",
+   "urun": {
+    "marka": "GFB",
+    "ad": "Cam-seramik matkap ucu 8 mm",
+    "ozellik": "Fayans, seramik ve cam için"
+   },
+   "url": "https://tuzlahirdavat.com.tr/8mm-cam-seramik-delme-universal-matkap-ucu-gfb",
+   "product_dir": "work/gfb-cam-seramik-8",
+   "search_code": "GFB4604",
+   "kaynak": "Bosch: fayans nasıl delinir (dağarcık yd-fayans-darbe, 23 Kasım 2026'da doğrulandı).",
+   "stil": "sinematik",
+   "muzik": "g",
+   "kanca_kalibi": "ima",
+   "caption": "Fayansı darbe açıkken mi deliyorsun? ❌\n\nTitreşim fayansı çatlatır. Darbeyi kapat, düşük devirde ve hafif baskıyla del; duvara gelince beton ucu takıp darbeyi aç.\n\nGFB cam-seramik matkap ucu, 8 mm. 🔧\n\n💾 Kaydet, lazım olur.\n📤 Tadilat yapan arkadaşına gönder.\n🔎 Sitede “GFB4604” arat\n🛒 tuzlahirdavat.com.tr\n✉️ Sipariş: satis5@tuzlacivata.com.tr\n📞 0542 189 02 69\n\n#matkapucu #gfb #tadilat #tesisat #tuzlahırdavat"
+  }
+ ]
+}

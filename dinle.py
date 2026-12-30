@@ -20,6 +20,14 @@ def tanici():
     if _rec is None:
         import sherpa_onnx
         d = os.path.join(ROOT, "work", "asr", "sherpa-onnx-whisper-small")
+        if not os.path.exists(os.path.join(d, "small-encoder.int8.onnx")):     # model depoda durmaz; ilk kullanımda iner
+            kok = os.path.dirname(d)
+            os.makedirs(kok, exist_ok=True)
+            arsiv = os.path.join(kok, "model.tar.bz2")
+            subprocess.run(["curl", "-sSL", "-m", "900", "-o", arsiv,
+                            "https://github.com/k2-fsa/sherpa-onnx/releases/download/asr-models/sherpa-onnx-whisper-small.tar.bz2"], check=True)
+            subprocess.run(["tar", "xjf", arsiv, "-C", kok], check=True)
+            os.remove(arsiv)
         _rec = sherpa_onnx.OfflineRecognizer.from_whisper(
             encoder=os.path.join(d, "small-encoder.int8.onnx"), decoder=os.path.join(d, "small-decoder.int8.onnx"),
             tokens=os.path.join(d, "small-tokens.txt"), language="tr", task="transcribe", num_threads=2)

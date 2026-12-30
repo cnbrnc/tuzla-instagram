@@ -46,6 +46,8 @@ def build_html(env, post):
 
 
 def main():
+    import fontlar
+    fontlar.kur()
     spec_path, out = sys.argv[1], os.path.abspath(sys.argv[2])
     os.makedirs(os.path.join(out, "html"), exist_ok=True)
     with open(spec_path, encoding="utf-8") as f:

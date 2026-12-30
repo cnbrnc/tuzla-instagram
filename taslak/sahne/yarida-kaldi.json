@@ -1,0 +1,139 @@
+{
+ "hafta": "taslak",
+ "taslak": "30 Aralık 2026: Usta ile Çırak 'Yarıda kaldı' (kurgu robotunun 1. senaryosu; bedava sesle). Onay bekliyor.",
+ "posts": [
+  {
+   "id": "usta-cirak-yarida-kaldi",
+   "key": "usta-cirak-yarida-kaldi",
+   "format": "reel",
+   "template": "reel_sahne",
+   "stil": "sinematik",
+   "group": "senaryo",
+   "kanca_kalibi": "senaryo",
+   "tag": "USTA İLE ÇIRAK",
+   "dizi": "USTA İLE ÇIRAK",
+   "kanca": [
+    "PASLANMAZ SOMUN",
+    "YARIDA KALDI. NEDEN?"
+   ],
+   "replikler": [
+    {
+     "kim": "c",
+     "ad": "ÇIRAK",
+     "taraf": "sol",
+     "yazi": "Usta! Somun yarıda kaldı. Ne ileri gidiyor ne geri!",
+     "t0": 0.25,
+     "t1": 4.741,
+     "kay": 4.961,
+     "sil": 7.722
+    },
+    {
+     "kim": "u",
+     "ad": "USTA",
+     "taraf": "sag",
+     "yazi": "Dur bakayım. Paslanmaz mı o?",
+     "t0": 4.961,
+     "t1": 7.502,
+     "kay": 7.722,
+     "sil": 10.086
+    },
+    {
+     "kim": "c",
+     "ad": "ÇIRAK",
+     "taraf": "sol",
+     "yazi": "Paslanmaz usta, paslanmaz.",
+     "t0": 7.722,
+     "t1": 9.866,
+     "kay": 10.086,
+     "sil": 12.304
+    },
+    {
+     "kim": "u",
+     "ad": "USTA",
+     "taraf": "sag",
+     "yazi": "Darbeli makineyle mi sıktın?",
+     "t0": 10.086,
+     "t1": 12.084,
+     "kay": 12.304,
+     "sil": 14.337
+    },
+    {
+     "kim": "c",
+     "ad": "ÇIRAK",
+     "taraf": "sol",
+     "yazi": "Hızlı olsun dedim usta...",
+     "t0": 12.304,
+     "t1": 14.117,
+     "kay": 14.337,
+     "sil": 18.05
+    },
+    {
+     "kim": "u",
+     "ad": "USTA",
+     "taraf": "sag",
+     "yazi": "O sardı oğlum. Paslanmaz acele sevmez.",
+     "t0": 14.337,
+     "t1": 17.83,
+     "kay": 18.05,
+     "sil": 21.067
+    },
+    {
+     "kim": "u",
+     "ad": "USTA",
+     "taraf": "sag",
+     "yazi": "Dişi yağla, elle yavaş yavaş sık.",
+     "t0": 18.05,
+     "t1": 20.547,
+     "kay": 21.067,
+     "sil": 21.067
+    }
+   ],
+   "ders": {
+    "kicker": "USTA NOTU",
+    "baslik": [
+     "PASLANMAZ",
+     "SARMASIN DİYE"
+    ],
+    "maddeler": [
+     "Dişi yağla",
+     "Yavaş sık",
+     "Elle ya da düşük devirde"
+    ],
+    "kim": "u",
+    "yazi": "Kaydet, çırağına gönder",
+    "ses": "Kaydet, çırağına gönder.",
+    "s0": 21.067,
+    "t0": 22.527,
+    "t1": 24.428
+   },
+   "uzat": 18.38,
+   "kart": 25.128,
+   "bg_gecis": 20.967,
+   "sahneler": [
+    {
+     "file": "work/stok/pexels-9373200.mp4",
+     "url": "https://www.pexels.com/download/video/9373200/",
+     "start": 14,
+     "x": 0.62,
+     "sure": 9.0
+    },
+    {
+     "file": "work/stok/pexels-8447827.mp4",
+     "url": "https://www.pexels.com/download/video/8447827/",
+     "start": 5.4,
+     "x": 0.58
+    }
+   ],
+   "ses_dosya": "work/ses/tts/usta-cirak-yarida-kaldi/karisim.wav",
+   "seslendirme": "yapay (Supertonic; bedava, yayınlanabilir)",
+   "kapanis_tur": "slogan",
+   "kapanis_k": "PASLANMAZ",
+   "search_code": "ACELE SEVMEZ",
+   "kapak_ms": 900,
+   "caption": "Paslanmaz somun yarıda kaldı, ne ileri ne geri. Neden? Çünkü paslanmaz acele sevmez. 🔩\n\nPaslanmaz cıvata ve somun hızlı sıkılınca dişler birbirine sarar. Dişi yağla, yavaş sık, elle ya da düşük devirde çalış.\n\n💾 Kaydet, lazım olur.\n📤 Çırağına gönder.\n➕ Takip et: her hafta yeni usta hikâyesi.\n🔎 Sitede “DIN 934 A2” arat\n🛒 tuzlahirdavat.com.tr\n✉️ Sipariş: satis5@tuzlacivata.com.tr\n📞 0542 189 02 69\n\n#paslanmazcıvata #inox #usta #montaj #tuzlahırdavat",
+   "kaynak": "Paslanmaz sarma (galling): dağarcık yd-paslanmaz-sarma (23 Kasım 2026'da doğrulandı): hızlı sıkma ve kuru diş sarmayı artırır; yağla, yavaş sık.",
+   "kaynak_video": "Pexels 9373200 (lokmayla sıkılan cıvata), Pexels 8447827 (cıvata alan el).",
+   "senaryo_kaynagi": "claude/senaryolu-videolar.md, senaryo 1 (kullanıcı ElevenLabs denemesini beğenmişti); bu sürüm bedava sesle."
+  }
+ ]
+}

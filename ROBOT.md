@@ -665,6 +665,27 @@ Kullanıcı: "Videoların devamını yap. Ek olarak kaydırmalı gönderileri de
     - `tier` ücretliyse: öğedeki `yeni_ses.senaryo` dosyasındaki metinle sesi **o planla yeniden üret** (`hazir_ses.metin`), `hazir.py` ile böl, videoyu yeniden kur, `posts/ek/` altındaki dosyanın yerine koy, kullanıcıya yeni sesli hali göster. Ücretsiz planda üretilmiş eski kayıtları (`work/ses/eleven/`) kullanma.
     - `tier` hâlâ `free` ise: eski sesli dosyayı göster ve "yeni ses için ücretli plan gerekiyor" de; hangisiyle çıkacağına kullanıcı karar verir.
     - Yeniden kurarken stok kesit depoda yoksa `sahneler` içindeki sayfadan aynı kesiti indir; kullanıcının depo çekimi (3601, 3602) yoksa o sahneyi stok bir kesitle değiştir.
+- **KARAR (30 Aralık 2026): "Abi ücretli hiçbir şey olmayacak."** ElevenLabs'e ücretli plan alınmayacak; o sesle üretilen hiçbir şey yayınlanmaz ve yeniden üretilmeyecek. Yukarıdaki "her Pazar tier'a bak" adımı KALKTI: `posts/ek/` altındaki eski sesli (Supertonic) dosyalar son halidir; kullanıcıya ses sorusu sorma. Bütün yeni sesli videolar `seslendir.py` (Supertonic, bedava, yayınlanabilir) ile yapılır. Metricool ücretsiz planı (ayda 20) da değişmeyecek.
+
+### 30 Aralık 2026: Aralık sonucu ve en çok tutan türlerden yeni videolar
+
+**Aralık sonucu (Metricool, 30 Aralık):** Erişim Kasım'da yaklaşık 1.960, Aralık'ta yaklaşık 5.950. Takipçi 1.501 → 1.512. Bütün ayda 12 kaydetme, 1 paylaşım. Erişimi üç video taşıdı: "Müşteri ne istiyor? 1" (1.345 erişim, ilk 3 sn'yi geçen %57, ortalama 10,7 sn), "Bil bakalım: darbeliye hangi lokma?" (1.516; %42; 4,8 sn), "Yanlış/doğru: makaronu çakmakla daraltmak" (1.145; %46; 4,9 sn). Çarşamba deneme Reels'leri 53–180'de kaldı; kaydırmalılar 42–90. Ayın ikinci yarısı düştü (haftalık 700 ve 582).
+
+**Kullanıcı (30 Aralık):** "En çok tutulan videolardan yararlanarak, o konseptte yeni paylaşımlar tasarla, onay için at. Proje içindeki kurgu yapan robotun kurgularından da yararlan."
+
+- **Yeni tür `reel_sahne`: senaryolu, sesli kısa film (diyalog).** `python3 sahne.py <senaryo.json> <hafta.json>` sonra `reel.py`. Kurgu: kanca ilk karede → konuşma balonları (her replik hem ses hem yazı; konuşan altta, önceki yukarıda soluk) → ders kartı (tablo ya da maddeler) → kapanış sloganı. Fon müziği yok. Sesler Supertonic; her replik yazıya dökülüp denetlenir.
+  - Senaryoların kaynağı proje belgesi `claude/senaryolu-videolar.md` (öbür sohbetteki "kurgu robotu"; 12 senaryo, bilgileri doğrulanmış). O sohbetin `sahne.py` paketi depoya gelmedi; buradaki `sahne.py` aynı işi görür, senaryo alanları farklıdır.
+  - Diziler: **TEZGÂHTA** (müşteri `st8`, hırdavatçı `st6`; "Sen tarif et, biz buluruz" ile kapanır; "Müşteri ne istiyor?" evreni) ve **USTA İLE ÇIRAK** (çırak `st5`, usta `st9`; bölümün dersi kapanışa yazılır).
+  - Replik yazımı: ekranda en çok 3 satır (yaklaşık 70 harf). Çok kısa cümle yazma ("Paslanmaz mı?" yerine "Dur bakayım. Paslanmaz mı o?"). Sayıyı sese yazıyla ("on üçlük"), ekrana rakamla ("13'lük") yaz.
+  - Zemin: Tezgâhta için kullanıcının dükkân çekimleri (3601 tezgâh, 3592 el aletleri duvarı); 3600'de araç plakası var, kullanma; 3602'de öndeki mavi raf direği görüntüyü kapatıyor.
+- **Onaya gönderilen dört taslak (`taslak/sahne/`; hiçbiri planlanmadı):**
+  1. Tezgâhta: "Usta, 13'lük cıvata ver." (27 sn; senaryo 5) — anahtar ağzı tablosu. 4 Ocak'taki "M10'a kaç anahtar?" ile aynı tablo: aralarında en az 4 hafta olsun.
+  2. Usta ile Çırak: "Paslanmaz somun yarıda kaldı. Neden?" (27 sn; senaryo 1).
+  3. Bil bakalım: "Paslanmaza hangi uç açısı? 118° / 135°" (9 sn; dağarcık `bil-uc-acisi`; ürün PTG kobaltlı uç 8 mm, P333850800). Ürünün adresinde "Völkel" yazıyor, sayfadaki ad ve görsel PTG; sayfadaki ad kullanıldı.
+  4. Yanlış/doğru: "Fayansı darbeli mi deliyorsun?" (9 sn; dağarcık `yd-fayans-darbe`; ürün GFB cam-seramik ucu 8 mm, GFB4604; 6 mm stokta yoktu).
+- **Bekleyen eski onaylar:** "Müşteri ne istiyor?" 2–4. bölüm (`ek_tarif`) hâlâ onay ve yer bekliyor; en güçlü tür bu, 3 Ocak'ta ilk sırada sor.
+- **Yeni çalışma alanı tuzağı (30 Aralık'ta yaşandı):** Barlow Condensed yazı tipi kurulu değilse başlıklar sessizce geniş bir yedekle çizilir. `fontlar.py` artık `reel.py` ve `render.py` başında yazı tipini `assets/fonts/` klasöründen kurar. Bir görselde başlık geniş ve yayvan görünüyorsa önce `fc-list | grep Barlow` bak.
+- `dinle.py` modeli yoksa kendisi indirir (GitHub, yaklaşık 640 MB). Stok kesit: `https://www.pexels.com/download/video/<numara>/` adresi doğrudan dosyaya yönlenir; `sahneler[].url` alanına bunu yaz.
 - Sıradaki fikirler: dübel-matkap-vida eşleşmesi (üretici tablosuyla doğrulanamadı; doğrulanmadan yapma), diş adımı (normal / ince), A2/A4, somun çeşitleri ve DIN numaraları kaydırmalılarının videosu.
 
 ### Adımlar
@@ -735,7 +756,7 @@ Kullanıcı: "Videoların devamını yap. Ek olarak kaydırmalı gönderileri de
 - `planla.py`: Dosyaları kopyalar, Metricool isteklerini hazırlar, durumu kaydeder.
   - Önceden planlanmış haftalar için `stok`, `yedek` ve `yakala` komutları da onda.
 - `fetch_product.py`, `pick_products.py`, `tools_svg.py`: Ürün verisi, ürün adayları, cıvata çizimleri.
-- `templates/`: `urun`, `slide_liste`, `slide_kapak`, `slide_madde`, `slide_cta`, `reel`, `reel_taban`, `reel_bil`, `reel_yd`, `reel_tanitim`, `reel_fragman`, `reel_oyun`, `kampanya`, `toplu`, `bilgi`, `karsilastirma`, `slide_tablo`, `reel_tarif`, `reel_liste`, `reel_ders`, `reel_anlat`.
+- `templates/`: `urun`, `slide_liste`, `slide_kapak`, `slide_madde`, `slide_cta`, `reel`, `reel_taban`, `reel_bil`, `reel_yd`, `reel_tanitim`, `reel_fragman`, `reel_oyun`, `kampanya`, `toplu`, `bilgi`, `karsilastirma`, `slide_tablo`, `reel_tarif`, `reel_liste`, `reel_ders`, `reel_anlat`, `reel_sahne`.
 - `queue.json`: İçerik kuyruğu. `state.json`: Geçmiş, karne ve ayarlar.
 - `weeks/`: Haftalık gönderi tanımları. `weeks/yedek.json`: Önceden planlanmış haftaların onaylı yedekleri.
 - `posts/`: Onaylanmış dosyalar. `posts/ek/`: sırasını bekleyen onaylı ek fragmanlar.

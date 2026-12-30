@@ -1,0 +1,66 @@
+{% extends "reel_taban.html" %}
+{# Senaryolu kısa film (sahne.py hazırlar): kanca → konuşma balonları → ders kartı → kapanış sloganı. Zemin gerçek görüntü.
+   Balon iki yerde durur: konuşan altta; sıradaki replik gelince yukarı kayıp solar, ondan sonrakinde silinir.
+   Zamanlar seslerin süresinden gelir; elle değiştirme. #}
+{% block style %}
+@keyframes gor{from{opacity:0}to{opacity:1}}
+@keyframes yok{to{opacity:0}}
+@keyframes gir{0%{opacity:0;transform:translateY(40px) scale(.95)}60%{opacity:1;transform:translateY(-5px) scale(1.01)}100%{opacity:1;transform:none}}
+@keyframes balon{0%{opacity:0;transform:scale(.6)}70%{opacity:1;transform:scale(1.04)}100%{opacity:1;transform:none}}
+@keyframes kay{to{transform:translateY(-400px) scale(.9);opacity:.6}}
+@keyframes sagdan{from{opacity:0;transform:translateX(70px)}to{opacity:1;transform:none}}
+@keyframes nabiz2{0%,100%{transform:scale(1)}50%{transform:scale(1.06)}}
+.sin .kamera{animation:none}
+.sin .perde{background:linear-gradient(180deg,rgba(3,6,13,.92) 0%,rgba(3,6,13,.62) 30%,rgba(3,6,13,.45) 62%,rgba(3,6,13,.9) 100%)}
+.koyu{position:absolute;inset:0;background:rgba(4,9,20,.5);opacity:0;animation:gor .35s ease-out {{ ders.s0 - 0.1 }}s forwards}
+.kanca{position:absolute;left:60px;right:110px;top:262px;animation:yok .2s ease-in {{ ders.s0 - 0.15 }}s forwards}
+.kanca span{display:block;font-size:128px;line-height:.94;color:var(--accent);white-space:nowrap;overflow:hidden;text-shadow:0 6px 40px rgba(0,0,0,.9);animation:gir .3s cubic-bezier(.2,.8,.2,1) both}
+.kanca span:nth-child(2){animation-delay:.12s}
+.kanca span:nth-child(3){animation-delay:.24s}
+.sah{position:absolute;left:50px;right:100px;top:640px;height:830px}
+.bl{position:absolute;bottom:0;max-width:880px;box-sizing:border-box;border-radius:44px;padding:22px 34px 28px;opacity:0;box-shadow:0 26px 70px rgba(0,0,0,.55)}
+.bl.sol{left:0;background:#fff;color:#14171C;border-bottom-left-radius:10px;transform-origin:0 100%}
+.bl.sag{right:0;background:var(--accent);color:#14171C;border-bottom-right-radius:10px;transform-origin:100% 100%}
+.bl i{display:block;font-style:normal;font-weight:700;font-size:27px;letter-spacing:.16em;color:#193D73;margin-bottom:6px}
+.bl.sag i{color:#5a4300}
+.bl b{display:block;font-family:'DM Sans',Arial,sans-serif;font-weight:700;font-size:60px;line-height:1.16}
+{% for r in replikler %}.b{{ loop.index }}{animation:balon .26s cubic-bezier(.2,.9,.3,1) {{ r.t0 - 0.05 }}s both,kay .28s cubic-bezier(.3,.7,.2,1) {{ r.kay - 0.08 }}s forwards,yok .2s ease-in {{ r.sil - 0.1 }}s forwards}
+{% endfor %}
+.ders{position:absolute;left:60px;right:110px;top:270px;opacity:0;animation:gor .01s linear {{ ders.s0 }}s forwards,yok .2s ease-in {{ kart - 0.1 }}s forwards}
+.ders .dk{display:block;font-weight:700;font-size:28px;letter-spacing:.16em;color:var(--accent);animation:gir .3s ease-out {{ ders.s0 }}s both}
+.ders h3{margin:14px 0 0;font-size:118px;line-height:.93;color:#fff;text-shadow:0 6px 40px rgba(0,0,0,.85)}
+.ders h3 span{display:block;white-space:nowrap;overflow:hidden;animation:gir .3s cubic-bezier(.2,.8,.2,1) {{ ders.s0 + 0.08 }}s both}
+.ders h3 span:nth-child(2){color:var(--accent);animation-delay:{{ ders.s0 + 0.2 }}s}
+.dl{margin-top:44px;display:flex;flex-direction:column;gap:18px}
+.row{height:132px;display:flex;align-items:center;gap:22px;border-radius:28px;padding:0 30px 0 20px;background:rgba(8,14,28,.86);border:2px solid rgba(255,255,255,.2);opacity:0;box-shadow:0 22px 60px rgba(0,0,0,.45)}
+.row .a{flex:none;min-width:190px;height:94px;padding:0 22px;box-sizing:border-box;border-radius:20px;background:var(--accent);color:#14171C;display:flex;align-items:center;justify-content:center;font-size:70px;line-height:1;white-space:nowrap}
+.row .nok{flex:1;border-bottom:4px dotted rgba(255,255,255,.32);transform:translateY(10px)}
+.row .b{flex:none;font-size:102px;line-height:1;color:#fff;white-space:nowrap}
+.row .b small{font-family:'DM Sans',Arial,sans-serif;font-weight:700;font-size:32px;color:var(--mist);margin-left:10px}
+.mad{display:flex;align-items:center;gap:26px;min-height:128px;border-radius:28px;padding:16px 30px 16px 22px;background:rgba(8,14,28,.86);border:2px solid rgba(255,255,255,.2);opacity:0;box-shadow:0 22px 60px rgba(0,0,0,.45)}
+.mad em{flex:none;width:84px;height:84px;border-radius:50%;background:var(--accent);color:#14171C;display:flex;align-items:center;justify-content:center;font-style:normal;font-size:60px;line-height:1}
+.mad b{font-family:'DM Sans',Arial,sans-serif;font-weight:700;font-size:54px;line-height:1.12;color:#fff}
+.dnot{margin-top:6px;font-weight:500;font-size:32px;color:var(--mist);opacity:0;animation:gor .3s ease-out {{ ders.t0 - 0.2 }}s forwards}
+.kay{margin-top:26px;display:flex;justify-content:center}
+.kay span{display:inline-flex;align-items:center;gap:18px;height:104px;padding:0 44px;border-radius:52px;background:var(--accent);color:#14171C;font-weight:700;font-size:50px;opacity:0;box-shadow:0 0 0 8px rgba(255,198,41,.25),0 24px 60px rgba(0,0,0,.5);animation:gir .3s cubic-bezier(.2,.8,.2,1) {{ ders.t0 }}s both,nabiz2 .6s ease-in-out {{ ders.t0 + 0.3 }}s 2}
+.kay svg{width:54px;height:54px}
+{% endblock %}
+{% block sahne %}
+<div class="koyu"></div>
+<div class="kanca disp">{% for l in kanca %}<span data-fit>{{ l }}</span>{% endfor %}</div>
+<div class="sah">
+{% for r in replikler %}<div class="bl {{ r.taraf }} b{{ loop.index }}"><i>{{ r.ad }}</i><b>{{ r.yazi }}</b></div>
+{% endfor %}
+</div>
+<div class="ders">
+<span class="dk">{{ ders.kicker or 'USTA NOTU' }}</span>
+<h3 class="disp">{% for l in ders.baslik %}<span data-fit>{{ l }}</span>{% endfor %}</h3>
+<div class="dl">
+{% for r in ders.satirlar or [] %}<div class="row" style="animation:sagdan .28s cubic-bezier(.2,.8,.2,1) {{ ders.s0 + 0.4 + 0.32 * loop.index0 }}s both"><span class="a disp">{{ r.a }}</span><span class="nok"></span><span class="b disp">{{ r.b }}{% if ders.birim %}<small>{{ ders.birim }}</small>{% endif %}</span></div>
+{% endfor %}{% for m in ders.maddeler or [] %}<div class="mad" style="animation:sagdan .28s cubic-bezier(.2,.8,.2,1) {{ ders.s0 + 0.4 + 0.32 * loop.index0 }}s both"><em class="disp">{{ loop.index }}</em><b>{{ m }}</b></div>
+{% endfor %}
+{% if ders.not %}<span class="dnot">{{ ders.not }}</span>{% endif %}
+</div>
+<div class="kay"><span><svg viewBox="0 0 24 24" fill="none" stroke="#14171C" stroke-width="2.6" stroke-linejoin="round"><path d="M6 3.5h12v17l-6-4.5-6 4.5z"/></svg>{{ ders.yazi }}</span></div>
+</div>
+{% endblock %}

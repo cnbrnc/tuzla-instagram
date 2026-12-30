@@ -1,0 +1,113 @@
+{
+ "id": "tezgahta-on-ucluk-civata",
+ "taslak": "30 Aralık 2026: Tezgâhta 'On üçlük cıvata' (kurgu robotunun 5. senaryosu; bedava sesle). Onay bekliyor.",
+ "dizi": "TEZGÂHTA",
+ "kanca": [
+  "“USTA, 13'LÜK",
+  "CIVATA VER.”"
+ ],
+ "karakterler": {
+  "m": {
+   "ad": "MÜŞTERİ",
+   "ses": "st8",
+   "taraf": "sol",
+   "hiz": 1.2
+  },
+  "h": {
+   "ad": "HIRDAVATÇI",
+   "ses": "st6",
+   "taraf": "sag",
+   "hiz": 1.15
+  }
+ },
+ "replikler": [
+  {
+   "kim": "m",
+   "yazi": "Usta, bana 13'lük cıvata ver.",
+   "ses": "Usta, bana on üçlük cıvata ver.",
+   "beklenen": "Usta, bana 13'lük cıvata ver."
+  },
+  {
+   "kim": "h",
+   "yazi": "13'lük mü? Anahtarı mı 13, cıvatası mı?",
+   "ses": "On üçlük mü? Anahtarı mı on üç, cıvatası mı on üç?",
+   "beklenen": "13'lük mü? Anahtarı mı 13, cıvatası mı 13?"
+  },
+  {
+   "kim": "m",
+   "yazi": "Ne fark eder, 13 anahtar giriyor işte.",
+   "ses": "Ne fark eder, on üç anahtar giriyor işte.",
+   "beklenen": "Ne fark eder, 13 anahtar giriyor işte."
+  },
+  {
+   "kim": "h",
+   "yazi": "O zaman senin cıvata 8'lik abi. Anahtar 13, cıvata 8.",
+   "ses": "O zaman senin cıvata sekizlik abi. Anahtar on üç, cıvata sekiz.",
+   "beklenen": "O zaman senin cıvata 8'lik abi. Anahtar 13, cıvata 8."
+  },
+  {
+   "kim": "m",
+   "yazi": "Yirmi yıldır 13'lük diyorum ben buna!",
+   "ses": "Yirmi yıldır on üçlük diyorum ben buna!",
+   "beklenen": "20 yıldır 13'lük diyorum ben buna!"
+  },
+  {
+   "kim": "h",
+   "yazi": "Sen yine öyle de abi. Biz anlarız.",
+   "ses": "Sen yine öyle de abi. Biz anlarız."
+  }
+ ],
+ "ders": {
+  "kicker": "USTA NOTU",
+  "baslik": [
+   "ANAHTARLA DEĞİL,",
+   "ÇAPLA İSTE"
+  ],
+  "satirlar": [
+   {
+    "a": "M6",
+    "b": "10"
+   },
+   {
+    "a": "M8",
+    "b": "13"
+   },
+   {
+    "a": "M10",
+    "b": "17"
+   },
+   {
+    "a": "M12",
+    "b": "19"
+   }
+  ],
+  "birim": "mm anahtar",
+  "not": "DIN 933 altı köşe başlı cıvata",
+  "kim": "h",
+  "yazi": "Kaydet, lazım olur",
+  "ses": "Kaydet, lazım olur."
+ },
+ "kapanis": {
+  "ust": "SEN TARİF ET",
+  "alt": "BİZ BULURUZ",
+  "kim": "h",
+  "ses": "Sen tarif et, biz buluruz."
+ },
+ "sahneler": [
+  {
+   "file": "work/dukkan/d-3601.mp4",
+   "start": 0.2,
+   "hiz": 0.45,
+   "sure": 11.0
+  },
+  {
+   "file": "work/dukkan/d-3592.mp4",
+   "start": 0.3,
+   "hiz": 0.55
+  }
+ ],
+ "senaryo_kaynagi": "claude/senaryolu-videolar.md, senaryo 5 (kullanıcı ElevenLabs denemesini beğenmişti); bu sürüm bedava sesle.",
+ "kaynak": "Anahtar ağzı (DIN 933): M6 10, M8 13, M10 17, M12 19 mm (TorqBolt ve Fastenal DIN 933 föyü; 3 Aralık 2026'da doğrulandı).",
+ "kaynak_video": "Kullanıcının kendi dükkân çekimleri (3601 tezgâh, 3592 el aletleri duvarı).",
+ "caption": "“Usta, 13'lük cıvata ver.” 13 anahtar giren cıvata aslında M8'dir. 🔩\n\nCıvata anahtar ağzıyla değil, çapıyla istenir: M6 → 10, M8 → 13, M10 → 17, M12 → 19 mm anahtar (DIN 933).\n\nSen yine tarif et, biz buluruz.\n\n💾 Kaydet, lazım olur.\n📤 “13'lük” diyen ustana gönder.\n➕ Takip et: her hafta tezgâhtan yeni hikâye.\n🛒 tuzlahirdavat.com.tr\n✉️ Sipariş: satis5@tuzlacivata.com.tr\n📞 0542 189 02 69\n\n#cıvata #hırdavat #usta #sanayi #tuzlahırdavat"
+}
