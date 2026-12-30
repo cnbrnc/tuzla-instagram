@@ -1,0 +1,95 @@
+{
+ "id": "tezgahta-kablo-makarasi",
+ "dizi": "TEZGÂHTA",
+ "kanca": [
+  "“MAKARA ISINIP",
+  "ATIYOR, BOZUK!”"
+ ],
+ "karakterler": {
+  "m": {
+   "ad": "MÜŞTERİ",
+   "ses": "st8",
+   "taraf": "sol",
+   "hiz": 1.2
+  },
+  "h": {
+   "ad": "HIRDAVATÇI",
+   "ses": "st6",
+   "taraf": "sag",
+   "hiz": 1.15
+  }
+ },
+ "group": "elektrik",
+ "replikler": [
+  {
+   "kim": "m",
+   "yazi": "Usta, bu kablo makarası *bozuk*. Isınıp atıyor.",
+   "ses": "Usta, bu kablo makarası bozuk. Isınıp atıyor."
+  },
+  {
+   "kim": "h",
+   "yazi": "Ucunda ne çalıştırıyorsun abi?",
+   "ses": "Ucunda ne çalıştırıyorsun abi?"
+  },
+  {
+   "kim": "m",
+   "yazi": "Spiral çalıştırıyorum. *2.000 watt*.",
+   "ses": "Spiral çalıştırıyorum. İki bin vatlık.",
+   "beklenen": "Spiral çalıştırıyorum. 2000 vatlık."
+  },
+  {
+   "kim": "h",
+   "yazi": "Kablo makarada *sarılı* mı duruyor abi?",
+   "ses": "Kablo makarada sarılı mı duruyor abi?"
+  },
+  {
+   "kim": "m",
+   "yazi": "Sarılı tabii. Yere mi yayacağım koca kabloyu?",
+   "ses": "Sarılı tabii. Yere mi yayacağım koca kabloyu?"
+  },
+  {
+   "kim": "h",
+   "yazi": "Yayacaksın abi. Sarılı kablo ısıyı atamaz, *termik atar*.",
+   "ses": "Yayacaksın abi. Sarılı kablo ısıyı atamaz, termik atar."
+  }
+ ],
+ "ders": {
+  "kicker": "USTA NOTU",
+  "baslik": [
+   "GÜÇLÜ ALETTE",
+   "MAKARAYI TAM AÇ"
+  ],
+  "maddeler": [
+   "Sarılı kablo ısınır",
+   "1.500 W üstü: kabloyu tamamen aç",
+   "Sınır makaranın etiketinde yazar"
+  ],
+  "kim": "h",
+  "yazi": "Kaydet, lazım olur",
+  "ses": "Kaydet, lazım olur."
+ },
+ "kapanis": {
+  "ust": "SEN TARİF ET",
+  "alt": "BİZ BULURUZ",
+  "kim": "h",
+  "ses": "Sen tarif et, biz buluruz."
+ },
+ "sahneler": [
+  {
+   "file": "work/dukkan/d-3594.mp4",
+   "start": 0.3,
+   "hiz": 0.5,
+   "sure": 11.0
+  },
+  {
+   "file": "work/dukkan/d-3601.mp4",
+   "start": 0.2,
+   "hiz": 0.45
+  }
+ ],
+ "senaryo_kaynagi": "claude/harita-sevkiyat-videosu.md (kurgu kataloğu), kurgu 68 (Kablo makarası); bilgiler katalogdaki 'Doğrulanan bilgiler' bölümünden.",
+ "kaynak": "Brennenstuhl 'Why you should always unwind a cable reel completely': sarılı kabloda ısı zor dağılır; 1.500 W üstü alet yalnız tamamen açılmış kabloyla; termik koruma yaklaşık 65 °C'ta keser; etikette sarılı ve açık hâl için ayrı sınır yazar.",
+ "kaynak_video": "Kullanıcının kendi dükkân çekimleri (3594, 3601).",
+ "caption": "“Makara ısınıp atıyor, bozuk!” Bozuk değil: kablo sarılı duruyor. 🔌\n\nSarılı kablo ısıyı atamaz. Spiral gibi güçlü aletlerde (1.500 W üstü) makarayı tamamen aç. Sınır, makaranın etiketinde sarılı ve açık hâl için ayrı ayrı yazar.\n\n💾 Kaydet, lazım olur.\n📤 Şantiyedeki arkadaşına gönder.\n🔎 Sitede “kablo makarası” arat\n🛒 tuzlahirdavat.com.tr\n✉️ Sipariş: satis5@tuzlacivata.com.tr\n📞 0542 189 02 69\n\n#kablomakarası #elektrik #şantiye #hırdavat #tuzlahırdavat",
+ "taslak": "30 Aralık 2026: kurgu robotunun kataloğundan sesli kısa filme çevrildi. Onay bekliyor."
+}

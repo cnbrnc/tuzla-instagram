@@ -1,0 +1,93 @@
+{
+ "id": "usta-cirak-klik-dedi",
+ "dizi": "USTA İLE ÇIRAK",
+ "kanca": [
+  "TORK ANAHTARI",
+  "KLİK DEDİ. DEVAM MI?"
+ ],
+ "karakterler": {
+  "c": {
+   "ad": "ÇIRAK",
+   "ses": "st5",
+   "taraf": "sol",
+   "hiz": 1.2
+  },
+  "u": {
+   "ad": "USTA",
+   "ses": "st9",
+   "taraf": "sag",
+   "hiz": 1.12
+  }
+ },
+ "group": "el-aleti",
+ "replikler": [
+  {
+   "kim": "c",
+   "yazi": "Usta, tork anahtarı *klik* dedi. Garanti olsun diye bir daha asıldım.",
+   "ses": "Usta, tork anahtarı klik dedi. Garanti olsun diye bir daha asıldım."
+  },
+  {
+   "kim": "u",
+   "yazi": "Asılmayacaksın oğlum. Klik, *bırak* demek.",
+   "ses": "Asılmayacaksın oğlum. Klik, bırak demek."
+  },
+  {
+   "kim": "c",
+   "yazi": "Biraz fazla sıksam ne olur usta?",
+   "ses": "Biraz fazla sıksam ne olur usta?"
+  },
+  {
+   "kim": "u",
+   "yazi": "Fazlası fazladır oğlum. O ayar boşuna yapılmadı.",
+   "ses": "Fazlası fazladır oğlum. O ayar boşuna yapılmadı."
+  },
+  {
+   "kim": "c",
+   "yazi": "Tamam usta. İş bitti, anahtarı çantaya atıyorum.",
+   "ses": "Tamam usta. İş bitti, anahtarı çantaya atıyorum."
+  },
+  {
+   "kim": "u",
+   "yazi": "Dur. Önce ayarını *en düşüğe* al, yay yorulmasın.",
+   "ses": "Dur. Önce ayarını en düşüğe al, yay yorulmasın."
+  }
+ ],
+ "ders": {
+  "kicker": "USTA NOTU",
+  "baslik": [
+   "KLİK DUYDUN MU,",
+   "BIRAK"
+  ],
+  "maddeler": [
+   "Klikten sonra çekme",
+   "İş bitince en düşük ayara al",
+   "Sıfıra değil, ölçeğin en altına"
+  ],
+  "kim": "u",
+  "yazi": "Kaydet, çırağına gönder",
+  "ses": "Kaydet, çırağına gönder."
+ },
+ "kapanis": {
+  "ust": "KLİK DUYDUN MU",
+  "alt": "BIRAK"
+ },
+ "sahneler": [
+  {
+   "file": "work/dukkan/d-3592.mp4",
+   "start": 0.3,
+   "hiz": 0.5,
+   "sure": 11.0
+  },
+  {
+   "file": "work/stok/pexels-9373200.mp4",
+   "url": "https://www.pexels.com/download/video/9373200/",
+   "start": 20,
+   "x": 0.6
+  }
+ ],
+ "senaryo_kaynagi": "claude/harita-sevkiyat-videosu.md (kurgu kataloğu), kurgu 80 (Tork anahtarı klik dedi); bilgiler katalogdaki 'Doğrulanan bilgiler' bölümünden.",
+ "kaynak": "Klik, çekmeyi bırakma işaretidir; klikten sonra çekmek fazla sıkar (Tekton, Park Tool). Kullanılmadığında ölçeğin en düşük değerine alınır, sıfıra değil (Park Tool, Tekton, Lowe's).",
+ "kaynak_video": "Kullanıcının dükkân çekimi (3592), Pexels 9373200.",
+ "caption": "Tork anahtarı klik dedi. Devam mı? Hayır: klik, bırak demek. 🔧\n\nKlikten sonra asılırsan cıvatayı ayarından fazla sıkarsın. İş bitince anahtarı ölçeğinin en düşük değerine al; içindeki yay yorulmasın.\n\n💾 Kaydet, lazım olur.\n📤 Çırağına gönder.\n➕ Takip et: her hafta yeni usta hikâyesi.\n🔎 Sitede “tork anahtarı” arat\n🛒 tuzlahirdavat.com.tr\n✉️ Sipariş: satis5@tuzlacivata.com.tr\n📞 0542 189 02 69\n\n#torkanahtarı #elaletleri #otoservis #usta #tuzlahırdavat",
+ "taslak": "30 Aralık 2026: kurgu robotunun kataloğundan sesli kısa filme çevrildi. Onay bekliyor."
+}

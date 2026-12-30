@@ -1,0 +1,134 @@
+{
+ "hafta": "taslak",
+ "taslak": "30 Aralık 2026: kurgu robotunun kataloğundan sesli kısa filme çevrildi. Onay bekliyor.",
+ "posts": [
+  {
+   "id": "usta-cirak-alti-kose-lokma",
+   "key": "usta-cirak-alti-kose-lokma",
+   "format": "reel",
+   "template": "reel_sahne",
+   "stil": "sinematik",
+   "group": "el-aleti",
+   "kanca_kalibi": "senaryo",
+   "tag": "USTA İLE ÇIRAK",
+   "dizi": "USTA İLE ÇIRAK",
+   "kanca": [
+    "SOMUNUN KÖŞESİ",
+    "YUVARLANDI. NEDEN?"
+   ],
+   "replikler": [
+    {
+     "kim": "c",
+     "ad": "ÇIRAK",
+     "taraf": "sol",
+     "yazi": "Usta, somunun köşeleri yuvarlandı. Lokma boşa dönüyor!",
+     "yazi_html": "Usta, somunun köşeleri <mark>yuvarlandı</mark>. Lokma boşa dönüyor!",
+     "t0": 0.25,
+     "t1": 4.308,
+     "kay": 4.528,
+     "sil": 7.913
+    },
+    {
+     "kim": "u",
+     "ad": "USTA",
+     "taraf": "sag",
+     "yazi": "Hangi lokmayı taktın oğlum, göster bakayım.",
+     "yazi_html": "Hangi lokmayı taktın oğlum, göster bakayım.",
+     "t0": 4.528,
+     "t1": 7.693,
+     "kay": 7.913,
+     "sil": 11.5
+    },
+    {
+     "kim": "c",
+     "ad": "ÇIRAK",
+     "taraf": "sol",
+     "yazi": "12 köşe taktım usta. Kolay oturuyor diye.",
+     "yazi_html": "<mark>12 köşe</mark> taktım usta. Kolay oturuyor diye.",
+     "t0": 7.913,
+     "t1": 11.28,
+     "kay": 11.5,
+     "sil": 16.471
+    },
+    {
+     "kim": "u",
+     "ad": "USTA",
+     "taraf": "sag",
+     "yazi": "Sıkışmış somuna 12 köşe takılmaz. Köşeden tutar, köşeyi yer.",
+     "yazi_html": "Sıkışmış somuna 12 köşe takılmaz. Köşeden tutar, köşeyi yer.",
+     "t0": 11.5,
+     "t1": 16.251,
+     "kay": 16.471,
+     "sil": 18.876
+    },
+    {
+     "kim": "c",
+     "ad": "ÇIRAK",
+     "taraf": "sol",
+     "yazi": "Peki hangisini takacaktım usta?",
+     "yazi_html": "Peki hangisini takacaktım usta?",
+     "t0": 16.471,
+     "t1": 18.656,
+     "kay": 18.876,
+     "sil": 22.966
+    },
+    {
+     "kim": "u",
+     "ad": "USTA",
+     "taraf": "sag",
+     "yazi": "6 köşe lokma. Somunu düz yüzünden kavrar.",
+     "yazi_html": "<mark>6 köşe</mark> lokma. Somunu düz yüzünden kavrar.",
+     "t0": 18.876,
+     "t1": 22.446,
+     "kay": 22.966,
+     "sil": 22.966
+    }
+   ],
+   "ders": {
+    "kicker": "USTA NOTU",
+    "baslik": [
+     "SIKIŞMIŞ SOMUNA",
+     "6 KÖŞE LOKMA"
+    ],
+    "maddeler": [
+     "6 köşe: düz yüzden tutar",
+     "12 köşe: dar yerde kolay oturur",
+     "Sıkışmış, paslı somunda 6 köşe"
+    ],
+    "kim": "u",
+    "yazi": "Kaydet, çırağına gönder",
+    "ses": "Kaydet, çırağına gönder.",
+    "s0": 22.966,
+    "t0": 24.426,
+    "t1": 26.327
+   },
+   "uzat": 20.28,
+   "kart": 27.027,
+   "bg_gecis": 22.866,
+   "sahneler": [
+    {
+     "file": "work/stok/pexels-9373200.mp4",
+     "url": "https://www.pexels.com/download/video/9373200/",
+     "start": 9,
+     "x": 0.62,
+     "sure": 10.0
+    },
+    {
+     "file": "work/dukkan/d-3596.mp4",
+     "start": 0.2,
+     "hiz": 0.4
+    }
+   ],
+   "ses_dosya": "work/ses/tts/usta-cirak-alti-kose-lokma/karisim.wav",
+   "seslendirme": "yapay (Supertonic; bedava, yayınlanabilir)",
+   "kapanis_tur": "slogan",
+   "kapanis_k": "SIKIŞMIŞ SOMUNA",
+   "search_code": "6 KÖŞE LOKMA",
+   "kapak_ms": 900,
+   "caption": "Somunun köşeleri yuvarlandı, lokma boşa dönüyor. Neden? 12 köşe lokma sıkışmış somunu köşesinden tutar. 🔩\n\n6 köşe lokma somunu düz yüzünden kavrar; sıkışmış ve paslı somunda onu kullan. 12 köşe dar yerde kolay oturur, işi o.\n\n💾 Kaydet, lazım olur.\n📤 Çırağına gönder.\n➕ Takip et: her hafta yeni usta hikâyesi.\n🔎 Sitede “lokma takımı” arat\n🛒 tuzlahirdavat.com.tr\n✉️ Sipariş: satis5@tuzlacivata.com.tr\n📞 0542 189 02 69\n\n#lokmatakımı #elaletleri #otoservis #usta #tuzlahırdavat",
+   "kaynak": "6 köşe lokma somunun düz yüzeylerinden, 12 köşe köşelerine yakın yerden tutar (Misumi); 12 köşe sıkışmış bağlantıda köşeleri yuvarlayabilir (Family Handyman, Hagerty); dar yerde daha kolay oturur (Tekton); sıkışmış ve paslı cıvatada 6 köşe önerilir (Olsa Tools).",
+   "kaynak_video": "Pexels 9373200 (lokmayla sıkılan cıvata), kullanıcının dükkân çekimi (3596).",
+   "senaryo_kaynagi": "claude/harita-sevkiyat-videosu.md (kurgu kataloğu), kurgu 73 (6 köşe mi, 12 köşe mi); bilgiler katalogdaki 'Doğrulanan bilgiler' bölümünden."
+  }
+ ]
+}

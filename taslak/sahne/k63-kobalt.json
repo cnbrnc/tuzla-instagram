@@ -1,0 +1,134 @@
+{
+ "hafta": "taslak",
+ "taslak": "30 Aralık 2026: kurgu robotunun kataloğundan sesli kısa filme çevrildi. Onay bekliyor.",
+ "posts": [
+  {
+   "id": "tezgahta-paslanmaz-delinmiyor",
+   "key": "tezgahta-paslanmaz-delinmiyor",
+   "format": "reel",
+   "template": "reel_sahne",
+   "stil": "sinematik",
+   "group": "matkap",
+   "kanca_kalibi": "senaryo",
+   "tag": "TEZGÂHTA",
+   "dizi": "TEZGÂHTA",
+   "kanca": [
+    "“ÜÇ UÇ YAKTIM,",
+    "PASLANMAZ DELİNMİYOR!”"
+   ],
+   "replikler": [
+    {
+     "kim": "m",
+     "ad": "MÜŞTERİ",
+     "taraf": "sol",
+     "yazi": "Usta, üç tane uç yaktım. Bu paslanmaz delinmiyor!",
+     "yazi_html": "Usta, <mark>üç tane uç</mark> yaktım. Bu paslanmaz delinmiyor!",
+     "t0": 0.25,
+     "t1": 3.801,
+     "kay": 4.021,
+     "sil": 7.018
+    },
+    {
+     "kim": "h",
+     "ad": "HIRDAVATÇI",
+     "taraf": "sag",
+     "yazi": "Hangi uçla deliyorsun abi?",
+     "yazi_html": "Hangi uçla deliyorsun abi?",
+     "t0": 4.021,
+     "t1": 6.798,
+     "kay": 7.018,
+     "sil": 10.541
+    },
+    {
+     "kim": "m",
+     "ad": "MÜŞTERİ",
+     "taraf": "sol",
+     "yazi": "Siyah uç kullandım. Bir de şu altın renklisini.",
+     "yazi_html": "Siyah uç kullandım. Bir de şu <mark>altın</mark> renklisini.",
+     "t0": 7.018,
+     "t1": 10.321,
+     "kay": 10.541,
+     "sil": 15.599
+    },
+    {
+     "kim": "h",
+     "ad": "HIRDAVATÇI",
+     "taraf": "sag",
+     "yazi": "Altın rengi kaplama abi, aşınınca gider. Paslanmaza kobalt uç lazım.",
+     "yazi_html": "Altın rengi kaplama abi, aşınınca gider. Paslanmaza <mark>kobalt</mark> uç lazım.",
+     "t0": 10.541,
+     "t1": 15.379,
+     "kay": 15.599,
+     "sil": 17.704
+    },
+    {
+     "kim": "m",
+     "ad": "MÜŞTERİ",
+     "taraf": "sol",
+     "yazi": "Kobalt neden deliyor peki?",
+     "yazi_html": "Kobalt neden deliyor peki?",
+     "t0": 15.599,
+     "t1": 17.484,
+     "kay": 17.704,
+     "sil": 22.757
+    },
+    {
+     "kim": "h",
+     "ad": "HIRDAVATÇI",
+     "taraf": "sag",
+     "yazi": "Kobalt kaplama değil, çeliğin kendisi. Düşük devir, bol kesme yağı.",
+     "yazi_html": "Kobalt kaplama değil, çeliğin kendisi. <mark>Düşük devir</mark>, bol kesme yağı.",
+     "t0": 17.704,
+     "t1": 22.237,
+     "kay": 22.757,
+     "sil": 22.757
+    }
+   ],
+   "ders": {
+    "kicker": "USTA NOTU",
+    "baslik": [
+     "PASLANMAZA",
+     "KOBALT UÇ"
+    ],
+    "maddeler": [
+     "Siyah: yüzey işlemi, genel iş",
+     "Altın: kaplama, aşınınca gider",
+     "Kobalt: alaşım, paslanmazı deler"
+    ],
+    "not": "Düşük devir ve kesme yağıyla çalış.",
+    "kim": "h",
+    "yazi": "Kaydet, lazım olur",
+    "ses": "Kaydet, lazım olur.",
+    "s0": 22.757,
+    "t0": 24.217,
+    "t1": 25.84
+   },
+   "uzat": 19.79,
+   "kart": 26.54,
+   "bg_gecis": 22.657,
+   "sahneler": [
+    {
+     "file": "work/dukkan/d-3601.mp4",
+     "start": 0.2,
+     "hiz": 0.45,
+     "sure": 11.0
+    },
+    {
+     "file": "work/dukkan/d-3596.mp4",
+     "start": 0.2,
+     "hiz": 0.4
+    }
+   ],
+   "ses_dosya": "work/ses/tts/tezgahta-paslanmaz-delinmiyor/karisim.wav",
+   "seslendirme": "yapay (Supertonic; bedava, yayınlanabilir)",
+   "kapanis_tur": "slogan",
+   "kapanis_k": "SEN TARİF ET",
+   "search_code": "BİZ BULURUZ",
+   "kapak_ms": 900,
+   "caption": "“Üç uç yaktım, paslanmaz delinmiyor!” Çünkü paslanmaza kobalt uç lazım. 🔩\n\nSiyah uç yüzey işlemlidir, altın renk kaplamadır ve aşınınca gider. Kobalt ise kaplama değil, çeliğin kendisidir. Düşük devirde, kesme yağıyla del.\n\n💾 Kaydet, lazım olur.\n📤 Paslanmaz delen ustana gönder.\n🔎 Sitede “kobalt matkap ucu” arat\n🛒 tuzlahirdavat.com.tr\n✉️ Sipariş: satis5@tuzlacivata.com.tr\n📞 0542 189 02 69\n\n#matkapucu #paslanmaz #inox #imalat #tuzlahırdavat",
+   "kaynak": "Siyah oksit yüzey işlemidir; altın renk TiN kaplamadır, bilenince ve aşınınca kesici yüzeyden gider; kobalt kaplama değil alaşımdır (%5–8), paslanmaz ve sert çelik için önerilir (Fine Homebuilding, Pro Tool Reviews, Kennametal). Paslanmazda kobalt uç önerilir, devir normalden düşük tutulur (MSC 'Drilling stainless steel'); bol kesme sıvısı ısıyı alır (MSC 'Drilling, milling, turning and tapping in stainless steel').",
+   "kaynak_video": "Kullanıcının kendi dükkân çekimleri (3601, 3596).",
+   "senaryo_kaynagi": "claude/harita-sevkiyat-videosu.md (kurgu kataloğu), kurgu 63 (Siyah, altın, kobalt); bilgiler katalogdaki 'Doğrulanan bilgiler' bölümünden."
+  }
+ ]
+}

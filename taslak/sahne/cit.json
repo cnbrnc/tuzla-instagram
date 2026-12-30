@@ -1,0 +1,146 @@
+{
+ "hafta": "taslak",
+ "taslak": "30 Aralık 2026: 'Çıt' (kullanıcı 30 Aralık'ta onayladı), bedava sesle yayınlanabilir hali.",
+ "posts": [
+  {
+   "id": "usta-cirak-cit",
+   "key": "usta-cirak-cit",
+   "format": "reel",
+   "template": "reel_sahne",
+   "stil": "sinematik",
+   "group": "senaryo",
+   "kanca_kalibi": "senaryo",
+   "tag": "USTA İLE ÇIRAK",
+   "dizi": "USTA İLE ÇIRAK",
+   "kanca": [
+    "ÇIT.",
+    "KILAVUZ İÇERİDE KALDI."
+   ],
+   "replikler": [
+    {
+     "kim": "c",
+     "ad": "ÇIRAK",
+     "taraf": "sol",
+     "yazi": "Usta duymadı inşallah...",
+     "yazi_html": "Usta duymadı inşallah...",
+     "t0": 1.15,
+     "t1": 3.355,
+     "kay": 3.575,
+     "sil": 5.496
+    },
+    {
+     "kim": "u",
+     "ad": "USTA",
+     "taraf": "sag",
+     "yazi": "Duydum oğlum, duydum.",
+     "yazi_html": "Duydum oğlum, duydum.",
+     "t0": 3.575,
+     "t1": 5.276,
+     "kay": 5.496,
+     "sil": 7.848
+    },
+    {
+     "kim": "u",
+     "ad": "USTA",
+     "taraf": "sag",
+     "yazi": "Tek seferde mi çektin?",
+     "yazi_html": "Tek seferde mi çektin?",
+     "t0": 5.496,
+     "t1": 7.628,
+     "kay": 7.848,
+     "sil": 9.859
+    },
+    {
+     "kim": "c",
+     "ad": "ÇIRAK",
+     "taraf": "sol",
+     "yazi": "Hızlı biter dedim...",
+     "yazi_html": "Hızlı biter dedim...",
+     "t0": 7.848,
+     "t1": 9.639,
+     "kay": 9.859,
+     "sil": 14.245
+    },
+    {
+     "kim": "u",
+     "ad": "USTA",
+     "taraf": "sag",
+     "yazi": "Yarım tur ileri, çeyrek tur geri. Talaşı kır, yağını ver.",
+     "yazi_html": "Yarım tur ileri, çeyrek tur geri. Talaşı kır, yağını ver.",
+     "t0": 9.859,
+     "t1": 14.025,
+     "kay": 14.245,
+     "sil": 16.728
+    },
+    {
+     "kim": "c",
+     "ad": "ÇIRAK",
+     "taraf": "sol",
+     "yazi": "Peki deliği kaçla delecektim?",
+     "yazi_html": "Peki deliği kaçla delecektim?",
+     "t0": 14.245,
+     "t1": 16.508,
+     "kay": 16.728,
+     "sil": 20.608
+    },
+    {
+     "kim": "u",
+     "ad": "USTA",
+     "taraf": "sag",
+     "yazi": "8'lik kılavuza 6,8 matkap.",
+     "yazi_html": "8'lik kılavuza 6,8 matkap.",
+     "t0": 16.728,
+     "t1": 20.088,
+     "kay": 20.608,
+     "sil": 20.608
+    }
+   ],
+   "ders": {
+    "kicker": "USTA NOTU",
+    "baslik": [
+     "KILAVUZ",
+     "KIRILMASIN DİYE"
+    ],
+    "maddeler": [
+     "M8 kılavuza 6,8 mm matkap",
+     "Yarım tur ileri, çeyrek tur geri",
+     "Kesme yağı kullan"
+    ],
+    "kim": "u",
+    "yazi": "Kaydet, lazım olur",
+    "ses": "Kaydet, lazım olur.",
+    "s0": 20.608,
+    "t0": 22.068,
+    "t1": 23.754
+   },
+   "uzat": 17.7,
+   "kart": 24.454,
+   "bg_gecis": 20.508,
+   "sahneler": [
+    {
+     "file": "work/stok/pexels-8926451.mp4",
+     "url": "https://www.pexels.com/download/video/8926451/",
+     "start": 1.0,
+     "x": 0.5,
+     "sure": 9.0
+    },
+    {
+     "file": "work/stok/pexels-29913842.mp4",
+     "url": "https://www.pexels.com/download/video/29913842/",
+     "start": 1.0,
+     "x": 0.5
+    }
+   ],
+   "ses_dosya": "work/ses/tts/usta-cirak-cit/karisim.wav",
+   "seslendirme": "yapay (Supertonic; bedava, yayınlanabilir)",
+   "kapanis_tur": "slogan",
+   "kapanis_k": "YARIM TUR İLERİ",
+   "search_code": "ÇEYREK TUR GERİ",
+   "kapak_ms": 900,
+   "caption": "Çıt. Kılavuz içeride kaldı. Neden kırılır, nasıl kırılmaz? 🔧\n\nTek seferde çekme: yarım tur ileri, çeyrek tur geri; talaşı kır, yağını ver. M8 kılavuzdan önce 6,8 mm matkapla del.\n\n💾 Kaydet, lazım olur.\n📤 Çırağına gönder.\n➕ Takip et: her hafta yeni usta hikâyesi.\n🔎 Sitede “kılavuz” arat\n🛒 tuzlahirdavat.com.tr\n✉️ Sipariş: satis5@tuzlacivata.com.tr\n📞 0542 189 02 69\n\n#kılavuz #torna #usta #imalat #tuzlahırdavat",
+   "kaynak": "Dağarcık yd-kilavuz-kirma (geri çevirmek talaşı kırar; Sheldon Brown, ToolGuyd); M8 kılavuz ön deliği 6,8 mm (doğrulandı).",
+   "kaynak_video": "Pexels 8926451 (metale giren matkap), Pexels 29913842 (metal delme).",
+   "senaryo_kaynagi": "claude/senaryolu-videolar.md, senaryo 3."
+  }
+ ]
+}

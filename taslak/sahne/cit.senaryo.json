@@ -1,0 +1,100 @@
+{
+ "id": "usta-cirak-cit",
+ "taslak": "30 Aralık 2026: 'Çıt' (kullanıcı 30 Aralık'ta onayladı), bedava sesle yayınlanabilir hali.",
+ "dizi": "USTA İLE ÇIRAK",
+ "kanca": [
+  "ÇIT.",
+  "KILAVUZ İÇERİDE KALDI."
+ ],
+ "acilis": "cit",
+ "karakterler": {
+  "c": {
+   "ad": "ÇIRAK",
+   "ses": "st5",
+   "taraf": "sol",
+   "hiz": 1.2
+  },
+  "u": {
+   "ad": "USTA",
+   "ses": "st9",
+   "taraf": "sag",
+   "hiz": 1.12
+  }
+ },
+ "replikler": [
+  {
+   "kim": "c",
+   "yazi": "Usta duymadı inşallah...",
+   "ses": "Usta duymadı inşallah, duymadı."
+  },
+  {
+   "kim": "u",
+   "yazi": "Duydum oğlum, duydum.",
+   "ses": "Duydum oğlum, duydum."
+  },
+  {
+   "kim": "u",
+   "yazi": "Tek seferde mi çektin?",
+   "ses": "Tek seferde mi çektin sen bunu?"
+  },
+  {
+   "kim": "c",
+   "yazi": "Hızlı biter dedim...",
+   "ses": "Hızlı biter dedim usta."
+  },
+  {
+   "kim": "u",
+   "yazi": "Yarım tur ileri, çeyrek tur geri. Talaşı kır, yağını ver.",
+   "ses": "Yarım tur ileri, çeyrek tur geri. Talaşı kır, yağını ver."
+  },
+  {
+   "kim": "c",
+   "yazi": "Peki deliği kaçla delecektim?",
+   "ses": "Peki deliği kaçla delecektim usta?"
+  },
+  {
+   "kim": "u",
+   "yazi": "8'lik kılavuza 6,8 matkap.",
+   "ses": "Sekizlik kılavuza altı virgül sekiz matkap.",
+   "beklenen": "8'lik kılavuza 6,8 matkap."
+  }
+ ],
+ "ders": {
+  "kicker": "USTA NOTU",
+  "baslik": [
+   "KILAVUZ",
+   "KIRILMASIN DİYE"
+  ],
+  "maddeler": [
+   "M8 kılavuza 6,8 mm matkap",
+   "Yarım tur ileri, çeyrek tur geri",
+   "Kesme yağı kullan"
+  ],
+  "kim": "u",
+  "yazi": "Kaydet, lazım olur",
+  "ses": "Kaydet, lazım olur."
+ },
+ "kapanis": {
+  "ust": "YARIM TUR İLERİ",
+  "alt": "ÇEYREK TUR GERİ"
+ },
+ "sahneler": [
+  {
+   "file": "work/stok/pexels-8926451.mp4",
+   "url": "https://www.pexels.com/download/video/8926451/",
+   "start": 1.0,
+   "x": 0.5,
+   "sure": 9.0
+  },
+  {
+   "file": "work/stok/pexels-29913842.mp4",
+   "url": "https://www.pexels.com/download/video/29913842/",
+   "start": 1.0,
+   "x": 0.5
+  }
+ ],
+ "senaryo_kaynagi": "claude/senaryolu-videolar.md, senaryo 3.",
+ "kaynak": "Dağarcık yd-kilavuz-kirma (geri çevirmek talaşı kırar; Sheldon Brown, ToolGuyd); M8 kılavuz ön deliği 6,8 mm (doğrulandı).",
+ "kaynak_video": "Pexels 8926451 (metale giren matkap), Pexels 29913842 (metal delme).",
+ "caption": "Çıt. Kılavuz içeride kaldı. Neden kırılır, nasıl kırılmaz? 🔧\n\nTek seferde çekme: yarım tur ileri, çeyrek tur geri; talaşı kır, yağını ver. M8 kılavuzdan önce 6,8 mm matkapla del.\n\n💾 Kaydet, lazım olur.\n📤 Çırağına gönder.\n➕ Takip et: her hafta yeni usta hikâyesi.\n🔎 Sitede “kılavuz” arat\n🛒 tuzlahirdavat.com.tr\n✉️ Sipariş: satis5@tuzlacivata.com.tr\n📞 0542 189 02 69\n\n#kılavuz #torna #usta #imalat #tuzlahırdavat"
+}

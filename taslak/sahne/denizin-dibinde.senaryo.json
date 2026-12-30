@@ -1,0 +1,95 @@
+{
+ "id": "tezgahta-denizin-dibinde",
+ "taslak": "30 Aralık 2026: 'Denizin dibinde' (kullanıcı 30 Aralık'ta onayladı), bedava sesle yayınlanabilir hali.",
+ "dizi": "TEZGÂHTA",
+ "kanca": [
+  "“PASLANMAZ OLSUN",
+  "YETER.” YETER Mİ?"
+ ],
+ "karakterler": {
+  "a": {
+   "ad": "MÜŞTERİ",
+   "ses": "st2",
+   "taraf": "sol",
+   "hiz": 1.15
+  },
+  "h": {
+   "ad": "HIRDAVATÇI",
+   "ses": "st6",
+   "taraf": "sag",
+   "hiz": 1.15
+  }
+ },
+ "replikler": [
+  {
+   "kim": "a",
+   "yazi": "Yazlığın balkonuna korkuluk yaptırıyoruz. Paslanmaz cıvata lazım.",
+   "ses": "Yazlığın balkonuna korkuluk yaptırıyoruz. Paslanmaz cıvata lazım."
+  },
+  {
+   "kim": "h",
+   "yazi": "Yazlık nerede abla?",
+   "ses": "Yazlık nerede abla, uzak mı?"
+  },
+  {
+   "kim": "a",
+   "yazi": "Denizin dibinde. Balkondan olta atıyoruz!",
+   "ses": "Denizin dibinde. Balkondan olta atıyoruz!"
+  },
+  {
+   "kim": "h",
+   "yazi": "O zaman A4 vereyim. Deniz kenarı A4 ister.",
+   "ses": "O zaman A dört vereyim. Deniz kenarı A dört ister.",
+   "beklenen": "O zaman A4 vereyim. Deniz kenarı A4 ister."
+  },
+  {
+   "kim": "a",
+   "yazi": "Normal paslanmaz olmaz mı?",
+   "ses": "Normal paslanmaz olmaz mı peki?"
+  },
+  {
+   "kim": "h",
+   "yazi": "Normali A2 abla. A4'te molibden var, tuzlu suya daha dayanıklı.",
+   "ses": "Normali A iki abla. A dörtte molibden var, tuzlu suya daha dayanıklı.",
+   "beklenen": "Normali A2 abla. A4'te molibden var, tuzlu suya daha dayanıklı."
+  }
+ ],
+ "ders": {
+  "kicker": "USTA NOTU",
+  "baslik": [
+   "PASLANMAZ:",
+   "NEREDE HANGİSİ?"
+  ],
+  "maddeler": [
+   "A2: genel kullanım",
+   "A4: deniz kenarı",
+   "A4'te molibden var"
+  ],
+  "yazi": "Kaydet, lazım olur",
+  "ses": "Kaydet, lazım olur.",
+  "kim": "h"
+ },
+ "kapanis": {
+  "ust": "SEN TARİF ET",
+  "alt": "BİZ BULURUZ",
+  "kim": "h",
+  "ses": "Sen tarif et, biz buluruz."
+ },
+ "sahneler": [
+  {
+   "file": "work/dukkan/d-3601.mp4",
+   "start": 0.2,
+   "hiz": 0.45,
+   "sure": 11.0
+  },
+  {
+   "file": "work/dukkan/d-3593.mp4",
+   "start": 0.3,
+   "hiz": 0.5
+  }
+ ],
+ "senaryo_kaynagi": "claude/senaryolu-videolar.md, senaryo 6.",
+ "kaynak": "ISO 3506: A2 = 304 sınıfı, A4 = 316 sınıfı (molibdenli); klorürlü ortamda A4 önerilir (9 Aralık 'Deniz kenarına hangisi?' videosunun kaynağı).",
+ "kaynak_video": "Kullanıcının kendi dükkân çekimleri (3601 tezgâh, 3593 el aletleri).",
+ "caption": "“Paslanmaz olsun yeter.” Deniz kenarında yeter mi? ⚓\n\nNormal paslanmaz A2'dir. Deniz kenarında A4 (316) kullanılır: içindeki molibden tuzlu suya daha dayanıklıdır.\n\nSen tarif et, biz buluruz.\n\n💾 Kaydet, lazım olur.\n📤 Yazlığı olan arkadaşına gönder.\n🔎 Sitede “A4-316” arat\n🛒 tuzlahirdavat.com.tr\n✉️ Sipariş: satis5@tuzlacivata.com.tr\n📞 0542 189 02 69\n\n#paslanmazcıvata #a4 #inox #yazlık #tuzlahırdavat"
+}

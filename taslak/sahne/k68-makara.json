@@ -1,0 +1,133 @@
+{
+ "hafta": "taslak",
+ "taslak": "30 Aralık 2026: kurgu robotunun kataloğundan sesli kısa filme çevrildi. Onay bekliyor.",
+ "posts": [
+  {
+   "id": "tezgahta-kablo-makarasi",
+   "key": "tezgahta-kablo-makarasi",
+   "format": "reel",
+   "template": "reel_sahne",
+   "stil": "sinematik",
+   "group": "elektrik",
+   "kanca_kalibi": "senaryo",
+   "tag": "TEZGÂHTA",
+   "dizi": "TEZGÂHTA",
+   "kanca": [
+    "“MAKARA ISINIP",
+    "ATIYOR, BOZUK!”"
+   ],
+   "replikler": [
+    {
+     "kim": "m",
+     "ad": "MÜŞTERİ",
+     "taraf": "sol",
+     "yazi": "Usta, bu kablo makarası bozuk. Isınıp atıyor.",
+     "yazi_html": "Usta, bu kablo makarası <mark>bozuk</mark>. Isınıp atıyor.",
+     "t0": 0.25,
+     "t1": 3.603,
+     "kay": 3.823,
+     "sil": 6.176
+    },
+    {
+     "kim": "h",
+     "ad": "HIRDAVATÇI",
+     "taraf": "sag",
+     "yazi": "Ucunda ne çalıştırıyorsun abi?",
+     "yazi_html": "Ucunda ne çalıştırıyorsun abi?",
+     "t0": 3.823,
+     "t1": 5.956,
+     "kay": 6.176,
+     "sil": 9.386
+    },
+    {
+     "kim": "m",
+     "ad": "MÜŞTERİ",
+     "taraf": "sol",
+     "yazi": "Spiral çalıştırıyorum. 2.000 watt.",
+     "yazi_html": "Spiral çalıştırıyorum. <mark>2.000 watt</mark>.",
+     "t0": 6.176,
+     "t1": 9.166,
+     "kay": 9.386,
+     "sil": 12.266
+    },
+    {
+     "kim": "h",
+     "ad": "HIRDAVATÇI",
+     "taraf": "sag",
+     "yazi": "Kablo makarada sarılı mı duruyor abi?",
+     "yazi_html": "Kablo makarada <mark>sarılı</mark> mı duruyor abi?",
+     "t0": 9.386,
+     "t1": 12.046,
+     "kay": 12.266,
+     "sil": 15.456
+    },
+    {
+     "kim": "m",
+     "ad": "MÜŞTERİ",
+     "taraf": "sol",
+     "yazi": "Sarılı tabii. Yere mi yayacağım koca kabloyu?",
+     "yazi_html": "Sarılı tabii. Yere mi yayacağım koca kabloyu?",
+     "t0": 12.266,
+     "t1": 15.236,
+     "kay": 15.456,
+     "sil": 20.114
+    },
+    {
+     "kim": "h",
+     "ad": "HIRDAVATÇI",
+     "taraf": "sag",
+     "yazi": "Yayacaksın abi. Sarılı kablo ısıyı atamaz, termik atar.",
+     "yazi_html": "Yayacaksın abi. Sarılı kablo ısıyı atamaz, <mark>termik atar</mark>.",
+     "t0": 15.456,
+     "t1": 19.594,
+     "kay": 20.114,
+     "sil": 20.114
+    }
+   ],
+   "ders": {
+    "kicker": "USTA NOTU",
+    "baslik": [
+     "GÜÇLÜ ALETTE",
+     "MAKARAYI TAM AÇ"
+    ],
+    "maddeler": [
+     "Sarılı kablo ısınır",
+     "1.500 W üstü: kabloyu tamamen aç",
+     "Sınır makaranın etiketinde yazar"
+    ],
+    "kim": "h",
+    "yazi": "Kaydet, lazım olur",
+    "ses": "Kaydet, lazım olur.",
+    "s0": 20.114,
+    "t0": 21.574,
+    "t1": 23.197
+   },
+   "uzat": 17.15,
+   "kart": 23.897,
+   "bg_gecis": 20.014,
+   "sahneler": [
+    {
+     "file": "work/dukkan/d-3594.mp4",
+     "start": 0.3,
+     "hiz": 0.5,
+     "sure": 11.0
+    },
+    {
+     "file": "work/dukkan/d-3601.mp4",
+     "start": 0.2,
+     "hiz": 0.45
+    }
+   ],
+   "ses_dosya": "work/ses/tts/tezgahta-kablo-makarasi/karisim.wav",
+   "seslendirme": "yapay (Supertonic; bedava, yayınlanabilir)",
+   "kapanis_tur": "slogan",
+   "kapanis_k": "SEN TARİF ET",
+   "search_code": "BİZ BULURUZ",
+   "kapak_ms": 900,
+   "caption": "“Makara ısınıp atıyor, bozuk!” Bozuk değil: kablo sarılı duruyor. 🔌\n\nSarılı kablo ısıyı atamaz. Spiral gibi güçlü aletlerde (1.500 W üstü) makarayı tamamen aç. Sınır, makaranın etiketinde sarılı ve açık hâl için ayrı ayrı yazar.\n\n💾 Kaydet, lazım olur.\n📤 Şantiyedeki arkadaşına gönder.\n🔎 Sitede “kablo makarası” arat\n🛒 tuzlahirdavat.com.tr\n✉️ Sipariş: satis5@tuzlacivata.com.tr\n📞 0542 189 02 69\n\n#kablomakarası #elektrik #şantiye #hırdavat #tuzlahırdavat",
+   "kaynak": "Brennenstuhl 'Why you should always unwind a cable reel completely': sarılı kabloda ısı zor dağılır; 1.500 W üstü alet yalnız tamamen açılmış kabloyla; termik koruma yaklaşık 65 °C'ta keser; etikette sarılı ve açık hâl için ayrı sınır yazar.",
+   "kaynak_video": "Kullanıcının kendi dükkân çekimleri (3594, 3601).",
+   "senaryo_kaynagi": "claude/harita-sevkiyat-videosu.md (kurgu kataloğu), kurgu 68 (Kablo makarası); bilgiler katalogdaki 'Doğrulanan bilgiler' bölümünden."
+  }
+ ]
+}

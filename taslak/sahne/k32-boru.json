@@ -1,0 +1,134 @@
+{
+ "hafta": "taslak",
+ "taslak": "30 Aralık 2026: kurgu robotunun kataloğundan sesli kısa filme çevrildi. Onay bekliyor.",
+ "posts": [
+  {
+   "id": "usta-cirak-anahtara-boru",
+   "key": "usta-cirak-anahtara-boru",
+   "format": "reel",
+   "template": "reel_sahne",
+   "stil": "sinematik",
+   "group": "el-aleti",
+   "kanca_kalibi": "senaryo",
+   "tag": "USTA İLE ÇIRAK",
+   "dizi": "USTA İLE ÇIRAK",
+   "kanca": [
+    "ANAHTARA BORU",
+    "TAKINCA NE OLUR?"
+   ],
+   "replikler": [
+    {
+     "kim": "c",
+     "ad": "ÇIRAK",
+     "taraf": "sol",
+     "yazi": "Usta, somun açılmıyordu. Anahtarın sapına boru geçirdim!",
+     "yazi_html": "Usta, somun açılmıyordu. Anahtarın sapına <mark>boru</mark> geçirdim!",
+     "t0": 0.25,
+     "t1": 4.409,
+     "kay": 4.629,
+     "sil": 7.379
+    },
+    {
+     "kim": "u",
+     "ad": "USTA",
+     "taraf": "sag",
+     "yazi": "Çıkar o boruyu oğlum, çabuk çıkar.",
+     "yazi_html": "Çıkar o boruyu oğlum, çabuk çıkar.",
+     "t0": 4.629,
+     "t1": 7.159,
+     "kay": 7.379,
+     "sil": 10.504
+    },
+    {
+     "kim": "c",
+     "ad": "ÇIRAK",
+     "taraf": "sol",
+     "yazi": "Niye usta? Kol uzayınca rahat açılıyor.",
+     "yazi_html": "Niye usta? Kol uzayınca rahat açılıyor.",
+     "t0": 7.379,
+     "t1": 10.284,
+     "kay": 10.504,
+     "sil": 15.814
+    },
+    {
+     "kim": "u",
+     "ad": "USTA",
+     "taraf": "sag",
+     "yazi": "Kol 3 katına çıkarsa güç de 3 katına çıkar. Anahtar bunu kaldırmaz.",
+     "yazi_html": "Kol <mark>3 katına</mark> çıkarsa güç de 3 katına çıkar. Anahtar bunu kaldırmaz.",
+     "t0": 10.504,
+     "t1": 15.594,
+     "kay": 15.814,
+     "sil": 18.086
+    },
+    {
+     "kim": "c",
+     "ad": "ÇIRAK",
+     "taraf": "sol",
+     "yazi": "Kırılır mı yani usta?",
+     "yazi_html": "Kırılır mı yani usta?",
+     "t0": 15.814,
+     "t1": 17.866,
+     "kay": 18.086,
+     "sil": 24.326
+    },
+    {
+     "kim": "u",
+     "ad": "USTA",
+     "taraf": "sag",
+     "yazi": "Anahtar kırılabilir, cıvata kopabilir. Önce pas sökücü sık, bekle.",
+     "yazi_html": "Anahtar kırılabilir, cıvata kopabilir. Önce <mark>pas sökücü</mark> sık, bekle.",
+     "t0": 18.086,
+     "t1": 23.806,
+     "kay": 24.326,
+     "sil": 24.326
+    }
+   ],
+   "ders": {
+    "kicker": "USTA NOTU",
+    "baslik": [
+     "ANAHTARA",
+     "BORU TAKILMAZ"
+    ],
+    "maddeler": [
+     "Kol 3 katı, tork 3 katı",
+     "Anahtar kırılabilir, cıvata kopabilir",
+     "Önce pas sökücü: sık, bekle, çevir"
+    ],
+    "kim": "u",
+    "yazi": "Kaydet, çırağına gönder",
+    "ses": "Kaydet, çırağına gönder.",
+    "s0": 24.326,
+    "t0": 25.786,
+    "t1": 27.687
+   },
+   "uzat": 21.64,
+   "kart": 28.387,
+   "bg_gecis": 24.226,
+   "sahneler": [
+    {
+     "file": "work/stok/pexels-9373200.mp4",
+     "url": "https://www.pexels.com/download/video/9373200/",
+     "start": 2,
+     "x": 0.6,
+     "sure": 10.0
+    },
+    {
+     "file": "work/dukkan/d-3592.mp4",
+     "start": 0.3,
+     "hiz": 0.55
+    }
+   ],
+   "ses_dosya": "work/ses/tts/usta-cirak-anahtara-boru/karisim.wav",
+   "seslendirme": "yapay (Supertonic; bedava, yayınlanabilir)",
+   "kapanis_tur": "slogan",
+   "kapanis_k": "KOL 3 KATI",
+   "search_code": "TORK 3 KATI",
+   "kapak_ms": 900,
+   "caption": "Anahtarın sapına boru takınca ne olur? Kol 3 katına çıkar, tork da 3 katına. ⚠️\n\nAnahtar bu yük için yapılmadı: anahtar kırılabilir, cıvata kopabilir. Sıkışmış somuna önce pas sökücü sık, bekle, sonra çevir.\n\n💾 Kaydet, lazım olur.\n📤 Çırağına gönder.\n➕ Takip et: her hafta yeni usta hikâyesi.\n🔎 Sitede “pas sökücü” arat\n🛒 tuzlahirdavat.com.tr\n✉️ Sipariş: satis5@tuzlacivata.com.tr\n📞 0542 189 02 69\n\n#elaletleri #anahtar #usta #sanayi #tuzlahırdavat",
+   "kaynak": "İzeltaş Katalog 2026 'Emniyetli ve doğru el aleti kullanım kuralları': boru gibi uzatmalarla anahtarın tork gücü aşılmaz; tork = kuvvet × kol. Pas sökücü: sık, bekle, çevir (WD-40, EngineerFix).",
+   "kaynak_video": "Pexels 9373200 (lokmayla sıkılan cıvata), kullanıcının dükkân çekimi (3592).",
+   "senaryo_kaynagi": "claude/harita-sevkiyat-videosu.md (kurgu kataloğu), kurgu 32 (Anahtara boru) ve 53 (Pas sökücü); bilgiler katalogdaki 'Doğrulanan bilgiler' bölümünden."
+  }
+ ]
+}

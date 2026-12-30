@@ -1,0 +1,94 @@
+{
+ "id": "usta-cirak-anahtara-boru",
+ "dizi": "USTA İLE ÇIRAK",
+ "kanca": [
+  "ANAHTARA BORU",
+  "TAKINCA NE OLUR?"
+ ],
+ "karakterler": {
+  "c": {
+   "ad": "ÇIRAK",
+   "ses": "st5",
+   "taraf": "sol",
+   "hiz": 1.2
+  },
+  "u": {
+   "ad": "USTA",
+   "ses": "st9",
+   "taraf": "sag",
+   "hiz": 1.12
+  }
+ },
+ "group": "el-aleti",
+ "replikler": [
+  {
+   "kim": "c",
+   "yazi": "Usta, somun açılmıyordu. Anahtarın sapına *boru* geçirdim!",
+   "ses": "Usta, somun açılmıyordu. Anahtarın sapına boru geçirdim!"
+  },
+  {
+   "kim": "u",
+   "yazi": "Çıkar o boruyu oğlum, çabuk çıkar.",
+   "ses": "Çıkar o boruyu oğlum, çabuk çıkar."
+  },
+  {
+   "kim": "c",
+   "yazi": "Niye usta? Kol uzayınca rahat açılıyor.",
+   "ses": "Niye usta? Kol uzayınca rahat açılıyor."
+  },
+  {
+   "kim": "u",
+   "yazi": "Kol *3 katına* çıkarsa güç de 3 katına çıkar. Anahtar bunu kaldırmaz.",
+   "ses": "Kol üç katına çıkarsa güç de üç katına çıkar. Anahtar bunu kaldırmaz.",
+   "beklenen": "Kol 3 katına çıkarsa güç de 3 katına çıkar. Anahtar bunu kaldırmaz."
+  },
+  {
+   "kim": "c",
+   "yazi": "Kırılır mı yani usta?",
+   "ses": "Kırılır mı yani usta, ne olur?"
+  },
+  {
+   "kim": "u",
+   "yazi": "Anahtar kırılabilir, cıvata kopabilir. Önce *pas sökücü* sık, bekle.",
+   "ses": "Anahtar kırılabilir, cıvata kopabilir. Önce pas sökücü sık, biraz bekle."
+  }
+ ],
+ "ders": {
+  "kicker": "USTA NOTU",
+  "baslik": [
+   "ANAHTARA",
+   "BORU TAKILMAZ"
+  ],
+  "maddeler": [
+   "Kol 3 katı, tork 3 katı",
+   "Anahtar kırılabilir, cıvata kopabilir",
+   "Önce pas sökücü: sık, bekle, çevir"
+  ],
+  "kim": "u",
+  "yazi": "Kaydet, çırağına gönder",
+  "ses": "Kaydet, çırağına gönder."
+ },
+ "kapanis": {
+  "ust": "KOL 3 KATI",
+  "alt": "TORK 3 KATI"
+ },
+ "sahneler": [
+  {
+   "file": "work/stok/pexels-9373200.mp4",
+   "url": "https://www.pexels.com/download/video/9373200/",
+   "start": 2,
+   "x": 0.6,
+   "sure": 10.0
+  },
+  {
+   "file": "work/dukkan/d-3592.mp4",
+   "start": 0.3,
+   "hiz": 0.55
+  }
+ ],
+ "senaryo_kaynagi": "claude/harita-sevkiyat-videosu.md (kurgu kataloğu), kurgu 32 (Anahtara boru) ve 53 (Pas sökücü); bilgiler katalogdaki 'Doğrulanan bilgiler' bölümünden.",
+ "kaynak": "İzeltaş Katalog 2026 'Emniyetli ve doğru el aleti kullanım kuralları': boru gibi uzatmalarla anahtarın tork gücü aşılmaz; tork = kuvvet × kol. Pas sökücü: sık, bekle, çevir (WD-40, EngineerFix).",
+ "kaynak_video": "Pexels 9373200 (lokmayla sıkılan cıvata), kullanıcının dükkân çekimi (3592).",
+ "caption": "Anahtarın sapına boru takınca ne olur? Kol 3 katına çıkar, tork da 3 katına. ⚠️\n\nAnahtar bu yük için yapılmadı: anahtar kırılabilir, cıvata kopabilir. Sıkışmış somuna önce pas sökücü sık, bekle, sonra çevir.\n\n💾 Kaydet, lazım olur.\n📤 Çırağına gönder.\n➕ Takip et: her hafta yeni usta hikâyesi.\n🔎 Sitede “pas sökücü” arat\n🛒 tuzlahirdavat.com.tr\n✉️ Sipariş: satis5@tuzlacivata.com.tr\n📞 0542 189 02 69\n\n#elaletleri #anahtar #usta #sanayi #tuzlahırdavat",
+ "taslak": "30 Aralık 2026: kurgu robotunun kataloğundan sesli kısa filme çevrildi. Onay bekliyor."
+}

@@ -16,6 +16,7 @@ Senaryo: {"id", "dizi", "kanca": [satırlar],
           "sahneler": [...], "caption", "kaynak"}
 Hazır kayıt (ör. ElevenLabs): replikte, derste ve kapanışta "dosya": "work/ses/.../klip.wav" verilirse o klip çalınır
 (python3 hazir.py ile bölünür; hazir.parcala klipleri yazar). "acilis": "cit" → başa kısa kırılma sesi koyar.
+Replik yazısında *yıldız arasına* alınan sözcük ekranda vurgulu çıkar (altı çizgili).
 Yazım kuralları: replik ekranda en çok 3 satır (yaklaşık 80 harf). Yapay ses çok kısa cümleyi ve kısaltmayı bozar:
 "Paslanmaz mı?" yerine "Dur bakayım. Paslanmaz mı o?", "M8" yerine "sekizlik" yaz; rakam ekranda kalsın.
 """
@@ -79,7 +80,10 @@ def main():
         t0 = t
         t = konus(r["kim"], r.get("ses", r["yazi"]), t0, r.get("beklenen"), pop, r.get("dosya"))
         k = kar[r["kim"]]
-        replikler.append({"kim": r["kim"], "ad": k["ad"], "taraf": k.get("taraf", "sol"), "yazi": r["yazi"], "t0": round(t0, 3), "t1": round(t, 3)})
+        import html as _h, re as _re
+        yh = _re.sub(r"\*([^*]+)\*", r"<mark>\1</mark>", _h.escape(r["yazi"], quote=False))     # *sözcük* → vurgulu
+        replikler.append({"kim": r["kim"], "ad": k["ad"], "taraf": k.get("taraf", "sol"), "yazi": r["yazi"].replace("*", ""), "yazi_html": yh,
+                          "t0": round(t0, 3), "t1": round(t, 3)})
         t += float(r.get("bekle", 0.22))
     for i, r in enumerate(replikler):          # balon: sıradaki replikte yukarı kayar, ondan sonrakinde silinir
         r["kay"] = replikler[i + 1]["t0"] if i + 1 < len(replikler) else None

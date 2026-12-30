@@ -1,0 +1,96 @@
+{
+ "id": "tezgahta-paslanmaz-delinmiyor",
+ "dizi": "TEZGÂHTA",
+ "kanca": [
+  "“ÜÇ UÇ YAKTIM,",
+  "PASLANMAZ DELİNMİYOR!”"
+ ],
+ "karakterler": {
+  "m": {
+   "ad": "MÜŞTERİ",
+   "ses": "st8",
+   "taraf": "sol",
+   "hiz": 1.2
+  },
+  "h": {
+   "ad": "HIRDAVATÇI",
+   "ses": "st6",
+   "taraf": "sag",
+   "hiz": 1.15
+  }
+ },
+ "group": "matkap",
+ "replikler": [
+  {
+   "kim": "m",
+   "yazi": "Usta, *üç tane uç* yaktım. Bu paslanmaz delinmiyor!",
+   "ses": "Usta, üç tane uç yaktım. Bu paslanmaz delinmiyor!",
+   "beklenen": "Usta, 3 tane uç yaktım. Bu paslanmaz delinmiyor!"
+  },
+  {
+   "kim": "h",
+   "yazi": "Hangi uçla deliyorsun abi?",
+   "ses": "Hangi uçla deliyorsun abi, söyle bakayım."
+  },
+  {
+   "kim": "m",
+   "yazi": "Siyah uç kullandım. Bir de şu *altın* renklisini.",
+   "ses": "Siyah uç kullandım. Bir de şu altın renklisini."
+  },
+  {
+   "kim": "h",
+   "yazi": "Altın rengi kaplama abi, aşınınca gider. Paslanmaza *kobalt* uç lazım.",
+   "ses": "Altın rengi kaplama abi, aşınınca gider. Paslanmaza kobalt uç lazım."
+  },
+  {
+   "kim": "m",
+   "yazi": "Kobalt neden deliyor peki?",
+   "ses": "Kobalt neden deliyor peki usta?"
+  },
+  {
+   "kim": "h",
+   "yazi": "Kobalt kaplama değil, çeliğin kendisi. *Düşük devir*, bol kesme yağı.",
+   "ses": "Kobalt kaplama değil, çeliğin kendisi. Düşük devir, bol kesme yağı."
+  }
+ ],
+ "ders": {
+  "kicker": "USTA NOTU",
+  "baslik": [
+   "PASLANMAZA",
+   "KOBALT UÇ"
+  ],
+  "maddeler": [
+   "Siyah: yüzey işlemi, genel iş",
+   "Altın: kaplama, aşınınca gider",
+   "Kobalt: alaşım, paslanmazı deler"
+  ],
+  "not": "Düşük devir ve kesme yağıyla çalış.",
+  "kim": "h",
+  "yazi": "Kaydet, lazım olur",
+  "ses": "Kaydet, lazım olur."
+ },
+ "kapanis": {
+  "ust": "SEN TARİF ET",
+  "alt": "BİZ BULURUZ",
+  "kim": "h",
+  "ses": "Sen tarif et, biz buluruz."
+ },
+ "sahneler": [
+  {
+   "file": "work/dukkan/d-3601.mp4",
+   "start": 0.2,
+   "hiz": 0.45,
+   "sure": 11.0
+  },
+  {
+   "file": "work/dukkan/d-3596.mp4",
+   "start": 0.2,
+   "hiz": 0.4
+  }
+ ],
+ "senaryo_kaynagi": "claude/harita-sevkiyat-videosu.md (kurgu kataloğu), kurgu 63 (Siyah, altın, kobalt); bilgiler katalogdaki 'Doğrulanan bilgiler' bölümünden.",
+ "kaynak": "Siyah oksit yüzey işlemidir; altın renk TiN kaplamadır, bilenince ve aşınınca kesici yüzeyden gider; kobalt kaplama değil alaşımdır (%5–8), paslanmaz ve sert çelik için önerilir (Fine Homebuilding, Pro Tool Reviews, Kennametal). Paslanmazda kobalt uç önerilir, devir normalden düşük tutulur (MSC 'Drilling stainless steel'); bol kesme sıvısı ısıyı alır (MSC 'Drilling, milling, turning and tapping in stainless steel').",
+ "kaynak_video": "Kullanıcının kendi dükkân çekimleri (3601, 3596).",
+ "caption": "“Üç uç yaktım, paslanmaz delinmiyor!” Çünkü paslanmaza kobalt uç lazım. 🔩\n\nSiyah uç yüzey işlemlidir, altın renk kaplamadır ve aşınınca gider. Kobalt ise kaplama değil, çeliğin kendisidir. Düşük devirde, kesme yağıyla del.\n\n💾 Kaydet, lazım olur.\n📤 Paslanmaz delen ustana gönder.\n🔎 Sitede “kobalt matkap ucu” arat\n🛒 tuzlahirdavat.com.tr\n✉️ Sipariş: satis5@tuzlacivata.com.tr\n📞 0542 189 02 69\n\n#matkapucu #paslanmaz #inox #imalat #tuzlahırdavat",
+ "taslak": "30 Aralık 2026: kurgu robotunun kataloğundan sesli kısa filme çevrildi. Onay bekliyor."
+}

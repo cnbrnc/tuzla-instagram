@@ -1,0 +1,133 @@
+{
+ "hafta": "taslak",
+ "taslak": "30 Aralık 2026: kurgu robotunun kataloğundan sesli kısa filme çevrildi. Onay bekliyor.",
+ "posts": [
+  {
+   "id": "tezgahta-metrenin-ucu",
+   "key": "tezgahta-metrenin-ucu",
+   "format": "reel",
+   "template": "reel_sahne",
+   "stil": "sinematik",
+   "group": "olcu",
+   "kanca_kalibi": "senaryo",
+   "tag": "TEZGÂHTA",
+   "dizi": "TEZGÂHTA",
+   "kanca": [
+    "“BU METRE BOZUK,",
+    "UCU OYNUYOR!”"
+   ],
+   "replikler": [
+    {
+     "kim": "m",
+     "ad": "MÜŞTERİ",
+     "taraf": "sol",
+     "yazi": "Usta, bu metre bozuk çıktı. Ucu oynuyor, değiştir şunu.",
+     "yazi_html": "Usta, bu metre <mark>bozuk</mark> çıktı. Ucu oynuyor, değiştir şunu.",
+     "t0": 0.25,
+     "t1": 3.887,
+     "kay": 4.107,
+     "sil": 7.634
+    },
+    {
+     "kim": "h",
+     "ad": "HIRDAVATÇI",
+     "taraf": "sag",
+     "yazi": "Dur abi, bozuk değil o. O uç bilerek oynar.",
+     "yazi_html": "Dur abi, bozuk değil o. O uç <mark>bilerek</mark> oynar.",
+     "t0": 4.107,
+     "t1": 7.414,
+     "kay": 7.634,
+     "sil": 10.802
+    },
+    {
+     "kim": "m",
+     "ad": "MÜŞTERİ",
+     "taraf": "sol",
+     "yazi": "Bilerek mi? Sallanan metreyle ölçü mü alınır?",
+     "yazi_html": "Bilerek mi? Sallanan metreyle ölçü mü alınır?",
+     "t0": 7.634,
+     "t1": 10.582,
+     "kay": 10.802,
+     "sil": 15.892
+    },
+    {
+     "kim": "h",
+     "ad": "HIRDAVATÇI",
+     "taraf": "sag",
+     "yazi": "Kalınlığı kadar oynar abi. Çekince dışarı kayar, dayayınca içeri girer.",
+     "yazi_html": "Kalınlığı kadar oynar abi. Çekince dışarı kayar, dayayınca <mark>içeri girer</mark>.",
+     "t0": 10.802,
+     "t1": 15.672,
+     "kay": 15.892,
+     "sil": 19.22
+    },
+    {
+     "kim": "m",
+     "ad": "MÜŞTERİ",
+     "taraf": "sol",
+     "yazi": "Eyvah. Ben dün perçinini çakıp sabitledim!",
+     "yazi_html": "Eyvah. Ben dün perçinini çakıp sabitledim!",
+     "t0": 15.892,
+     "t1": 19.0,
+     "kay": 19.22,
+     "sil": 22.59
+    },
+    {
+     "kim": "h",
+     "ad": "HIRDAVATÇI",
+     "taraf": "sag",
+     "yazi": "O zaman sana yeni metre lazım abi.",
+     "yazi_html": "O zaman sana <mark>yeni metre</mark> lazım abi.",
+     "t0": 19.22,
+     "t1": 22.07,
+     "kay": 22.59,
+     "sil": 22.59
+    }
+   ],
+   "ders": {
+    "kicker": "USTA NOTU",
+    "baslik": [
+     "METRENİN UCU",
+     "SIFIRI AYARLAR"
+    ],
+    "maddeler": [
+     "Uç kendi kalınlığı kadar oynar",
+     "Çekince dışarı, dayayınca içeri",
+     "Perçinini sıkma, sabitleme"
+    ],
+    "kim": "h",
+    "yazi": "Kaydet, lazım olur",
+    "ses": "Kaydet, lazım olur.",
+    "s0": 22.59,
+    "t0": 24.05,
+    "t1": 25.673
+   },
+   "uzat": 19.62,
+   "kart": 26.373,
+   "bg_gecis": 22.49,
+   "sahneler": [
+    {
+     "file": "work/dukkan/d-3601.mp4",
+     "start": 0.2,
+     "hiz": 0.45,
+     "sure": 11.0
+    },
+    {
+     "file": "work/dukkan/d-3592.mp4",
+     "start": 0.3,
+     "hiz": 0.55
+    }
+   ],
+   "ses_dosya": "work/ses/tts/tezgahta-metrenin-ucu/karisim.wav",
+   "seslendirme": "yapay (Supertonic; bedava, yayınlanabilir)",
+   "kapanis_tur": "slogan",
+   "kapanis_k": "SEN TARİF ET",
+   "search_code": "BİZ BULURUZ",
+   "kapak_ms": 900,
+   "caption": "“Bu metre bozuk, ucu oynuyor!” Bozuk değil: şerit metrenin ucu bilerek oynar. 📏\n\nUç kendi kalınlığı kadar kayar. Çekerek ölçerken dışarı çıkar, dayayarak ölçerken içeri girer; iki durumda da ölçü doğru çıkar. Perçinini sıkıp sabitleme.\n\n💾 Kaydet, lazım olur.\n📤 Metresini “tamir eden” ustaya gönder.\n➕ Takip et: her hafta tezgâhtan yeni hikâye.\n🔎 Sitede “şerit metre” arat\n🛒 tuzlahirdavat.com.tr\n✉️ Sipariş: satis5@tuzlacivata.com.tr\n📞 0542 189 02 69\n\n#şeritmetre #ölçüaletleri #usta #hırdavat #tuzlahırdavat",
+   "kaynak": "Kanca kendi kalınlığı kadar oynar; dıştan ve içten ölçüde ölçü doğru çıkar (Stanley açıklaması, This Old House, Pro Tool Reviews). 'Sabitleme' öğüdü bu anlatımdan çıkarım.",
+   "kaynak_video": "Kullanıcının kendi dükkân çekimleri (3601, 3592).",
+   "senaryo_kaynagi": "claude/harita-sevkiyat-videosu.md (kurgu kataloğu), kurgu 35 (Metrenin ucu); bilgiler katalogdaki 'Doğrulanan bilgiler' bölümünden."
+  }
+ ]
+}

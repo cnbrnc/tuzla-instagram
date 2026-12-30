@@ -1,0 +1,134 @@
+{
+ "hafta": "taslak",
+ "taslak": "30 Aralık 2026: kurgu robotunun kataloğundan sesli kısa filme çevrildi. Onay bekliyor.",
+ "posts": [
+  {
+   "id": "usta-cirak-klik-dedi",
+   "key": "usta-cirak-klik-dedi",
+   "format": "reel",
+   "template": "reel_sahne",
+   "stil": "sinematik",
+   "group": "el-aleti",
+   "kanca_kalibi": "senaryo",
+   "tag": "USTA İLE ÇIRAK",
+   "dizi": "USTA İLE ÇIRAK",
+   "kanca": [
+    "TORK ANAHTARI",
+    "KLİK DEDİ. DEVAM MI?"
+   ],
+   "replikler": [
+    {
+     "kim": "c",
+     "ad": "ÇIRAK",
+     "taraf": "sol",
+     "yazi": "Usta, tork anahtarı klik dedi. Garanti olsun diye bir daha asıldım.",
+     "yazi_html": "Usta, tork anahtarı <mark>klik</mark> dedi. Garanti olsun diye bir daha asıldım.",
+     "t0": 0.25,
+     "t1": 4.944,
+     "kay": 5.164,
+     "sil": 8.853
+    },
+    {
+     "kim": "u",
+     "ad": "USTA",
+     "taraf": "sag",
+     "yazi": "Asılmayacaksın oğlum. Klik, bırak demek.",
+     "yazi_html": "Asılmayacaksın oğlum. Klik, <mark>bırak</mark> demek.",
+     "t0": 5.164,
+     "t1": 8.633,
+     "kay": 8.853,
+     "sil": 11.506
+    },
+    {
+     "kim": "c",
+     "ad": "ÇIRAK",
+     "taraf": "sol",
+     "yazi": "Biraz fazla sıksam ne olur usta?",
+     "yazi_html": "Biraz fazla sıksam ne olur usta?",
+     "t0": 8.853,
+     "t1": 11.286,
+     "kay": 11.506,
+     "sil": 16.033
+    },
+    {
+     "kim": "u",
+     "ad": "USTA",
+     "taraf": "sag",
+     "yazi": "Fazlası fazladır oğlum. O ayar boşuna yapılmadı.",
+     "yazi_html": "Fazlası fazladır oğlum. O ayar boşuna yapılmadı.",
+     "t0": 11.506,
+     "t1": 15.813,
+     "kay": 16.033,
+     "sil": 19.943
+    },
+    {
+     "kim": "c",
+     "ad": "ÇIRAK",
+     "taraf": "sol",
+     "yazi": "Tamam usta. İş bitti, anahtarı çantaya atıyorum.",
+     "yazi_html": "Tamam usta. İş bitti, anahtarı çantaya atıyorum.",
+     "t0": 16.033,
+     "t1": 19.723,
+     "kay": 19.943,
+     "sil": 24.32
+    },
+    {
+     "kim": "u",
+     "ad": "USTA",
+     "taraf": "sag",
+     "yazi": "Dur. Önce ayarını en düşüğe al, yay yorulmasın.",
+     "yazi_html": "Dur. Önce ayarını <mark>en düşüğe</mark> al, yay yorulmasın.",
+     "t0": 19.943,
+     "t1": 23.8,
+     "kay": 24.32,
+     "sil": 24.32
+    }
+   ],
+   "ders": {
+    "kicker": "USTA NOTU",
+    "baslik": [
+     "KLİK DUYDUN MU,",
+     "BIRAK"
+    ],
+    "maddeler": [
+     "Klikten sonra çekme",
+     "İş bitince en düşük ayara al",
+     "Sıfıra değil, ölçeğin en altına"
+    ],
+    "kim": "u",
+    "yazi": "Kaydet, çırağına gönder",
+    "ses": "Kaydet, çırağına gönder.",
+    "s0": 24.32,
+    "t0": 25.78,
+    "t1": 27.681
+   },
+   "uzat": 21.63,
+   "kart": 28.381,
+   "bg_gecis": 24.22,
+   "sahneler": [
+    {
+     "file": "work/dukkan/d-3592.mp4",
+     "start": 0.3,
+     "hiz": 0.5,
+     "sure": 11.0
+    },
+    {
+     "file": "work/stok/pexels-9373200.mp4",
+     "url": "https://www.pexels.com/download/video/9373200/",
+     "start": 20,
+     "x": 0.6
+    }
+   ],
+   "ses_dosya": "work/ses/tts/usta-cirak-klik-dedi/karisim.wav",
+   "seslendirme": "yapay (Supertonic; bedava, yayınlanabilir)",
+   "kapanis_tur": "slogan",
+   "kapanis_k": "KLİK DUYDUN MU",
+   "search_code": "BIRAK",
+   "kapak_ms": 900,
+   "caption": "Tork anahtarı klik dedi. Devam mı? Hayır: klik, bırak demek. 🔧\n\nKlikten sonra asılırsan cıvatayı ayarından fazla sıkarsın. İş bitince anahtarı ölçeğinin en düşük değerine al; içindeki yay yorulmasın.\n\n💾 Kaydet, lazım olur.\n📤 Çırağına gönder.\n➕ Takip et: her hafta yeni usta hikâyesi.\n🔎 Sitede “tork anahtarı” arat\n🛒 tuzlahirdavat.com.tr\n✉️ Sipariş: satis5@tuzlacivata.com.tr\n📞 0542 189 02 69\n\n#torkanahtarı #elaletleri #otoservis #usta #tuzlahırdavat",
+   "kaynak": "Klik, çekmeyi bırakma işaretidir; klikten sonra çekmek fazla sıkar (Tekton, Park Tool). Kullanılmadığında ölçeğin en düşük değerine alınır, sıfıra değil (Park Tool, Tekton, Lowe's).",
+   "kaynak_video": "Kullanıcının dükkân çekimi (3592), Pexels 9373200.",
+   "senaryo_kaynagi": "claude/harita-sevkiyat-videosu.md (kurgu kataloğu), kurgu 80 (Tork anahtarı klik dedi); bilgiler katalogdaki 'Doğrulanan bilgiler' bölümünden."
+  }
+ ]
+}

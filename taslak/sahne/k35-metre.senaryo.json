@@ -1,0 +1,94 @@
+{
+ "id": "tezgahta-metrenin-ucu",
+ "dizi": "TEZGÂHTA",
+ "kanca": [
+  "“BU METRE BOZUK,",
+  "UCU OYNUYOR!”"
+ ],
+ "karakterler": {
+  "m": {
+   "ad": "MÜŞTERİ",
+   "ses": "st8",
+   "taraf": "sol",
+   "hiz": 1.2
+  },
+  "h": {
+   "ad": "HIRDAVATÇI",
+   "ses": "st6",
+   "taraf": "sag",
+   "hiz": 1.15
+  }
+ },
+ "group": "olcu",
+ "replikler": [
+  {
+   "kim": "m",
+   "yazi": "Usta, bu metre *bozuk* çıktı. Ucu oynuyor, değiştir şunu.",
+   "ses": "Usta, bu metre bozuk çıktı. Ucu oynuyor, değiştir şunu."
+  },
+  {
+   "kim": "h",
+   "yazi": "Dur abi, bozuk değil o. O uç *bilerek* oynar.",
+   "ses": "Dur abi, bozuk değil o. O uç bilerek oynar."
+  },
+  {
+   "kim": "m",
+   "yazi": "Bilerek mi? Sallanan metreyle ölçü mü alınır?",
+   "ses": "Bilerek mi? Sallanan metreyle ölçü mü alınır?"
+  },
+  {
+   "kim": "h",
+   "yazi": "Kalınlığı kadar oynar abi. Çekince dışarı kayar, dayayınca *içeri girer*.",
+   "ses": "Kalınlığı kadar oynar abi. Çekince dışarı kayar, dayayınca içeri girer."
+  },
+  {
+   "kim": "m",
+   "yazi": "Eyvah. Ben dün perçinini çakıp sabitledim!",
+   "ses": "Eyvah. Ben dün perçinini çakıp sabitledim!"
+  },
+  {
+   "kim": "h",
+   "yazi": "O zaman sana *yeni metre* lazım abi.",
+   "ses": "O zaman sana yeni bir metre lazım abi."
+  }
+ ],
+ "ders": {
+  "kicker": "USTA NOTU",
+  "baslik": [
+   "METRENİN UCU",
+   "SIFIRI AYARLAR"
+  ],
+  "maddeler": [
+   "Uç kendi kalınlığı kadar oynar",
+   "Çekince dışarı, dayayınca içeri",
+   "Perçinini sıkma, sabitleme"
+  ],
+  "kim": "h",
+  "yazi": "Kaydet, lazım olur",
+  "ses": "Kaydet, lazım olur."
+ },
+ "kapanis": {
+  "ust": "SEN TARİF ET",
+  "alt": "BİZ BULURUZ",
+  "kim": "h",
+  "ses": "Sen tarif et, biz buluruz."
+ },
+ "sahneler": [
+  {
+   "file": "work/dukkan/d-3601.mp4",
+   "start": 0.2,
+   "hiz": 0.45,
+   "sure": 11.0
+  },
+  {
+   "file": "work/dukkan/d-3592.mp4",
+   "start": 0.3,
+   "hiz": 0.55
+  }
+ ],
+ "senaryo_kaynagi": "claude/harita-sevkiyat-videosu.md (kurgu kataloğu), kurgu 35 (Metrenin ucu); bilgiler katalogdaki 'Doğrulanan bilgiler' bölümünden.",
+ "kaynak": "Kanca kendi kalınlığı kadar oynar; dıştan ve içten ölçüde ölçü doğru çıkar (Stanley açıklaması, This Old House, Pro Tool Reviews). 'Sabitleme' öğüdü bu anlatımdan çıkarım.",
+ "kaynak_video": "Kullanıcının kendi dükkân çekimleri (3601, 3592).",
+ "caption": "“Bu metre bozuk, ucu oynuyor!” Bozuk değil: şerit metrenin ucu bilerek oynar. 📏\n\nUç kendi kalınlığı kadar kayar. Çekerek ölçerken dışarı çıkar, dayayarak ölçerken içeri girer; iki durumda da ölçü doğru çıkar. Perçinini sıkıp sabitleme.\n\n💾 Kaydet, lazım olur.\n📤 Metresini “tamir eden” ustaya gönder.\n➕ Takip et: her hafta tezgâhtan yeni hikâye.\n🔎 Sitede “şerit metre” arat\n🛒 tuzlahirdavat.com.tr\n✉️ Sipariş: satis5@tuzlacivata.com.tr\n📞 0542 189 02 69\n\n#şeritmetre #ölçüaletleri #usta #hırdavat #tuzlahırdavat",
+ "taslak": "30 Aralık 2026: kurgu robotunun kataloğundan sesli kısa filme çevrildi. Onay bekliyor."
+}
